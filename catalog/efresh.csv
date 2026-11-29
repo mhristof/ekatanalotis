@@ -831,7 +831,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100003205,"Fine Okra, Frozen, Ainos (450 g)",Αίνος,Μπάμιες,0.45 kg,kg,9.333,,mpamies-psiles-katepsygmenes-ainos-450-g
 4100003206,"Flat beans, frozen, Ainos (1 kg)",Αίνος,Φασολάκια,1 kg,kg,3.25,,fasolakia-platia-katepsygmena-ainos-1-kg
 4100003232,Original Werther's candies (150 g),Werther's Original,Βουτύρου,0.15 kg,kg,13.933,,karameles-original-werthers-150-g
-4100003243,"Chocolates, Ferrero Rocher (16 pcs)",Ferrero Rocher,Σοκολατάκια,0.2 kg,kg,29.9,,sokolatakia-ferrero-rocher-16-tem
+4100003243,"Chocolates, Ferrero Rocher (16 pcs)",Ferrero Rocher,Σοκολατάκια,0.2 kg,kg,32.4,,sokolatakia-ferrero-rocher-16-tem
 4100003244,"Chocolates, Ferrero Rocher (30 pcs)",Ferrero Rocher,Σοκολατάκια,0.375 kg,kg,31.6,,sokolatakia-ferrero-rocher-30-tem
 4100003245,"Mini Wafer, Cacao Happy Hippo Kinder (5 pcs)",Kinder,Γκοφρέτες,0.27 kg,kg,13.481,,gkofretaki-cacao-happy-hippo-kinder-5-tem
 4100003247,"Mini Wafer, Happy Hippo Kinder (5 pcs)",Kinder,Γκοφρέτες,0.27 kg,kg,13.481,,gkofretaki-happy-hippo-kinder-5-tem
@@ -5583,7 +5583,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100150603,Mustard Dijon Condito (320g),Condito,Μουστάρδα,0.32 kg,kg,9.344,,moystarda-dijon-condito-320g
 4100150604,Mustard Classic Soft Condito (500g),Condito,Μουστάρδα,0.5 kg,kg,5.92,,moystarda-klasikh-apalh-condito-500g
 4100150606,"Milanese panettone with pistachio cream, Tre Marie (950g)",Tre Marie,"Κέικ, Τσουρέκια & Κρουασάν",0.95 kg,kg,15.189,,panettone-milanoy-me-krema-fistiki-tre-marie-950g
-4100150607,Panettone Tre Marie (100g),Tre Marie,"Κέικ, Τσουρέκια & Κρουασάν",0.1 kg,kg,25.8,,panettone-milanoy-tre-marie-100g
+4100150607,Panettone Tre Marie (100g),Tre Marie,"Κέικ, Τσουρέκια & Κρουασάν",0.1 kg,kg,51.5,,panettone-milanoy-tre-marie-100g
 4100150608,"Strained Yogurt Full Fat From Our Region,Delta (3x200 g)",Μικρές Οικογενειακές Φάρμες,Στραγγιστό,0.6 kg,kg,5.8,,giaoyrti-straggisto-plhres-toy-topoy-mas-delta-3x200-g
 4100150612,"Strained Light Yogurt From Our Region,Delta (3x200 g)",Δέλτα,Στραγγιστό,0.6 lt,l,5.8,,giaoyrti-straggisto-elafry-toy-topoy-mas-delta-3x200g
 4100150613,Ketchup 0% Added Sugar Condito (470g),Condito,Κέτσαπ,0.47 kg,kg,6.681,,ketsap-0-prosthhkh-zaxarhs-condito-470g
