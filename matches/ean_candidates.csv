@@ -374,6 +374,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 11871,FISCHER ΜΠΥΡΑ ΚΟΥΤΙ SLK 6*330ML,FISCHER,6*330ml,ab,7087704,Μπύρα Ρilsener Κουτί 6x330ml,FISCHER,"1,98 λιτ",0.38,ok
 11871,FISCHER ΜΠΥΡΑ ΚΟΥΤΙ SLK 6*330ML,FISCHER,6*330ml,mymarket,420084,Fischer Μπίρα Pilsner Κουτί 6x330ml,Fischer,,0.34,ok
 11872,AMSTEL ΚΟΥΤΙ 6*330ML,AMSTEL,6*330ml,ab,7091595,Μπύρα Lager Κουτί 6x330ml,AMSTEL,"1,98 λιτ",0.35,ok
+11872,AMSTEL ΚΟΥΤΙ 6*330ML,AMSTEL,6*330ml,galaxias,5201261000142,Μπύρα Lager Κουτί Άμστελ (6x330ml),,,0.31,ok
 11873,HEINEKEN ΚΟΥΤΙ 6*330ML,HEINEKEN,6*330ml,ab,7091630,Μπύρα Lager Κουτί 6x330ml,HEINEKEN,"1,98 λιτ",0.39,ok
 11873,HEINEKEN ΚΟΥΤΙ 6*330ML,HEINEKEN,6*330ml,mymarket,420035,Heineken Μπύρα Lager Κουτί 6x330ml,Heineken,,0.45,ok
 11878,PERRIER ΦΙΑΛΗ ΓΑΛΛΙΑΣ 6*200ML,PERRIER,6*200ml,ab,7092065,Ανθρακούχο Νερό Φυσικό Μεταλλικό 6x200ml,PERRIER,"1,2 λιτ",0.18,ok
@@ -5735,6 +5736,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 729649,SANI PANTS NO3 LARGE 24Τ,SANI,24τεμ.,mymarket,606250,Sani Pants Εσώρουχο Ακράτειας Νο3 Large 24τεμ,Sani,,0.46,ok
 729651,ESSEX ΥΓΡΟ ΠΛΥΝΤ. TOUCH 32ΜΕΖ.,ESSEX,32μεζ.,ab,7564836,Υγρό Πλυντηρίου Ρούχων Multi 32 Μεζούρες,ESSEX,32 μεζ,0.38,ok
 729651,ESSEX ΥΓΡΟ ΠΛΥΝΤ. TOUCH 32ΜΕΖ.,ESSEX,32μεζ.,galaxias,5201321041160,ESSEX ΥΓΡΟ TOUCH 32 ΜΕΖ.,,,0.58,ok
+729691,FA ΑΠΟΣΜ/ΚΟ ROLL ON INVISIBLE FRESH 50ML,FA,50ml,galaxias,5201143749602,Fa Αποσμητικό Roll-on Invisible Fresh 50ml,,,0.76,ok
 729691,FA ΑΠΟΣΜ/ΚΟ ROLL ON INVISIBLE FRESH 50ML,FA,50ml,galaxias,9000101251401,Fa Αποσμητικό Roll-on Invisible Fresh 50ml,,,0.76,ok
 729691,FA ΑΠΟΣΜ/ΚΟ ROLL ON INVISIBLE FRESH 50ML,FA,50ml,mymarket,767085,Fa Αποσμητικό Σώματος Invisible Fresh Roll On 50ml,Fa,,0.49,ok
 729711,ROL ΥΓΡΟ ΠΛΥΝΤ. ΜΑΣΣΑΛΙΑΣ 32ΜΕΖ,ROL,32μεζ.,ab,7629736,Υγρό Πλυντηρίου Ρούχων Μασσαλίας 32 Μεζούρες,ROL,32 μεζ,0.5,ok
@@ -7388,8 +7390,10 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 771870,ΡΟΔΟΠΗ ΡΥΖΟΓΑΛΟ 160ΓΡ,ΡΟΔΟΠΗ,160gr,ab,7644870,Ρυζόγαλο  160g,ΡΟΔΟΠΗ,160 γρ,0.89,ok
 771870,ΡΟΔΟΠΗ ΡΥΖΟΓΑΛΟ 160ΓΡ,ΡΟΔΟΠΗ,160gr,galaxias,5203149004280,ΡΟΔΟΠΗ ΡΥΖΟΓΑΛΟ 160g,,,0.89,ok
 771870,ΡΟΔΟΠΗ ΡΥΖΟΓΑΛΟ 160ΓΡ,ΡΟΔΟΠΗ,160gr,mymarket,114083,Ροδόπη Ρυζόγαλο 160gr,Ροδόπη,,1.0,ok
+771871,FA ΑΠΟΣΜ/ΚΟ ROLL ON PINK PASSION 50ML,FA,50ml,galaxias,5410091728618,Fa Αποσμητικό Roll on Pink Passion 50ml,,,0.74,ok
 771871,FA ΑΠΟΣΜ/ΚΟ ROLL ON PINK PASSION 50ML,FA,50ml,galaxias,9000100326193,Fa Αποσμητικό Roll on Pink Passion 50ml,,,0.74,ok
 771871,FA ΑΠΟΣΜ/ΚΟ ROLL ON PINK PASSION 50ML,FA,50ml,mymarket,767188,Fa Pink Passion Roll-On Αποσμητικό 50ml,Fa,,0.47,ok
+771872,FA ΑΠΟΣΜ/ΚΟ SPRAY PINK PASSION 150ML,FA,150ml,galaxias,3838824116204,Fa Αποσμητικό Σπρέυ Pink Passion 150ml,,,0.56,ok
 771872,FA ΑΠΟΣΜ/ΚΟ SPRAY PINK PASSION 150ML,FA,150ml,galaxias,8410436487122,Fa Αποσμητικό Σπρέυ Pink Passion 150ml,,,0.56,ok
 771872,FA ΑΠΟΣΜ/ΚΟ SPRAY PINK PASSION 150ML,FA,150ml,mymarket,767014,Fa Pink Passion Spray Αποσμητικό Σώματος 150ml,Fa,,0.43,ok
 771880,ΧΡΥΣΗ ΖΥΜΗ ΤΥΡΟΠΙΤΑΚΙΑ ΚΟΥΡΟΥ ΚΤΨ 800ΓΡ,ΧΡΥΣΗ ΖΥΜΗ,800γρ.,ab,7650709,Τυροπιτάκια Κουρού Φέτα & Μυζήθρα 800g,ΧΡΥΣΗ ΖΥΜΗ,800 γρ,0.54,ok
