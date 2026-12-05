@@ -1344,15 +1344,15 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100005947,"Zois milk, Light, 1.7% fat, Olympos (1.5 lt)",Ζωής,Γάλα και Φυτικά Ροφήματα,1.5 lt,l,2.033,,gala-zwhs-elafry-15-lipara-olympos-15-lt
 4100005948,"Zois milk, Light, 1.7% fat, Olympos (1.0 lt)",Ζωής,Ελαφρύ,1 lt,l,2.12,,gala-zwhs-elafry-15-lipara-olympos-10-lt
 4100005949,"Zois milk, Full-fat, 3.7% fat, Olympos (1.5 lt)",Ζωής,Γάλα και Φυτικά Ροφήματα,1.5 lt,l,2.033,,gala-zwhs-plhres-37-lipara-olympos-15-lt
-4100005950,"Zois milk, Full-fat, 3.7% fat, Olympos (1.0 lt)",Ζωής,Γάλα και Φυτικά Ροφήματα,1 lt,l,1.88,,gala-zwhs-plhres-37-lipara-olympos-10-lt
+4100005950,"Zois milk, Full-fat, 3.7% fat, Olympos (1.0 lt)",Ζωής,Γάλα και Φυτικά Ροφήματα,1 lt,l,2.12,,gala-zwhs-plhres-37-lipara-olympos-10-lt
 4100005951,"Organic Milk Beverage for Children Bio, Olympos (1.0 lt)",OLYMPOS,Παιδικό,1 lt,l,2.78,,biologiko-paidiko-rofhma-galaktos-1bio3-olympos-10-lt
 4100005952,"Goat milk, 3.7% fat, Olympos (1.0 lt)",OLYMPOS,Κατσικίσιο,1 lt,l,3.1,,gala-katsikisio-35-lipara-olympos-10-lt
 4100005953,"Lactose-free milk, Freelact 1.5% fat, Olympos (1lt)",Freelact,Ελαφρύ,1 lt,l,2.74,,gala-xwris-laktozh-freelact-15-lipara-olympos-1lt
-4100005954,"Ariani Soured Milk, Olympos (0.5 ltt)",OLYMPOS,"Ξυνόγαλο, Αριάνι",0.5 lt,l,2.9,,ariani-olympos-05-lt
+4100005954,"Ariani Soured Milk, Olympos (0.5 ltt)",OLYMPOS,"Ξυνόγαλο, Αριάνι",0.5 lt,l,3,,ariani-olympos-05-lt
 4100005955,"Goat milk, 1.7% fat, Olympos (1.0 lt)",OLYMPOS,Κατσικίσιο,1 lt,l,3.1,,gala-katsikisio-15-lipara-olympos-10-lt
-4100005956,"Kefir, Olympos (0.5 lt)",OLYMPOS,Κεφίρ,0.5 lt,l,3.12,,kefir-olympos-05-lt
+4100005956,"Kefir, Olympos (0.5 lt)",OLYMPOS,Κεφίρ,0.5 lt,l,3.24,,kefir-olympos-05-lt
 4100005961,"Full-fat Organic Milk, 3.7% fat, Olympos (1.0 lt)",OLYMPOS,Βιολογικό Γάλα & Βιολογικές Κρέμες Γάλακτος,1 lt,l,2.72,,gala-biologiko-plhres-37-lipara-olympos-10-lt
-4100005962,"Light Organic Milk, 1.5% fat, Olympos (1.0 lt)",OLYMPOS,Βιολογικό Γάλα & Βιολογικές Κρέμες Γάλακτος,1 lt,l,2.47,,gala-biologiko-elafry-15-lipara-olympos-10-lt
+4100005962,"Light Organic Milk, 1.5% fat, Olympos (1.0 lt)",OLYMPOS,Βιολογικό Γάλα & Βιολογικές Κρέμες Γάλακτος,1 lt,l,2.72,,gala-biologiko-elafry-15-lipara-olympos-10-lt
 4100005966,"Soya Drink, Original Alpro (1 lt)",Alpro,Φυτικά ροφήματα,1 lt,l,2.99,,rofhma-sogias-original-alpro-1-lt
 4100005968,"Almond drink, Alpro (1 lt)",Alpro,Φυτικά ροφήματα,1 lt,l,2.99,,rofhma-amygdaloy-alpro-1-lt
 4100005970,"Coconut drink, Allpro (1 lt)",Alpro,Φυτικά ροφήματα,1 lt,l,3.25,,rofhma-karydas-alpro-1-lt
@@ -1467,7 +1467,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100006944,"Strained Yogjurt Dessert, 0% fat, Gojiberry Super Spoon Kri Kri (2x170 g)",Κρι Κρι,Με φρούτα,0.34 kg,kg,7.324,,epidorpio-straggistoy-giaoyrtioy-0-lipara-gojiberry-super-spoon-kri-kri-2x170-g
 4100006945,"Strained Yogjurt Dessert, 0% fat, Blueberry Super Spoon Kri Kri (2x170 g)",Κρι Κρι,Με φρούτα,0.34 kg,kg,7.324,,epidorpio-straggistoy-giaoyrtioy-0-lipara-blueberry-super-spoon-kri-kri-2x170-g
 4100006950,"Chocolate Milk, Protein Chocolate 50% less suger, Arla (500g)",Arla,Σοκολατούχο Γάλα,0.5 kg,kg,5.04,,rofhma-galaktos-protein-chocolate-50-ligoterh-zaxarh-arla-500g
-4100006957,"Organic Goat milk, 3.7% fat, Olympos (1.0 lt)",OLYMPOS,Κατσικίσιο,1 lt,l,3.4,,biologiko-katsikisio-gala-35-lipara-olympos-10-lt
+4100006957,"Organic Goat milk, 3.7% fat, Olympos (1.0 lt)",OLYMPOS,Κατσικίσιο,1 lt,l,3.55,,biologiko-katsikisio-gala-35-lipara-olympos-10-lt
 4100007041,"Ice-cream, 0% Sugar, Heartmade Kri Kri, +50% extra (1.5L)",Κρι Κρι,Οικογενειακά,1.5 lt,l,6.153,,pagwto-0-zaxarh-heartmade-kri-kri-15l
 4100007042,"Ice-cream, Kaimaki, Heartmade Kri Kri, +50% extra (1.5L)",Κρι Κρι,Οικογενειακά,1.5 lt,l,6.153,,pagwto-kaimaki-heartmade-kri-kri-15l
 4100007044,"Wheat Hamburger buns, Tostimo, Kris Kris (480g)",Κρις Κρις,Burger,0.48 kg,kg,4.271,,pswmakia-gia-xampoyrgker-starenia-tostimo-kris-kris-480g
@@ -1521,7 +1521,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100009895,"Borlotti Beans, Frozen, Alterra (450 g)",Alterra,Φασολάκια,0.45 kg,kg,7.533,,fasoli-xandra-katepsygmeno-alterra-450-g
 4100010076,"Butter, Corfu type in a cup, Savoy (225 g)",Σαβόϊ,Κερκύρας,0.225 kg,kg,17.333,,boytyro-t-kerkyras-se-kypello-saboi-225-g
 4100010088,"Milk Chocolates, Hexagon Tube, Smarties, Nestle (38g)",Smarties,Κουφετάκια,0.038 kg,kg,22.105,,sokolatenia-koyfetakia-hexagon-tube-smarties-38-g
-4100010104,"Goat milk, Rodopi, 3.7% fat (1 lt)",RODOPI,Κατσικίσιο,1 lt,l,2.92,,gala-katsikisio-plhres-35-lipara-rodoph-1lt
+4100010104,"Goat milk, Rodopi, 3.7% fat (1 lt)",RODOPI,Κατσικίσιο,1 lt,l,3.05,,gala-katsikisio-plhres-35-lipara-rodoph-1lt
 4100010110,"Goat light milk, 1.7% fat Rodopi (1 lt)",RODOPI,Κατσικίσιο,1 lt,l,2.92,,gala-katsikisio-elafry-15-lipara-rodoph-1lt
 4100010111,"Lactose-free milk, Rodopi (1 lt)",RODOPI,Ελαφρύ,1 lt,l,2.51,,gala-xwris-laktozh-rodoph-1lt
 4100010186,"Soft with Butter, Corfu type in a cup, Horio (225 g)",Χωριό,Κερκύρας,0.225 kg,kg,15.556,,boytyro-t-kerkyras-se-kypello-xwrio-225-g
@@ -1609,7 +1609,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100012341,"Kavourma, Luncheon Meat Evrou (200g)",Θράκης Γεύσεις,"Σύγκλινο, Παστουρμάς, Καβουρμάς",0.2 kg,kg,21.65,,kaboyrmas-xoirinos-thrakhs-geyseis-200g
 4100012342,"Red Lentils, 3Alfpa (500 g)",3 Alpha,Φακές,0.5 kg,kg,4.32,,fakes-kokkines-3alfa-500-g
 4100012343,"Beluga Lentils, 3Alfpa (500 g)",3 Alpha,Φακές,0.5 kg,kg,5.84,,fakes-beluga-3alfa-500-g
-4100012369,"Yoghurt, Kefir, 1% fat, Olympos (2x150g)",OLYMPOS,Λευκά,0.3 lt,l,7.933,,giaoyrti-kefir-1-lipara-olympos-2x150g
+4100012369,"Yoghurt, Kefir, 1% fat, Olympos (2x150g)",OLYMPOS,Λευκά,0.3 lt,l,8.2,,giaoyrti-kefir-1-lipara-olympos-2x150g
 4100012547,"Risotto with Grevena Porcini Mushrooms, Greek Gourmet, Agrino (200g)",Agrino,Καστανό Ρύζι,0.2 kg,kg,18.5,,rizoto-me-basilomanitara-grebenwn-greek-gourmet-agrino-200g
 4100012563,"Pasta Penne Rigate, Whole grain, Misko (500 g)",Misko,Πένες & ριγκατόνι,0.5 kg,kg,3.66,,penne-rigate-olikhs-alesews-misko-500-g
 4100012564,"Apricot Jam, Bonne Maman (750 g)",Bonne Maman,Ροδάκινο & βερίκοκο,0.75 kg,kg,10.507,,marmelada-berikoko-bonne-maman-750-g
@@ -1700,7 +1700,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100014624,Currants Intake (minimum weight 125g),Eat Me,"Φράουλες, Βατόμουρα",0.125 kg,kg,28.8,,fragkostafyla-eisagwghs-elaxisto-baros-125g
 4100014699,"Fresh Crust Dough for Pies , Zest Familia (450g)",Zest,Φύλλο κρούστας,0.45 kg,kg,5.933,,fyllo-kroystas-gia-pites-zest-500g
 4100014781,Potatoes from Cyprus (min. weight 3 kg),Δάμα,"Πατάτες, Κρεμμύδια, Σκόρδα",3 kg,kg,1.08,,
-4100014814,Organic Goat Milk 1.7% fat Olympus (1.0 lt),OLYMPOS,Κατσικίσιο,1 lt,l,3.4,,biologiko-katsikisio-gala-15-lipara-olympos-10-lt
+4100014814,Organic Goat Milk 1.7% fat Olympus (1.0 lt),OLYMPOS,Κατσικίσιο,1 lt,l,3.55,,biologiko-katsikisio-gala-15-lipara-olympos-10-lt
 4100014815,Goat Milk Lactose Freelact 1.5% Olympus (1 lt),Freelact,Κατσικίσιο,1 lt,l,3.44,,gala-katsikisio-xwris-laktozh-freelact-15-olympos-1-lt
 4100014847,"Brioche, Stergiou Family(450 g)",Stergiou Family,Cookies,0.1 kg,kg,11.5,,soft-cookie-banilia-stergioy-100-g
 4100014871,Grated bottarga Trikalinos (50g),Trikalinos,Gourmet,0.05 kg,kg,292,,aygotaraxo-trimma-trikalinos-50g
@@ -2190,7 +2190,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100023157,Chocolate with Strawberry and Yoghurt Schogetten (100 g),Schogetten,Σοκολάτες,0.1 kg,kg,26.1,,sokolata-fraoyla-me-giaoyrti-schogetten-100-g
 4100023173,"Feta Cheese, P.D.O. organic, in container, Nostos Fresh (200 g)",Nostos Fresh,Φέτα Π.Ο.Π.,0.4 kg,kg,14.575,,tyri-feta-pop-biologikh-se-taper-nostos-fresh-400-g
 4100023202,"Lobster tail Surimi, Frozen, 7 Thalasses (250 g)",Atlantikos,"Χταπόδια, Καλαμάρια, Σουπιές",0.35 kg,kg,19.086,,xtapodi-metrio-syrriknwsh-katepsygmeno-atlantikos-elaxisto-baros-350-g
-4100023221,"Organic Strained Yogurt, 2% Fat , Olympos (2x170g)",OLYMPOS,Στραγγιστό,0.34 kg,kg,8.971,,biologiko-giaoyrti-straggisto-2-lipara-olympos-2x170g
+4100023221,"Organic Strained Yogurt, 2% Fat , Olympos (2x170g)",OLYMPOS,Στραγγιστό,0.34 kg,kg,9.265,,biologiko-giaoyrti-straggisto-2-lipara-olympos-2x170g
 4100023228,"Dice shaped plant based, Evlogimeno (250 g)",ΕβΛΟΓΗΜΕΝΟ,Φυτικά αναπληρώματα,0.25 kg,kg,12.4,,zari-nhstisimo-ebloghmeno-eidos-diatrofhs-me-fytika-lipara-250-g
 4100023229,"Sliced plant based, Evlogimeno (10 slices) (200 g)",ΕβΛΟΓΗΜΕΝΟ,Φυτικά αναπληρώματα,0.2 kg,kg,14.75,,fetes-nhstisimo-ebloghmeno-eidos-diatrofhs-me-fytika-lipara-200-g
 4100023230,"Sliced cheese, Evlogimeno (20 slices) (400 g)",ΕβΛΟΓΗΜΕΝΟ,Φυτικά αναπληρώματα,0.4 kg,kg,10.5,,fetes-nhstisimo-ebloghmeno-eidos-diatrofhs-me-fytika-lipara-400-g
@@ -2216,7 +2216,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100023488,"Greek Packaged Coriander, Aroma (25 gr)",Aroma,"Σέλινο, Σέλερυ & Κόλιανδρος",1 pcs,piece,1.6,,koliandros-ellhnikos-syskeyasmenos-arwma-25-gr-1
 4100023511,"Duck Flavoured Noodle Cup, Magic Asia Maggi (63g)",Maggi,Άπω Ανατολής,0.065 kg,kg,24.462,,noodle-cup-me-geysh-papias-magic-asia-maggi-63gr
 4100023521,"Organic Natural Yogurt Dessert,with Soy, Sojade (400 g)",Sojade,Φυτικά επιδόρπια,0.4 kg,kg,6.725,,epidorpio-sogias-fysiko-biologiko-sojade-400-g
-4100023548,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1600 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.6 kg,kg,6.119,,
+4100023548,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1600 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.6 kg,kg,6.119,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1600-g-15
 4100023549,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1700 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.7 kg,kg,6.118,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1700-g-15
 4100023563,"Whole Chicken, Elaiopoulaki, Aggelakis (min.weight 1300 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.3 kg,kg,6.123,,
 4100023565,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1550 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.55 kg,kg,6.123,,
@@ -2263,7 +2263,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100023957,"Milky Chocolate, with peanut butter, Reese's (39 g)",Reese's,Γάλακτος,0.039 kg,kg,33.077,,sokolata-galaktos-me-fystikoboytyro-reeses-39-g
 4100023958,"Mini Milk Chocolate, with peanut butter, Reese's (70 g)",Reese's,Σοκολατάκια,0.07 kg,kg,37.143,,sokolatakia-galaktos-me-fystikoboytyro-reeses-70-g
 4100023967,"Chewing gums, Bubble Fresh, Pure Fresh, Mentos (60 g)",Mentos,Κουφέτα,0.06 kg,kg,41.167,,tsixles-bubble-fresh-pure-fresh-mentos-60-g
-4100024000,"Goat cheese, in brine Epirus (400 g)",Ήπειρος,Κατσικίσια Τυριά,0.4 kg,kg,17.5,,tyri-leyko-katsikisio-se-taper-me-almh-hpeiros-400g
+4100024000,"Goat cheese, in brine Epirus (400 g)",Ήπειρος,Κατσικίσια Τυριά,0.4 kg,kg,19.125,,tyri-leyko-katsikisio-se-taper-me-almh-hpeiros-400g
 4100024004,"Ice-Cream, Mint,Choco Chips, Kayak (500ml)",Kayak,Κύπελα,0.5 lt,l,16,,pagwto-menta-choco-chips-kayak-500-ml
 4100024028,"Kichi Mini, Frozen cheese pie, Alfa (800 g)",Alfa,Οικογενειακές Πίτες,0.8 kg,kg,8.287,,pita-kixi-katepsygmenh-praso-alfa-800-g
 4100024045,"Pizza, Special, frozen, Alfa (810 g)",Alfa,Οικογενειακές Πίτσες,0.81 kg,kg,13.272,,pitsa-special-katepsygmenh-alfa-810-g
@@ -2346,7 +2346,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100135329,Blonde Roast Espresso Capsules Starbucks by Nespresso (10 caps),Starbucks,Κάψουλες,10 pcs,piece,0.398,,kafes-espresso-blonde-elafry-kaboyrdisma-starbacks-10-kapsoyles
 4100135349,"Coffee, Greek, Koupatos, Papagalos Loumidis (143g)",Λουμίδης Παπαγάλος,Ελληνικός,0.143 kg,kg,26.014,,kafes-ellhnikos-koypatos-loymidhs-papagalos-143-g
 4100135477,Καφές Ελληνικός Κουπάτος Λουμίδης Παπαγάλος (290g),Λουμίδης Παπαγάλος,Ελληνικός,0.29 kg,kg,25.517,,kafes-ellhnikos-koypatos-loymidhs-papagalos-290g
-4100135494,"Feta Cheese , Organic, PDO, Epiros (350g)",Ήπειρος,Φέτα Π.Ο.Π.,0.35 kg,kg,20.629,,biologikh-feta-pop-se-almh-hpeiros-350g
+4100135494,"Feta Cheese , Organic, PDO, Epiros (350g)",Ήπειρος,Φέτα Π.Ο.Π.,0.35 kg,kg,21.714,,biologikh-feta-pop-se-almh-hpeiros-350g
 4100135506,Φάβα από Λαθούρι Λάρισας Vegetarian Άροσις (500g),Άροσις,Φάβα,0.5 kg,kg,5.36,,faba-apo-lathoyri-larisas-vegetarian-arosis-500g
 4100135519,"Strained Goat Yoghurt, with Chocolate Granola, Οrganic, Veloudo (180g)",Veloudo,Στραγγιστό,0.18 kg,kg,12.167,,biologiko-katsikisio-straggisto-giaoyrti-me-sokolatenia-gkranola-beloydo-180-g
 4100135530,Ζυμαρικά Mac & Cheese Snack Pot Knorr (62g),Knorr,Διάφορα,0.062 kg,kg,21.935,,zymarika-mac-cheese-snack-pot-knorr-62g
@@ -2567,6 +2567,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100137235,Crunchy Cereal Cluster with Oats and Fruits Quaker (450g),Quaker,Ενηλίκων,0.45 kg,kg,12.178,,traganes-mpoykies-dhmhtriakwn-me-brwmh-kai-froyta-quaker-450g
 4100137236,Crrunchy Cereal Clusters with Oat and Nuts Quaker (450g),Quaker,Ενηλίκων,0.45 kg,kg,12.178,,traganes-mpoykies-dhmhtriakwn-me-brwmh-kai-xhroys-karpoys-quaker-450g
 4100137237,Crunchy Cereal Clusters with Oat and Milk Chocolate Quaker (450g),Quaker,Ενηλίκων,0.45 kg,kg,12.178,,traganes-mpoykies-dhmhtriakwn-me-brwmh-kai-sokolata-galaktos-quaker-450g
+4100137239,Bio Veal Meat Evvitopoi (minimum weight 650 g),Ευβιότοποι,Μοσχάρι,0.65 kg,kg,27.692,,boeio-pontiki-biologiko-eybiotopoi-elaxisto-baros-650-g
 4100137250,"Frozen orange Pie Alfa (1,05Κg)",Alfa,Κατεψυγμένα Γλυκά,1.05 kg,kg,5.8,,portokalopita-katepsygmenh-alfa-105kg
 4100137259,"Chocolate, Lila Pause Flavor, Lacta (100g)",Lacta,Γάλακτος,0.1 kg,kg,21.8,,sokolata-me-geysh-lila-pause-lacta-100g
 4100137261,"Dark Chocolate, Strawberry, Pavlidis (100g)",Pavlidis,Υγείας,0.1 kg,kg,23.0,,sokolata-ygeias-me-fraoyla-paylidhs-100g
@@ -2910,6 +2911,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100139388,"Bovine rib Organic Evviotopoi (minimum weight of 1,1 kg)",Ευβιότοποι,Μοσχάρι,1.1 kg,kg,26.9,,boeia-spalomprizola-biologikh-eybiotopoi-elaxisto-baros-11-kg
 4100139409,"Black Pork Roll With Cheese & Sun Tomato Farm Fotiadis (minimum weight 1,75kg)",Fotiadis Farm,Χοιρινό Κρέας,1.75 kg,kg,26.2,,rolo-kapnisto-mayroy-xoiroy-me-grabiera-liasth-ntomata-farma-fwtiadh-elaxisto-baros-175kg
 4100139440,"English Crisps, Mature Cheddar & Chive, Tyrrell's (150g)",Tyrrell's,Πατατάκια,0.15 kg,kg,24,,patatakia-me-tyri-cheddar-kai-sxoinopraso-tyrrells-150g
+4100139457,Organic Snitzel beef Evviotopoi (minimum weight 450g),Ευβιότοποι,Χοιρινό Κρέας,0.45 kg,kg,29.311,,biologiko-snitsel-boeio-eybiotopoi-elaxisto-baros-450g
 4100139458,Organic Spare Ribs Evviotopoi (minimum weight 1 kg),Ευβιότοποι,Χοιρινό Κρέας,1 kg,kg,11.5,,biologika-spare-ribs-eybiotopoi-elaxisto-baros-1-kg
 4100139468,"Organic Spare Ribs Evviotopoi (minimum weight 1,1 kg)",Ευβιότοποι,Χοιρινό Κρέας,1.1 kg,kg,11.9,,biologika-spare-ribs-eybiotopoi-elaxisto-baros-11-kg
 4100139482,"Organic Tea, Earl Grey, Clipper (20pcs)",Clipper,Μαύρο,20 pcs,piece,0.175,,biologiko-tsai-earl-grey-clipper-20fak-1
@@ -3187,9 +3189,10 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100141364,Arta Chicken Leg Fillet (minimum weight 600g),Arta,Φιλέτο Μπούτι,0.6 kg,kg,7.8,,fileto-mpoyti-kotopoyla-artas-elaxisto-baros-600g
 4100141375,Fresh Arta Chicken Wing (minimum weight 700g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.7 kg,kg,3.157,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-700g
 4100141376,Fresh Arta Chicken Wing (minimum weight 800g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.8 kg,kg,3.162,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-800g
-4100141377,Fresh Arta Chicken Wing (minimum weight 900g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.9 kg,kg,3.156,,
+4100141377,Fresh Arta Chicken Wing (minimum weight 900g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.9 kg,kg,3.156,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-900g
 4100141380,Chicken Leg Arta Chickens (minimum weight 700g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.7 kg,kg,6.4,,kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-700g
 4100141381,Chicken Leg Arta Chickens (minimum weight 800g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.8 kg,kg,6.4,,kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-800g
+4100141387,Spiced Arta Chicken Wing (minimum weight 600g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.6 kg,kg,4.7,,fteroyga-nwph-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-600g
 4100141388,Spiced Arta Chicken Wing (minimum weight 700g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.7 kg,kg,4.7,,
 4100141389,Spiced Arta Chicken Wing (minimum weight 800g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.8 kg,kg,4.7,,fteroyga-nwph-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-800g
 4100141390,Spiced Arta Chicken Wing (minimum weight 900g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.9 kg,kg,4.7,,fteroyga-nwph-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-900g
@@ -3522,7 +3525,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100143244,Frozen Chicken Burgers Ifantis (430g),Υφαντής,Με κρέας,0.43 kg,kg,14.419,,mpiftekia-kotopoyloy-katepsygmena-ifantis-430g
 4100143245,Chips with Salt (90g),Jumbo,Πατατάκια,0.09 kg,kg,11,,chips-me-alati-jumbo-90g
 4100143252,Diced Smoked Bacon Citterio (130g),Citterio,Μπέικον,0.13 kg,kg,31.538,,bacon-kapnisto-se-kyboys-citterio-130-g
-4100143253,"Cottage Cheese, Arla (200g)",Arla,Κρεμώδη & Αλειφόμενα,0.2 kg,kg,12.0,,tyri-cottage-arla-200g
+4100143253,"Cottage Cheese, Arla (200g)",Arla,Κρεμώδη & Αλειφόμενα,0.2 kg,kg,12.4,,tyri-cottage-arla-200g
 4100143254,"Vanilla pudding, Rodopi (160 g)",RODOPI,Κρέμες,0.16 kg,kg,6.875,,krema-banilia-rodoph-160g
 4100143255,"Choco pudding, Rodopi (160 g)",RODOPI,Κρέμες,0.16 kg,kg,6.875,,krema-sokolata-rodoph-160g
 4100143256,"Rice Pudding, Rodopi (160 g)",RODOPI,Ρυζόγαλο,0.16 kg,kg,6.938,,ryzogalo-rodoph-160g
@@ -4879,12 +4882,12 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100148172,Mutevelis Grilled Smoked Pork (240gr),Μουτεβελής,Ζαμπόν,0.24 kg,kg,21.583,,xoiromeri-kapnisto-sth-sxara-moytebelhs-240gr
 4100148173,Sundried Tomatoes with Almito Cream Cheese Filling (320g),Almito,Τουρσί,0.32 kg,kg,15.438,,liastes-tomates-me-gemish-kremas-tyriwn-almito-320g
 4100148174,"Traditional Sheep-Milk Yoghurt, Olympos (200 g)",OLYMPOS,Πρόβειο,0.2 kg,kg,7.5,,giaoyrti-paradosiako-probeio-olympos-200-g
-4100148176,"Sheeps Milk Yoghurt, Traditional, law fat, Rodopi (200 g)",RODOPI,Πρόβειο,0.2 kg,kg,7.5,,giaoyrti-probeio-paradosiako-elafry-rodoph-200g
+4100148176,"Sheeps Milk Yoghurt, Traditional, law fat, Rodopi (200 g)",RODOPI,Πρόβειο,0.2 kg,kg,8.25,,giaoyrti-probeio-paradosiako-elafry-rodoph-200g
 4100148177,Almito Capers in Brine (106ml),Almito,Τουρσί,0.105 lt,l,21.81,,kaparh-se-almh-almito-106ml
 4100148186,Σφολιατίνες Millefoglie Matilde Vicenzi (125g),Matilde Vicenzi,Σφολιατίνες,0.125 kg,kg,22.08,,sfoliatines-millefoglie-matilde-vicenzi-125g
-4100148187,Organic sheep's milk yoghurt traditional RODOPI (200g),RODOPI,Πρόβειο,0.2 kg,kg,9,,biologiko-giaoyrti-probeio-paradosiako-rodoph-200g
+4100148187,Organic sheep's milk yoghurt traditional RODOPI (200g),RODOPI,Πρόβειο,0.2 kg,kg,9.5,,biologiko-giaoyrti-probeio-paradosiako-rodoph-200g
 4100148188,Traditional goat's milk yoghurt RODOPI (200g),RODOPI,Κατσικίσιο,0.2 kg,kg,7.05,,giaoyrti-katsikisio-paradosiako-rodoph-200g
-4100148189,Organic Goat Yoghurt Traditional RODOPI (200g),RODOPI,Κατσικίσιο,0.2 kg,kg,9,,biologiko-giaoyrti-katsikisio-paradosiako-rodoph-200g
+4100148189,Organic Goat Yoghurt Traditional RODOPI (200g),RODOPI,Κατσικίσιο,0.2 kg,kg,9.5,,biologiko-giaoyrti-katsikisio-paradosiako-rodoph-200g
 4100148190,Cow Yoghurt Traditional RODOPI (200g),RODOPI,Αγελάδος,0.2 kg,kg,5,,giaoyrti-agelados-paradosiako-rodoph-200g
 4100148196,"Spaghetti High Protein, Melissa (400g)",Melissa,Σπαγγέτι & άλλα Μακαρόνια,0.4 kg,kg,5.325,,spaggeti-high-protein-melissa-400g-1
 4100148197,ION Milk Chocolate (3x100g),ION,Γάλακτος,0.3 kg,kg,24.6,,sokolata-galaktos-ion-3x100g
@@ -5919,7 +5922,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100151060,Salmon Fillets with Skin Psarodimos (3x125g),Ψαροδήμος,Ψάρι φιλέτο,0.375 kg,kg,34.64,,katepsygmena-fileta-solomoy-me-derma-psarodhmos-3x125g
 4100151063,Cold Brew Coffee Protein with Caramel and Hazelnut Starbucks (330ml),Starbucks,Παγωμένοι καφέδες,0.33 lt,l,7.879,,kryo-rofhma-kafe-protein-me-karamela-kai-foyntoyki-starbucks-330ml
 4100151064,Baby French Potatoes (minimum weight 1.5kg),Menelaos Fruits,"Πατάτες, Κρεμμύδια, Σκόρδα",1 pcs,piece,2.6,,patates-baby-gallias-elaxisto-baros-15kg
-4100151065,Cold Brew Protein Latte Starbucks (330ml),Starbucks,Παγωμένοι καφέδες,0.33 lt,l,7.879,,kryo-rofhma-kafe-protein-latte-starbucks-330ml
+4100151065,Cold Brew Protein Latte Starbucks (330ml),Starbucks,Παγωμένοι καφέδες,0.33 lt,l,8.182,,kryo-rofhma-kafe-protein-latte-starbucks-330ml
 4100151068,"Concentrated Tomato Juice Practical Packaging, Kyknos (2x500g)",Κύκνος,Χυμός τομάτας,1 kg,kg,1.92,,
 4100151069,Coffeeway Espresso Vanilla Capsules (10 pcs),Coffeeway,Κάψουλες,10 pcs,piece,0.495,,akyros-kapsoyles-banilia-10-tmx
 4100151075,"Digestive Biscuits with Dark Chocolate Coating, Papadopoulou (4x67g)",Παπαδοπούλου,Κράκερς,2.68 kg,kg,1.179,,mpiskota-digestive-me-epikalypsh-mayrhs-sokolatas-papadopoyloy-4x67g
@@ -7825,6 +7828,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4200017236,White Wine Historia Avadis Estate 2026 (750 ml),Κτήμα Avantis,Λευκά Κρασιά,0.75 lt,l,12,,oinos-leykos-historia-kthma-abantis-2026-750-ml
 4200017237,Malagousia White Wine Ktima Gerovassiliou 2026 (750 ml),Κτήμα Γεροβασιλείου,Λευκά Κρασιά,0.75 lt,l,30.133,,oinos-leykos-malagoyzia-kthma-gerobasileioy-2026-750-ml
 4200017238,Biblia Chora White Wine 2026 (750 ml),Κτήμα Βίβλια Χώρα,Λευκά Κρασιά,0.75 lt,l,27.44,,oinos-leykos-biblia-xwra-2026-750-ml
+4200017240,"Amigdalies Rose Wine, Ktima Avantis 2026 (750 ml)",Κτήμα Avantis,Ροζέ Κρασιά,0.75 lt,l,12.067,,oinos-roze-amygdalies-kthma-abantis-2026-750-ml
 4300000064,"Baby wipes with lid, Endless (72 pcs)",Endless,Μωρομάντηλα,72 pcs,piece,0.023,,mwromanthla-me-kapaki-endless-72-tem
 4300000080,"Sanitary Pads, Goodnight Maxi Libresse (10 pcs)",Libresse,Σερβιέτες,10 pcs,piece,0.158,,serbietes-goodnight-maxi-libresse-10-tem
 4300000087,"Panty Liners, Normal Eco Libresse (32 pcs)",Libresse,Σερβιετάκια,32 pcs,piece,0.052,,serbietakia-normal-eco-libresse-32-tem
@@ -9045,6 +9049,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4300008967,"Mask,Coloured Hair Tresemme (440ml)",Tresemme,Σαμπουάν,0.44 lt,l,22.705,,maska-gia-bammena-mallia-tresemme-440ml
 4300008968,Musk Vanilla Madagascar Aromatics shower gel Family Pack (2X650ml),Aromatics,Αφρόλουτρα & Αφροντούς,1.3 lt,l,4.5,,afroloytro-musk-banilia-madagaskarhs-aromatics-2x650ml
 4300008969,Ylang Ylang Aromatics Bubble Bath Family Pack (2X650ml),Aromatics,Αφρόλουτρα & Αφροντούς,1.3 lt,l,4.5,,afroloytro-ylang-ylang-aromatics-family-pack-2x650ml
+4300008971,Gardenia Bliss Gardenia Aromatics shower gel Family Pack (2X650ml),Aromatics,Αφρόλουτρα & Αφροντούς,1.3 lt,l,4.5,,afroloytro-gardenia-bliss-gardenia-aromatics-family-pack-2x650ml
+4300008972,Marseille Soap Classic Karavaki (4x125g),Καραβάκι,Πλάκα σαπουνιού,0.5 lt,l,5.18,,sapoyni-massalias-klassiko-karavaki-4x125g
 4300008974,Tabac Soap Cedar and Amber Aromatics (4x100g),Aromatics,Πλάκα σαπουνιού,0.4 kg,kg,6.475,,sapoyni-tabac-kedro-kai-kexrimpari-aromatics-4x100g
 4300008975,Musk Vanilla Madagascar Aromatics Soap (4x100g),Aromatics,Πλάκα σαπουνιού,0.4 kg,kg,6.475,,sapoyni-musk-banilia-madagaskarhs-aromatics-4x100g
 4300008980,Anti-Cellulitis Massage Soap Herbal with grains and coffee extract CleanSkin (1 pc),Clean Skin,Περιποίηση σώματος,1 pcs,piece,3.99,,sapoyni-masaz-kata-ths-kyttaritidas-fytiko-me-kokkoys-kai-ekxylisma-kafe-cleanskin-100g
@@ -10004,7 +10010,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4400003819,Softener Ocean Breeze Endless (3lt),Endless,Υγρό,3 lt,l,1.403,,malaktiko-royxwn-ayra-wkeanoy-endless-3lt
 4400003821,Wc Block Spare Pine Afroso (80g),Afroso,Wc Block,0.08 kg,kg,21.875,,wc-block-antallaktiko-peyko-afroso-80g
 4400003822,Wc Block Spare Lavender Afroso (80g),Afroso,Wc Block,0.08 kg,kg,27.375,,wc-block-antallaktiko-lebanta-afroso-80g
-4400003849,"Liquid Laundry Detergent with Natural Olive and Chamomile Extracts, Arkadi Baby (1,575lt/ 26caps)",Αρκάδι,Υγρά Βρεφικά Απορρυπαντικά,26 μεζ,wash,0.346,,
+4400003849,"Liquid Laundry Detergent with Natural Olive and Chamomile Extracts, Arkadi Baby (1,575lt/ 26caps)",Αρκάδι,Υγρά Βρεφικά Απορρυπαντικά,26 μεζ,wash,0.346,,ygro-aporrypantiko-royxwn-me-sapoyni-xamomhli-arkadi-baby-1575lt-26mez
 4400003934,Toilet Block Set Pine Afroso (40g),Afroso,Στερεά μπλοκ,0.04 kg,kg,37,,afroso-blsolid-set-40gr-pin
 4400003947,WC Block Blue Active Hygiene Bref (3x50g),Bref,Στερεά μπλοκ,0.15 kg,kg,28.4,,bref-blue-act-hygiene-trio-9x3x50gr
 4400003956,Liquid Basin Cleaner Intense Lime WC Net (750 ml),WC Net,Καθαριστικά λεκάνης,0.75 lt,l,2.507,,ygro-katharistiko-lekanhs-intense-lime-wc-net-750-ml
@@ -10378,7 +10384,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4400004885,Arkadi Soap Bar 2x220gr,Αρκάδι,Πλάκα σαπουνιού,0.22 kg,kg,11.545,,mpara-sapoynioy-arkadi-2x220gr
 4400004886,ARKADI Green Soap 150gr,Αρκάδι,Πλάκα σαπουνιού,0.15 kg,kg,7.067,,sapoyni-prasino-arkadi-150gr
 4400004888,Refill Love Aromatics Fabric Softener (900ml),Aromatics,Συμπυκνωμένο υγρό,0.9 lt,l,6.622,,malaktiko-royxwn-refil-love-aromatics-900ml
-4400004889,Refil Musk Aromatics Fabric Softener (900ml),Aromatics,Συμπυκνωμένο υγρό,0.9 lt,l,6.622,,
+4400004889,Refil Musk Aromatics Fabric Softener (900ml),Aromatics,Συμπυκνωμένο υγρό,0.9 lt,l,6.622,,malaktiko-royxwn-refil-musk-aromatics-900ml
 4400004894,Finish Special Dishwasher Salt (1Kg),Finish,Αλάτι & Καθαριστικά Πλυντηρίου Πιάτων,1.2 kg,kg,2.4,,eidiko-alati-plynthrioy-piatwn-finish-1kg-2
 4400004895,Washing Machine Cleaner Lavender Dettol (250ml),Dettol,Υγρό,0.25 lt,l,19.16,,apolymantiko-katharistiko-plynthrioy-royxwn-lebanta-dettol-250ml-2
 4400004896,Dishwasher Detergent in Tablets Ultimate All in 1 Lemon Finish (65 pcs),Finish,Ταμπλέτες - Κάψουλες,65 pcs,piece,0.233,,tampletes-plynthrioy-piatwn-ultimate-all-in-1-lemoni-finish-65-tem
@@ -12224,10 +12230,10 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4800001334,White Lycra Cotton Bikini Briefs (44) Marks & Spencer (5pcs),Marks & Spencer,Εσώρουχα & Φανελάκια,5 pcs,piece,3.798,,
 4800001335,White Lycra Cotton Bikini Briefs (46) Marks & Spencer (5pcs),Marks & Spencer,Εσώρουχα & Φανελάκια,5 pcs,piece,3.798,,4936p-cl-bikini-z0-18
 4800001337,White Lycra Cotton Bikini Briefs (38) Marks & Spencer (5pcs),Marks & Spencer,Εσώρουχα & Φανελάκια,5 pcs,piece,3.798,,4936p-cl-bikini-z0-8
-4800001342,Sleeveless Cotton Camisole Pink mix (15-16 years old) Marks & Spencer (5 pcs),Marks & Spencer,Εσώρουχα & Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-15-16
-4800001343,Sleeveless Cotton Camisole Pink mix (2-3 years) Marks & Spencer (5 pcs),Marks & Spencer,Εσώρουχα & Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-2-3-y
-4800001344,Sleeveless Cotton Camisole Pink mix (3-4 years) Marks & Spencer (5 pcs),Marks & Spencer,Εσώρουχα & Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-3-4-y
-4800001345,Sleeveless Cotton Camisole Pink mix (4-5 years) Marks & Spencer (5 pcs),Marks & Spencer,Εσώρουχα & Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-4-5-y
+4800001342,Sleeveless Cotton Camisole Pink mix (15-16 years old) Marks & Spencer (5 pcs),Marks & Spencer,Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-15-16
+4800001343,Sleeveless Cotton Camisole Pink mix (2-3 years) Marks & Spencer (5 pcs),Marks & Spencer,Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-2-3-y
+4800001344,Sleeveless Cotton Camisole Pink mix (3-4 years) Marks & Spencer (5 pcs),Marks & Spencer,Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-3-4-y
+4800001345,Sleeveless Cotton Camisole Pink mix (4-5 years) Marks & Spencer (5 pcs),Marks & Spencer,Φανελάκια,5 pcs,piece,3.998,,1204v-5p-spot-camis-pg-4-5-y
 4800001347,Briefs Mix Colors from 100% cotton (2-3 years) Marks & Spencer (10pcs),Marks & Spencer,Εσώρουχα,10 pcs,piece,2.099,,1401v-10p-colour-briefs-b4-2-3-y
 4800001352,Σλιπ Mix Χρωμάτων από 100% βαμβάκι (7-8 ετών) Marks & Spencer (10τεμ),Marks & Spencer,Εσώρουχα,10 pcs,piece,2.099,,1401v-10p-colour-briefs-b4-7-8-y
 4800001353,Briefs Mix Colors from 100% cotton (8-9 years) Marks & Spencer (10pcs),Marks & Spencer,Εσώρουχα,10 pcs,piece,2.099,,1401v-10p-colour-briefs-b4-8-9-y
