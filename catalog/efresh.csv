@@ -332,7 +332,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100001302,"Strained Yoghurt, 2% fat, Olympos (3x200 g)",OLYMPOS,Στραγγιστό,0.6 kg,kg,6.7,,giaoyrti-straggisto-2-lipara-olympos-3x200-g
 4100001303,"Strained Yoghurt, ""Freelact"" 2% fat, Olympos (2x170 g)",Freelact,Στραγγιστό,0.34 kg,kg,8,,giaoyrti-straggisto-freelact-2-lipara-olympos-2x170-g
 4100001336,"Gruyere Cheese, Olympos (250 g)",OLYMPOS,Γραβιέρα & Κεφαλοτύρι,0.25 kg,kg,24.36,,tyri-grabiera-olympos-250-g
-4100001338,Horiatiko hard Grated Cheese Olympus (150 g),OLYMPOS,Κασέρι & ημίσκληρα τυριά,0.15 kg,kg,14.0,,xwriatiko-sklhro-tyri-trimmeno-olympos-150-g
+4100001338,Horiatiko hard Grated Cheese Olympus (150 g),OLYMPOS,Κασέρι & ημίσκληρα τυριά,0.15 kg,kg,19.333,,xwriatiko-sklhro-tyri-trimmeno-olympos-150-g
 4100001339,"Kefalotyri cheese, Olympos (250 g)",OLYMPOS,Γραβιέρα & Κεφαλοτύρι,0.25 kg,kg,23.8,,tyri-kefalotyri-olympos-250-g
 4100001341,"Kefalotyri cheese, Grated, Olympos (150 g)",OLYMPOS,Τριμμένα,0.15 kg,kg,24.867,,kefalotyri-trimmeno-olympos-150-g
 4100001345,"Spaghetti No. 6, Misko (500g)",Misko,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,1.78,,spaggeti-no-6-misko-500g
@@ -417,7 +417,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100001624,"Tirokafteri, Ifantis (400 g)",Υφαντής,Σαλάτες & Αλοιφές,0.4 kg,kg,11.125,,tyrokayterh-yfanths-400g
 4100001625,"Russian salad, Ifantis (400 g)",Υφαντής,Σαλάτες & Αλοιφές,0.4 kg,kg,7.925,,salata-rwsikh-yfanths-400-g
 4100001626,"Tzatziki, Ifantis (400 g)",Υφαντής,Σαλάτες & Αλοιφές,0.4 kg,kg,8.375,,tzatziki-yfanths-400-g
-4100001629,"Soya dessert with vanilla flavour, Alpro (4x125 g)",Alpro,Φυτικά επιδόρπια,0.5 kg,kg,5.5,,epidorpio-sogias-me-geysh-banilia-alpro-4x125-g
+4100001629,"Soya dessert with vanilla flavour, Alpro (4x125 g)",Alpro,Φυτικά επιδόρπια,0.5 kg,kg,6.7,,epidorpio-sogias-me-geysh-banilia-alpro-4x125-g
 4100001630,"Soya dessert with dark chocolate flavour, Alpro (4x125 g)",Alpro,Φυτικά επιδόρπια,0.5 kg,kg,6.7,,epidorpio-sogias-me-geysh-mayrh-sokolata-alpro-4x125-g
 4100001639,"Master Mini ΙΟΝ Milk ice cream, Kri Kri (8x35 gr)",Κρι Κρι,Πολυσυσκευασίες,2.8 kg,kg,2.818,,master-mini-ion-galaktos-kri-kri-8x45-ml
 4100001640,"Master Mini ΙΟΝ Almond ice cream, Kri Kri (8x48 ml)",Κρι Κρι,Πολυσυσκευασίες,0.384 lt,l,20.547,,master-mini-ion-amygdaloy-kri-kri-8x48-ml
@@ -920,6 +920,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100003635,"Organic Almond Kernels, Biovita (150 g)",Biovita,Αμύγδαλα,0.15 kg,kg,26,,amygdalo-psixa-biologiko-biovita-150-g
 4100003636,"Organic Cashews, Biovita (150 g)",Biovita,Κάσιους,0.15 kg,kg,24.8,,kasioys-biologiko-biovita-150-g
 4100003637,"Organic Sunflower Seed Kernels, Biovita (250 g)",Biovita,Ηλιόσπορος,0.25 kg,kg,5.88,,hliosporos-psixa-biologikos-biovita-250-g
+4100003639,"Organic Butterfly Nut Kernels, Biovita (150 g)",Biovita,Καρύδια & Κάστανα,0.15 kg,kg,25.467,,karydi-psixa-petaloyda-biologiko-biovita-150-g
 4100003643,"Ginger cubes with unprocessed sugar, organic, Biovita (100 g)",Biovita,Superfoods,0.1 kg,kg,18.7,,tzintzer-se-kyboys-me-akatergasth-zaxarh-biologiko-biovita-100-g
 4100003648,"Organic White Almond Kernels, Biovita (150 g)",Biovita,Αμύγδαλα,0.15 kg,kg,31.0,,amygdalo-leyko-psixa-biologiko-biovita-150-g
 4100003649,"Organic Pop Corn, Biovita (250 g)",Biovita,Ποπ κορν,0.25 kg,kg,5.16,,pop-korn-biologiko-biovita-250-g
@@ -1096,10 +1097,10 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100004323,"Chocolate Drink, Yotis (400 g)",Γιώτης,Κακάο & σοκολάτες,0.4 kg,kg,11.975,,rofhma-sokolatas-giwths-400-g
 4100004326,"Pastry Cream, Vanilla, Yotis (117 g)",Γιώτης,Κρέμα Ζαχαροπλαστικής,0.117 kg,kg,12.137,,krema-zaxaroplastikhs-banilia-giwths-117-g
 4100004327,"Pastry Cream, Chocolate, Yotis (200 g)",Γιώτης,Κρέμα Ζαχαροπλαστικής,0.2 kg,kg,8.15,,krema-zaxaroplastikhs-sokolata-giwths-200-g
-4100004328,"Pastry Cream, Cheesecake, Yotis (200 g)",Γιώτης,Κρέμα Ζαχαροπλαστικής,0.2 kg,kg,7.65,,
+4100004328,"Pastry Cream, Cheesecake, Yotis (200 g)",Γιώτης,Κρέμα Ζαχαροπλαστικής,0.2 kg,kg,8.5,,krema-zaxaroplastikhs-cheesecake-giwths-200-g
 4100004331,"Ice-cream mix, Vanilla, Jotis (374g)",Γιώτης,Μείγμα για παγωτό,0.374 kg,kg,9.626,,meigma-gia-pagwto-banilia-giwths-428-g
 4100004333,"Ice-cream mix, Parfait Vanilla, Jotis (406g)",Γιώτης,Μείγμα για παγωτό,0.406 kg,kg,9.852,,meigma-gia-pagwto-parfe-giwths-463-g
-4100004335,"Instant rice pudding mix, Yotis (105 g)",Γιώτης,Ρυζόγαλο,0.105 kg,kg,12.571,,
+4100004335,"Instant rice pudding mix, Yotis (105 g)",Γιώτης,Ρυζόγαλο,0.105 kg,kg,12.571,,meigma-gia-ryzogalo-stigmhs-giwths-105-g
 4100004336,"Cream caramel mix, Yotis (112 g)",Γιώτης,Κρέμα καραμελέ,0.112 kg,kg,12.857,,krema-karamele-giwths-112-g
 4100004338,"Greek donuts mix, Yotis (255 g)",Γιώτης,Μείγμα για λουκουμάδες,0.255 kg,kg,7.137,,meigma-gia-loykoymades-giwths-255-g
 4100004349,"Cherry cheesecake mix, Yotis (525 g)",Γιώτης,Μείγμα για cheese cake,0.525 kg,kg,13.79,,meigma-gia-cheesecake-kerasi-giwths-525-g
@@ -1178,7 +1179,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100004673,"Double wafer with chocolate, Serenata (48 g)",Serenata,Γκοφρέτες,0.048 kg,kg,19.583,,gkofreta-double-me-sokolata-galaktos-serenata-48-g
 4100004677,"Chocofreta Mini with hazelnuts, ION (210 g)",ION,Mini's,0.21 kg,kg,15.048,,sokofreta-mini-foyntoyki-ion-210-g
 4100004680,"Milk chocolate with hazelnuts, ION (200 g)",ION,Γάλακτος,0.2 kg,kg,18.25,,sokolata-galaktos-me-foyntoykia-ion-200-g
-4100004736,"Muesli without sugar, Fytro (500 g)",Fytro,Muesli,0.5 kg,kg,5.28,,moysli-xwris-zaxarh-fytro-500-g
+4100004736,"Muesli without sugar, Fytro (500 g)",Fytro,Muesli,0.5 kg,kg,6.6,,moysli-xwris-zaxarh-fytro-500-g
 4100004744,"Wafer with chocolate, Serenata 3 pcs (3x33g) 1",Serenata,Γκοφρέτες,0.099 kg,kg,16.061,,gkofreta-me-sokolata-galaktos-serenata-3-tem-3x33g-099
 4100004756,"Mini Croissants, Eklekti Artopoiia Tottis (260 gr)",Τόττης,Κρουασάν & Τσουρέκια,0.26 kg,kg,9.192,,kroyasanakia-mini-eklekth-artopoiia-tottis-260-gr
 4100004757,"Mini Croissants with Cocoa Cream, Eklekti Artopoiia Tottis (300 g)",Τόττης,Κρουασάν & Τσουρέκια,0.3 kg,kg,8.3,,kroyasanakia-me-krema-kakao-tottis-eklekth-artopoiia-300-g
@@ -1347,7 +1348,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100005950,"Zois milk, Full-fat, 3.7% fat, Olympos (1.0 lt)",Ζωής,Γάλα και Φυτικά Ροφήματα,1 lt,l,2.12,,gala-zwhs-plhres-37-lipara-olympos-10-lt
 4100005951,"Organic Milk Beverage for Children Bio, Olympos (1.0 lt)",OLYMPOS,Παιδικό,1 lt,l,2.78,,biologiko-paidiko-rofhma-galaktos-1bio3-olympos-10-lt
 4100005952,"Goat milk, 3.7% fat, Olympos (1.0 lt)",OLYMPOS,Κατσικίσιο,1 lt,l,3.1,,gala-katsikisio-35-lipara-olympos-10-lt
-4100005953,"Lactose-free milk, Freelact 1.5% fat, Olympos (1lt)",Freelact,Ελαφρύ,1 lt,l,2.74,,gala-xwris-laktozh-freelact-15-lipara-olympos-1lt
+4100005953,"Lactose-free milk, Freelact 1.5% fat, Olympos (1lt)",Freelact,Ελαφρύ,1 lt,l,2.88,,gala-xwris-laktozh-freelact-15-lipara-olympos-1lt
 4100005954,"Ariani Soured Milk, Olympos (0.5 ltt)",OLYMPOS,"Ξυνόγαλο, Αριάνι",0.5 lt,l,3,,ariani-olympos-05-lt
 4100005955,"Goat milk, 1.7% fat, Olympos (1.0 lt)",OLYMPOS,Κατσικίσιο,1 lt,l,3.1,,gala-katsikisio-15-lipara-olympos-10-lt
 4100005956,"Kefir, Olympos (0.5 lt)",OLYMPOS,Κεφίρ,0.5 lt,l,3.24,,kefir-olympos-05-lt
@@ -1362,7 +1363,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100005996,"Organic fresh milk, Light, 1.5% fat, Evol (1.0 lt)",Εβόλ,Ελαφρύ,1 lt,l,2.72,,gala-fresko-biologiko-elafry-15-lipara-ebol-10-lt
 4100005998,"Organic fresh milk, Full-fat, 3.5% fat, Evol (1.0 lt)",Εβόλ,Πλήρες,1 lt,l,2.72,,gala-fresko-biologiko-plhres-35-lipara-ebol-10-lt
 4100006001,"Chocolate milk, Evol (230 ml)",Εβόλ,Σοκολατούχο Γάλα,0.23 lt,l,4.174,,gala-sokolatoyxo-ebol-230-ml
-4100006002,"Fresh Goat Milk, Organic, Full fat, Evol (590 ml)",Εβόλ,Κατσικίσιο,0.59 lt,l,4.288,,
+4100006002,"Fresh Goat Milk, Organic, Full fat, Evol (590 ml)",Εβόλ,Κατσικίσιο,0.59 lt,l,4.288,,gala-fresko-katsikisio-biologiko-plhres-ebol-590-ml
 4100006007,"Grana Padano Cheese, Boni (200 g)",Boni,Παρμεζάνα & Grana Padano,0.2 kg,kg,22,,tyri-grana-padano-boni-200-g
 4100006008,"Parmigiano Reggiano Cheese, Boni (200 g)",Boni,Παρμεζάνα & Grana Padano,0.2 kg,kg,31.5,,tyri-parmigiano-reggiano-boni-200-g
 4100006010,"Grated Grana Padano Cheese, Boni (100 g)",Boni,Τριμμένα,0.1 kg,kg,18,,tyri-trimmeno-grana-padano-boni-100-g
@@ -1455,7 +1456,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100006709,"Classic Dark Chocolate, ION (90g)",ION,Υγείας,1 kg,kg,2.5,,sokolata-klassikh-dark-ion-90g
 4100006741,"10-minute brown rice, suitable for stuffed tomatoes and risotto, Agrino (500 g)",Agrino,Καστανό Ρύζι,0.5 kg,kg,4.98,,ryzi-kastano-10-leptwn-gia-gemista-rizoto-agrino-500-g
 4100006782,"Slim line sweetener with Stevia, Zografos (90 g)",Ζωγράφος,Υποκατάστατο ζάχαρης,0.09 kg,kg,50.333,,glykantiko-slim-line-apo-stevia-zwgrafos-90-g
-4100006802,"Fruit Jelly, Pomegranate, Family pack, Yotis (200 g)",Γιώτης,Ζελέ,0.2 kg,kg,8.5,,
+4100006802,"Fruit Jelly, Pomegranate, Family pack, Yotis (200 g)",Γιώτης,Ζελέ,0.2 kg,kg,8.5,,froyi-zele-rodi-oikogeneiakh-syskeyasia-giwths-200-g
 4100006813,"Balsamic Vinegar Cream with Honey and Lemon, Top (200 ml)",Τοπ,Κρέμα balsamico,0.2 lt,l,16.25,,xydi-balsamiko-krema-me-meli-kai-lemoni-top-200-ml
 4100006824,"Miranda biscuits, Papadopoulou (2Χ250 g)",Παπαδοπούλου,Κλασικά,0.5 kg,kg,5.96,,mpiskota-miranta-papadopoyloy-2x250-g
 4100006832,"Ground Flax Seed, Biovita (350 g)",Biovita,Σπόροι Δημητριακών,0.35 kg,kg,6.543,,linarosporos-kopanismenos-biovita-350-g
@@ -1793,7 +1794,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100017739,Frozen Zucchini and Cheese Pie Zagorisio Havelas (650g),Zagorisio,Οικογενειακές Πίτες,0.65 kg,kg,11.923,,kolokythotyropita-zagorisio-650-g
 4100017740,"Frozen Lenten Herb Pie, Zagorisio Havelas (650g)",Zagorisio,Οικογενειακές Πίτες,0.65 kg,kg,11.077,,xortopita-nhstisimh-zagorisio-650-g
 4100017742,"Traditional Potato Pie, Frozen, Saroglou (1300 g)",Σαρόγλου,Οικογενειακές Πίτες,1.3 kg,kg,8.962,,kolokythopita-katepsygmenh-xwriatikh-sarogloy-1300-g
-4100017803,Oat Cookies Coconut Violanta (200g),Βιολάντα,Κλασικά,0.2 kg,kg,7.15,,mpiskota-brwmhs-me-karyda-biolanta-200g
+4100017803,Oat Cookies Coconut Violanta (200g),Βιολάντα,Κλασικά,0.2 kg,kg,9.55,,mpiskota-brwmhs-me-karyda-biolanta-200g
 4100017809,Mussels 1/2 shell Frozen Lagakos (500g - k.v.425g),Lagakis,Γαρίδες & Όστρακα,0.425 kg,kg,13.388,,mydia-12-kelyfos-katepsygmena-lagakhs-500g-kb425g
 4100017810,Crumb Mussels Frozen Lagakos (500g - k.v.425g),Lagakis,Γαρίδες & Όστρακα,0.425 kg,kg,10.282,,mydia-psixa-katepsygmena-lagakhs-500g-kb425g
 4100017811,Argentine Frozen shrimp No2 Lagakos (850g - k.v.765g),Lagakis,Γαρίδες & Όστρακα,0.765 kg,kg,17.49,,garides-argentinhs-no2-katepsygmenes-lagakhs-850g-kb765g
@@ -1836,7 +1837,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100018311,"Frozen Pizza, Rock n' Roll, Ifantis (3x460g)",Υφαντής,Οικογενειακές Πίτσες,0.84 kg,kg,7.274,,pitsa-katepsygmenh-rock-n-roll-margherita-yfanths-2x420g
 4100018346,"Sliced cheese, Milner NOYNOY (7 slices) (175g)",Milner,Σε Φέτες,0.175 kg,kg,16.914,,tyri-se-fetes-milner-175g
 4100018353,"Soft Cookies with Chocolate Filling, Violanta (180 g)",Βιολάντα,Γεμιστά,0.18 kg,kg,11,,mpiskota-brwmhs-gemista-me-krema-sokolata-biolanta-180g
-4100018354,"Soft Cookies with Dark Chocolate Filling, Violanta (180 g)",Βιολάντα,Γεμιστά,0.18 kg,kg,8.278,,mpiskota-brwmhs-kakao-gemista-me-krema-mayrhs-sokolatas-biolanta-180g
+4100018354,"Soft Cookies with Dark Chocolate Filling, Violanta (180 g)",Βιολάντα,Γεμιστά,0.18 kg,kg,11,,mpiskota-brwmhs-kakao-gemista-me-krema-mayrhs-sokolatas-biolanta-180g
 4100018355,"Soft Cookies with Vanilla Cream Filling, Violanta (180 g)",Βιολάντα,Γεμιστά,0.18 kg,kg,11,,mpiskota-brwmhs-kakao-gemista-me-krema-banilias-biolanta-180g
 4100018358,"Mixed cake slice, Stergiou Family (80 g)",Stergiou Family,Κέικ,0.08 kg,kg,14.0,,keik-feta-anamikto-stergioy-80-g
 4100018359,"Hazelnut cream, Ferrero Nutella (400 g)",Nutella,Πραλίνες,0.4 kg,kg,12.3,,krema-foyntoykioy-ferrero-nutella-400-g
@@ -2308,7 +2309,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100024517,"Black- Eyed Peas, with Herbs, Tenacious Greek (300g)",Tenacious Greek,Σαλάτες - γευματα,0.3 kg,kg,14.0,,mayromatika-fasolakia-salata-tenacious-greek-300g
 4100024521,Ice Cream Cone with Cream & Chocolate Schar (6x70g),Schar,Πολυσυσκευασίες,0.42 lt,l,22.143,,pagwto-xwnaki-me-krema-sokolata-schar-6x70g
 4100024522,"Sandwich Ice Cream,Cream & Biscuit, Schar (8x32.5 g)",Schar,Πολυσυσκευασίες,0.26 lt,l,29.038,,pagwto-sandwich-me-krema-mpiskoto-schar-8x325g
-4100024524,"Goat's milk, with cocoa, for kids , Olympos (250ml)",OLYMPOS,Σοκολατούχο Γάλα,0.25 lt,l,4.52,,gala-katsikisio-me-kakao-paidiko-olympos-250-ml
+4100024524,"Goat's milk, with cocoa, for kids , Olympos (250ml)",OLYMPOS,Σοκολατούχο Γάλα,0.25 lt,l,4.96,,gala-katsikisio-me-kakao-paidiko-olympos-250-ml
 4100024531,Αλειφωτή με Φέτα Ήπειρος (200g),Ήπειρος,Κρεμώδη & Αλειφόμενα,0.2 kg,kg,14.25,,aleifwth-me-feta-hpeiros-200g
 4100024601,Corn waffer Agrino (120g),Agrino,Γκοφρέτες καλαμποκιού,0.12 kg,kg,13.083,,ryzogkofreta-me-kalampoki-agrino-120g
 4100024603,"Cereals, Fibre Plus , Kellogg's (375 g)",Kellogg's,Ενηλίκων,0.375 kg,kg,13.947,,dhmhtriaka-fibre-plus-kelloggs-375g
@@ -2751,6 +2752,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100138109,"Bananas (ripe) Dole (min. weight 1,3Kg)",Dole,Μπανάνες,1.3 kg,kg,1.854,,mpananes-wrimes-dole-elaxisto-baros-13kg-1
 4100138110,"Bananas (ripe) Dole (min. weight 1,35Kg)",Dole,Μπανάνες,1.35 kg,kg,2.259,,mpananes-wrimes-dole-elaxisto-baros-135kg-1
 4100138111,"Bananas (ripe) Chiquita (min. weight 1,35Kg)",Chiquita,Μπανάνες,1.35 kg,kg,1.852,,mpananes-wrimes-chiquita-elaxisto-baros-135kg
+4100138116,Organic Bananas (ripe) Dole (min. weight 500g),Dole,Βιολογικά,0.5 kg,kg,2.08,,mpananes-biologikes-wrimes-dole-elaxisto-baros-500g-1
 4100138117,Organic Bananas (ripe) Dole (min. weight 550g),Dole,Βιολογικά,0.55 kg,kg,2.091,,mpananes-biologikes-wrimes-dole-elaxisto-baros-550g-1
 4100138122,Bananas (ripe) Dole (min. weight 700g),Dole,Μπανάνες,0.7 kg,kg,2.257,,mpananes-wrimes-dole-elaxisto-baros-700g
 4100138123,Bananas (ripe) Dole (min. weight 750g),Dole,Μπανάνες,0.75 kg,kg,2.253,,mpananes-wrimes-dole-elaxisto-baros-750g-1
@@ -2915,8 +2917,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100139458,Organic Spare Ribs Evviotopoi (minimum weight 1 kg),Ευβιότοποι,Χοιρινό Κρέας,1 kg,kg,11.5,,biologika-spare-ribs-eybiotopoi-elaxisto-baros-1-kg
 4100139468,"Organic Spare Ribs Evviotopoi (minimum weight 1,1 kg)",Ευβιότοποι,Χοιρινό Κρέας,1.1 kg,kg,11.9,,biologika-spare-ribs-eybiotopoi-elaxisto-baros-11-kg
 4100139482,"Organic Tea, Earl Grey, Clipper (20pcs)",Clipper,Μαύρο,20 pcs,piece,0.175,,biologiko-tsai-earl-grey-clipper-20fak-1
-4100139485,Bananas (almost ripe) Chiquita (min. weight 1.55Kg),Chiquita,Μπανάνες,1.55 kg,kg,2.342,,
-4100139486,Bananas (almost ripe) Chiquita (min. weight 1.6Kg),Chiquita,Μπανάνες,1.6 kg,kg,2.337,,
+4100139485,Bananas (almost ripe) Chiquita (min. weight 1.55Kg),Chiquita,Μπανάνες,1.55 kg,kg,2.342,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-155kg
+4100139486,Bananas (almost ripe) Chiquita (min. weight 1.6Kg),Chiquita,Μπανάνες,1.6 kg,kg,2.337,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-16kg
 4100139490,"Espresso capsules for Iperespresso machine, Classico, Illy (18 pcs)",Illy,Κάψουλες,18 pcs,piece,0.636,,kapsoyles-espresso-classico-gia-mhxanh-iperespresso-illy-18-tem
 4100139491,"Espresso capsules for Iperespresso machine, Intenso, Illy (18 pcs)",Illy,Κάψουλες,18 pcs,piece,0.639,,kapsoyles-espresso-intenso-gia-mhxanh-iperespresso-illy-18-tem
 4100139492,"Espresso capsules for Iperespresso machine, Lungo, Illy (18 pcs)",Illy,Κάψουλες,18 pcs,piece,0.642,,kapsoyles-espresso-lungo-gia-mhxanh-iperespresso-illy-18-tem
@@ -4330,7 +4332,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100146367,Organic Rice Wafer with Black Chocolate Cover Bioagros (100g),Βιοαγρός,Γκοφρέτες Ρυζιού,0.1 kg,kg,25.9,,biologikh-ryzogkofreta-me-epikalypsh-mayrhs-sokolatas-bioagros-100g
 4100146374,Mills Arctic Caviar (185g),Mills,Gourmet,0.185 kg,kg,24.054,,xabiari-ixthyokalliergeias-norbhgias-mills-arctic-caviar-185g
 4100146375,Myzithra Dry Grated Mevgal Cheese (200g),Μεβγάλ,Τριμμένα,0.2 kg,kg,13.25,,tyri-myzhthra-xhrh-trimmenh-mebgal-200g
-4100146376,Nuts Bites Tomato-pepper-onion The Manna Bites 110g,Το Μάννα,Μπουκιές,0.11 kg,kg,12.818,,paximadakia-mpoykies-tomata-piperia-kremmydi-to-manna-dagkwto-110g
+4100146376,Nuts Bites Tomato-pepper-onion The Manna Bites 110g,Το Μάννα,Μπουκιές,0.11 kg,kg,17.091,,paximadakia-mpoykies-tomata-piperia-kremmydi-to-manna-dagkwto-110g
 4100146379,Cottage Cheese President (180g),President,Κρεμώδη & Αλειφόμενα,0.18 kg,kg,12.5,,tyri-cottage-president-180g
 4100146393,Papadimitriou Balsamic Cream with Stevia (250ml),Papadimitriou,Κρέμα balsamico,0.25 lt,l,13.56,,krema-balsamikoy-me-stebia-papadhmhtrioy-250ml
 4100146394,Κρέμα Βαλσάμικου Ρόδι με Στέβια Παπαδημητρίου (250ml),Papadimitriou,Κρέμα balsamico,0.25 lt,l,14.8,,krema-balsamikoy-rodi-me-stebia-papadhmhtrioy-250ml
@@ -4656,7 +4658,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100147371,Zeas Caramelgos Sliced Bread (500g),Καραμολέγκος,Επιλεγμένα - Pemium,0.5 kg,kg,4.7,,pswmi-se-fetes-karamolegkos-zeas-500g
 4100147373,Sliced Bread High Protein Caramel (500g),Καραμολέγκος,Επιλεγμένα - Pemium,0.5 kg,kg,3.9,,pswmi-se-fetes-high-protein-karamolegkos-340g
 4100147391,Cauliflower Organic Imported (min. weight 350g),Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.35 kg,kg,4.086,,koynoypidi-biologiko-ellhniko-elaxisto-baros-350g-2
-4100147396,Halvas Olympos Dark Chocolate and Salted Caramel Olympos (300g),OLYMPOS,"Χαλβάς, Λουκούμια, Μαστίχες",0.3 kg,kg,18.6,,xalbas-mayrh-sokolata-kai-almyrh-karamela-olympos-300g
+4100147396,Halvas Olympos Dark Chocolate and Salted Caramel Olympos (300g),OLYMPOS,"Χαλβάς, Λουκούμια, Μαστίχες",0.3 kg,kg,19.767,,xalbas-mayrh-sokolata-kai-almyrh-karamela-olympos-300g
 4100147399,Γάλα Του Τόπου Μας Ελαφρύ λιπαρά Δέλτα (500ml),Δέλτα,Γάλα και Φυτικά Ροφήματα,0.5 lt,l,2.52,,gala-toy-topoy-mas-elafry-delta-500ml
 4100147400,Γάλα Του Τόπου Μας Πλήρες Δέλτα (500ml),Δέλτα,Γάλα και Φυτικά Ροφήματα,0.5 lt,l,2.52,,gala-toy-topoy-mas-plhres-delta-500ml
 4100147401,Spread Product Super Spread Biscuit & Tahini Olympus (350g),OLYMPOS,Διάφορα είδη επάλειψης,0.35 kg,kg,12.143,,proion-epaleipshs-super-spread-mpiskoto-taxini-olympos-350g
@@ -4881,7 +4883,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100148170,Almito Sundried Tomatoes with Herb Mixture (320g),Almito,Τουρσί,0.32 kg,kg,12.375,,liastes-tomates-me-meigma-botanwn-almito-280g
 4100148172,Mutevelis Grilled Smoked Pork (240gr),Μουτεβελής,Ζαμπόν,0.24 kg,kg,21.583,,xoiromeri-kapnisto-sth-sxara-moytebelhs-240gr
 4100148173,Sundried Tomatoes with Almito Cream Cheese Filling (320g),Almito,Τουρσί,0.32 kg,kg,15.438,,liastes-tomates-me-gemish-kremas-tyriwn-almito-320g
-4100148174,"Traditional Sheep-Milk Yoghurt, Olympos (200 g)",OLYMPOS,Πρόβειο,0.2 kg,kg,7.5,,giaoyrti-paradosiako-probeio-olympos-200-g
+4100148174,"Traditional Sheep-Milk Yoghurt, Olympos (200 g)",OLYMPOS,Πρόβειο,0.2 kg,kg,8.25,,giaoyrti-paradosiako-probeio-olympos-200-g
 4100148176,"Sheeps Milk Yoghurt, Traditional, law fat, Rodopi (200 g)",RODOPI,Πρόβειο,0.2 kg,kg,8.25,,giaoyrti-probeio-paradosiako-elafry-rodoph-200g
 4100148177,Almito Capers in Brine (106ml),Almito,Τουρσί,0.105 lt,l,21.81,,kaparh-se-almh-almito-106ml
 4100148186,Σφολιατίνες Millefoglie Matilde Vicenzi (125g),Matilde Vicenzi,Σφολιατίνες,0.125 kg,kg,22.08,,sfoliatines-millefoglie-matilde-vicenzi-125g
@@ -5122,6 +5124,9 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100149151,"Traditional Sheep-Milk Yoghurt, Koukakis Farm (220 g)",Koukakis Farm,Πρόβειο,0.22 kg,kg,8.636,,giaoyrti-paradosiako-probeio-farma-koykakh-220-g
 4100149152,Twisted Pasta with Tomato Melissa (400g),Melissa,Πένες & ριγκατόνι,0.4 kg,kg,3.825,,strifto-zymariko-me-tomata-melissa-400g
 4100149153,Fusilli With Beetroot Μelissa (400g),Melissa,Πένες & ριγκατόνι,0.4 kg,kg,3.825,,strifto-zymariko-me-pantzari-melissa-400-g
+4100149159,Honey Cookies (melomakarona) Violanta (350g),Βιολάντα,Γλυκά,0.35 kg,kg,9.657,,melomakarona-biolanta-350g
+4100149160,Honey Cookies with Chocolate (melomakarona) Violanta (350g),Βιολάντα,Γλυκά,0.35 kg,kg,11.714,,melomakarona-me-epikalypsh-sokolatas-biolanta-350g
+4100149161,Sugared Bun (Kourabiedes) Violanta (270g),Βιολάντα,Γλυκά,0.27 kg,kg,13.0,,koyrampiedes-biolanta-270g
 4100149162,"Spinach with Mouth-watering Frozen ""Let's Cook"" Barba Stathis (1 kg)",Μπάρμπα Στάθης,Με λαχανικά,1 kg,kg,6.62,,spanaki-me-maytomatika-katepsygmenes-as-mageirepsoyme-mparmpa-stathhs-1-kg
 4100149163,Greek Traditional Coffee Island Coffee (170g),Coffee Island,Ελληνικός,0.17 kg,kg,15.529,,kafes-ellhnikos-paradosiakos-coffee-island-170g-1
 4100149164,Rye Rusk To Manna (280 g),Το Μάννα,Παξιμάδια,0.28 kg,kg,9.536,,paximadi-sikalews-to-manna-280-g
@@ -5438,7 +5443,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100149932,"Spearmint, Helios (60g)",Ήλιος,Δυόσμος,0.03 kg,kg,105,,dyosmos-hlios-60g
 4100149933,Bar Cookies and Cream Protein Go On Protein 50% (40g),Go On,Μπάρες δημητριακών,0.04 kg,kg,51.5,,mpara-prwteinhs-me-mpiskoto-kai-krema-go-on-protein-50-40g
 4100149934,Instant Protein Drink with Chocolate Go On (450g),GO ON,Διάφορα,0.45 kg,kg,46.667,,stigmiaio-rofhma-prwteinhs-me-sokolata-go-on-450g
-4100149935,Go On Instant Protein Drink with Vanilla (450g),GO ON,Διάφορα,0.45 kg,kg,21.311,,stigmiaio-rofhma-prwteinhs-me-banilia-go-on-450g
+4100149935,Go On Instant Protein Drink with Vanilla (450g),GO ON,Διάφορα,0.45 kg,kg,46.667,,stigmiaio-rofhma-prwteinhs-me-banilia-go-on-450g
 4100149936,Bar Chocolate with Peanut and Soft Caramel Choco Fun (216g),Go On,Μπάρες δημητριακών,0.216 kg,kg,13.472,,mpara-sokolatas-me-fystiki-kai-malakh-karamela-choco-fun-216g
 4100149937,Bar Chocolate with Soft Caramel Choco Fun (216g),Go On,Μπάρες δημητριακών,0.216 kg,kg,13.472,,mpara-sokolatas-me-malakh-karamela-choco-fun-216g
 4100149939,Bar Milk Chocolate Coconut Choco Fun (175g),Go On,Μπάρες δημητριακών,0.175 kg,kg,14.229,,mpara-me-sokolata-galaktos-kai-karyda-choco-fun-175g
@@ -5685,7 +5690,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100150575,"Cereals, Nesquik, Nestle (500g)",Nesquik,Παιδικά,0.5 kg,kg,6.8,,dhmhtriaka-nesquik-nestle-500g
 4100150582,Hot Sauce Original Cholula (150ml),Cholula,Για κρέας,0.15 lt,l,34.6,,saltsa-kayterh-original-cholula-150ml-1
 4100150583,Cholula Chili and Garlic Hot Sauce (150ml),Cholula,Για κρέας,0.15 lt,l,34.6,,saltsa-kayterh-me-tsili-kai-skordo-cholula-150ml-1
-4100150585,"Biscotti with Almond and Olive Oil, To Manna (110g)",Το Μάννα,Γλυκά,0.11 kg,kg,13,,biscotti-me-amygdalo-kai-elaiolado-to-manna-110g
+4100150585,"Biscotti with Almond and Olive Oil, To Manna (110g)",Το Μάννα,Γλυκά,0.11 kg,kg,23.636,,biscotti-me-amygdalo-kai-elaiolado-to-manna-110g
 4100150586,"Biscotti with Chocolate Chips, To Manna (110g)",Το Μάννα,Γλυκά,0.11 kg,kg,22.636,,biscotti-me-kommatia-sokolatas-to-manna-160g-1
 4100150587,"Pasta for Kids, Bluey, Melissa Pasta kids (400 g)",Melissa,Παιδικά,0.4 kg,kg,3.35,,zymarika-gia-paidia-bluey-melissa-pasta-kids-400-g
 4100150588,"Pasta for Kids, Paw Patrol, Melissa Pasta kids (400 g)",Melissa,Παιδικά,0.4 kg,kg,3.35,,zymarika-gia-paidia-paw-patrol-melissa-pasta-kids-400-g
@@ -5717,7 +5722,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100150646,"Noodles in Cup with Chicken Yakitory, Soba (89g)",SOBA,Άπω Ανατολής,0.089 kg,kg,26.966,,soba-noyntls-yakitori-kotopoylo-se-cup-nissin-89g
 4100150647,"Stir-Fry Sauce, Teriyaki, Blue Dragon (120 g)",Blue Dragon,Άπω Ανατολής,0.12 kg,kg,14.583,,wok-sws-terigiaki-blue-dragon-120g
 4100150648,"Sugar with Vanillin Aroma Vahine (5 x 7,5 g)",Vahine,Ακατέργαστη,0.0375 kg,kg,63.2,,zaxarh-me-arwma-banilinhs-vahine-5-x-75-g
-4100150650,"Protein Mixture for Pancakes & Waffles, 1-2-Bake, Jotis (300g)",Γιώτης,Μείγμα για σουφλέ,0.3 kg,kg,8.9,,
+4100150650,"Protein Mixture for Pancakes & Waffles, 1-2-Bake, Jotis (300g)",Γιώτης,Μείγμα για σουφλέ,0.3 kg,kg,6.667,,migma-me-prwteinh-gia-pancakes-kai-bafles-1-2-bake-protein-giwths-300g
 4100150651,"Cinnamon Rolls With Cinnamon & Sugar, Alfa (6x570 gr)",Alfa,"Πίτες, Φύλλο Πίτας & Ζύμες",3.42 kg,kg,1.798,,rolakia-kanelas-me-kanela-zaxarh-alfa-6-temaxia-570-gr
 4100150652,"Pizza Rolls Margherita, Alfa (6x570 gr)",Alfa,Κρουασάν,3.42 kg,kg,1.643,,rolakia-pitsa-margarita-alfa-6x570-gr
 4100150653,"Pizza Rolls Mediterranian, Alfa (6x570 gr.)",Alfa,Κρουασάν,3.42 kg,kg,1.643,,rolakia-pitsa-mesogeiakh-alfa-6x570-gr
@@ -5780,7 +5785,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100150760,"Minis Wafers with Milk Chocolate, Manner (5x25g)",Manner,Γκοφρέτες,0.125 kg,kg,14,,gkofretes-minis-me-sokolata-galaktos-manner-5x25g
 4100150761,"Frozen Quiche Lorraine Tart, Marie Surgeles (400g)",Ηar-ma Fruits,Κατεψυγμένα Γλυκά,0.4 kg,kg,21.225,,katepsygmenh-tarta-quiche-lorraine-marie-surgeles-400g
 4100150762,"Soya Dessert with Blueberry Flavor, Alpro (500 g)",Alpro,Φυτικά επιδόρπια,0.5 kg,kg,7.6,,fytiko-epidorpio-sogias-me-geysh-myrtillo-500-g
-4100150763,"Soya Dessert Sugar-Free, Alpro (400 g)",Alpro,Φυτικά επιδόρπια,0.4 kg,kg,7.5,,
+4100150763,"Soya Dessert Sugar-Free, Alpro (400 g)",Alpro,Φυτικά επιδόρπια,0.4 kg,kg,7.5,,fytiko-epidorpio-sogias-xwris-zaxarh-alpro-400-g
 4100150764,Wafer Choco Brownie Manner (75g),Manner,Γκοφρέτες,0.075 kg,kg,13.067,,gkofreta-brownie-me-sokolata-manner-75-g
 4100150765,Praline Chocolates Victor Schmidt (264g),Victor Schmidt,Σοκολατάκια,0.264 kg,kg,23.977,,sokolatakia-me-pralina-victor-schmidt-264g
 4100150767,Panettone Chestnut AUGUSTA (750g),Augusta,Κέικ,0.75 kg,kg,38.333,,panettone-kastano-augusta-100g
@@ -5808,7 +5813,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100150812,"Tea, Yellow Label Lipton (25 sachets x 1.5 g)",Lipton,Μαύρο,0.038 kg,kg,62.368,,tsai-yellow-label-lipton-25-fak-x-15-g
 4100150814,"Organic Onions Special for Greek Stew (minimum weight 1,750 Kg)",Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.75 kg,kg,1.651,,kremmydia-biologika-eidika-gia-stifado-ellhnika-elaxisto-baros-1750-kg
 4100150816,"Farina Family Pack, Red, Jotis (3x500g)",Γιώτης,Φαρίνα,1.5 kg,kg,1.387,,farina-kokkinh-oikogeneiakh-syskeyasia-giwths-3x500g
-4100150817,"All-purpose flour, Jotis (3x1kg)",Γιώτης,Για όλες τις χρήσεις,3 kg,kg,1.14,,aleyri-gia-oles-tis-xrhseis-oikogeneiakh-syskeyasia-giwths-3x1kg
+4100150817,"All-purpose flour, Jotis (3x1kg)",Γιώτης,Για όλες τις χρήσεις,3 kg,kg,0.97,,aleyri-gia-oles-tis-xrhseis-oikogeneiakh-syskeyasia-giwths-3x1kg
 4100150823,Organic Greek Endives (minimum weight 250g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.25 kg,kg,3.4,,biologika-antidia-ellhnika-elaxisto-baros-250g
 4100150827,"Milk Chocolate with Srrawberry and biscuit filling, Break, ION (100g)",ION,Γάλακτος,0.1 kg,kg,24.8,,sokolata-galaktos-me-gemish-fraoyla-kai-mpiskoto-break-ion-100g
 4100150828,"Milk Chocolate Dubai Style, Break, ION (100g)",ION,Γάλακτος,0.1 kg,kg,46.5,,sokolata-galaktos-dubai-style-break-ion-100g
@@ -5869,7 +5874,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100150953,Alfa Margarita Pinsa (430g),Alfa,Οικογενειακές Πίτσες,0.43 kg,kg,13.209,,pinsa-margarita-alfa-430g
 4100150954,Pepper pie Tsalakoti Pelion Alfa (850g),Alfa,Οικογενειακές Πίτες,0.85 kg,kg,7.047,,piperopita-tsalakwth-phlioy-alfa-850g
 4100150966,Halva with Speculoos Biscuit Filling Olympos (300g),OLYMPOS,"Χαλβάς, Λουκούμια, Μαστίχες",0.3 kg,kg,13.033,,xalbas-me-gemish-mpiskoto-speculoos-olympos-300g
-4100150967,"Halva mini Chocolate Strawberry and Banana multipack, Olympos (8x20g)",OLYMPOS,"Χαλβάς, Λουκούμια, Μαστίχες",0.16 kg,kg,20.5,,xalbas-mini-sokolata-fraoyla-kai-mpanana-polysyskeyasia-olympos-8x20g
+4100150967,"Halva mini Chocolate Strawberry and Banana multipack, Olympos (8x20g)",OLYMPOS,"Χαλβάς, Λουκούμια, Μαστίχες",0.16 kg,kg,21.5,,xalbas-mini-sokolata-fraoyla-kai-mpanana-polysyskeyasia-olympos-8x20g
 4100150968,"Olives from Kalamata, Pitted, in a Xenia Bag (50 g)",Xenia,Ελιές,0.5 kg,kg,2.4,,elies-kalamwn-ekpyrhnwmenes-xwris-koykoytsi-se-sakoyla-xenia-50-g
 4100150969,"Vanilla Halva in Vacuum, Olympos (350g)",OLYMPOS,"Χαλβάς, Λουκούμια, Μαστίχες",0.35 kg,kg,10.4,,xalbas-banilia-se-vacuum-olympos-350g
 4100150970,"Cocoa Halva in Vacuum, Olympos (350g)",OLYMPOS,"Χαλβάς, Λουκούμια, Μαστίχες",0.35 kg,kg,10.4,,xalbas-kakao-se-vacuum-olympos-350g
@@ -6125,6 +6130,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100151538,Chocolate and Caramel Tartlets Bonne Maman (135g),Bonne Maman,Κουλουράκια & Βουτήματα,0.135 kg,kg,18,,tarta-sokolata-kai-karamela-bonne-maman-135g
 4100151543,"Plan(e)t Chocolate & Peanut Butter Protein Ice Cream, Sugar Free (420ml)",Plan(e)t,Κύπελα,0.42 lt,l,20.119,,pagwto-chocolate-penut-butter-protein-xwris-zaxarh-planet-420ml
 4100151561,"Chocolate Cookies with Vanilla Filling, Mini Biobis (85g)",Biobis,Γεμιστά,0.085 kg,kg,42.118,,mpiskota-sokolatas-me-gemish-banilia-mini-biobis-85g
+4100151563,Pork Chop (Tsekourati) Elassonas Farm (minimum weight 350g),Elassona Farm,Χοιρινό Κρέας,0.35 kg,kg,13,,xoirinh-spalomprizola-tsekoyrath-farma-elassonas-elaxisto-baros-350g
 4100151565,Sweet Baby Ray's Barbecue Sauce (510g),Condito,Για κρέας,0.51 kg,kg,10.98,,saltsa-mparmpekioy-swrt-baby-rays-510g
 4100151568,Greek Coffee Loumidis Ekastos Vanilla (90g),Λουμίδης Παπαγάλος,Ελληνικός,0.096 kg,kg,27.292,,ellhnikos-kafes-loymidhs-ekastos-banilia-90g
 4100151569,Greek Coffee Loumidis Ekastos Hazelnut With Chocolate (90g),Λουμίδης Παπαγάλος,Ελληνικός,0.096 kg,kg,27.292,,kafes-ellhnikos-loymidhs-ekastos-foyntoyki-me-sokolata-90g
@@ -6271,11 +6277,11 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100151831,Psarodimos Frozen Sea Bream Fillet (2x125g),Ψαροδήμος,Έτοιμα Γεύματα Ψαριών & Θαλασσινών,0.25 kg,kg,37.76,,katepsygmeno-fileto-tsipoyras-psarodhmos-2x125g
 4100151832,"Pre-cooked whole sea bass fillet, grilled by Psarodimos (480g)",Ψαροδήμος,Έτοιμα Γεύματα Ψαριών & Θαλασσινών,0.48 kg,kg,24.354,,propshmeno-oloklhro-fileto-labraki-sth-sxara-psarodhmos-480g
 4100151833,Choriatiko Phyllo Spitiki Zymi (500g),Σπιτική Ζύμη,"Χωριάτικο, παραδοσιακό",0.5 kg,kg,6.96,,fyllo-xwriatiko-spitikh-zymh-500g
-4100151834,Fytro Unrefined Brown Sugar (1kg),Fytro,Ακατέργαστη,1 kg,kg,2.1,,
+4100151834,Fytro Unrefined Brown Sugar (1kg),Fytro,Ακατέργαστη,1 kg,kg,2.1,,zaxarh-kastanh-akatergasth-fytro-1kg
 4100151835,Fytro Oat Flakes with Red Fruits (500g),Fytro,Βρώμη,0.5 kg,kg,4.6,,nifades-brwmhs-me-kokkina-froyta-fytro-500g
 4100151836,Fytro Granola Crunchy Oat Bites with Chocolate (375g),Fytro,Βρώμη,0.375 kg,kg,9.947,,traganes-mpoykies-brwmhs-me-sokolata-granola-fytro-375g
 4100151837,Fytro Crunchy Oat Granola Bites (375g),Fytro,Βρώμη,0.375 kg,kg,9.04,,traganes-mpoykies-brwmhs-granola-fytro-375g
-4100151838,Crunchy Oat Bites with Milk Chocolate Granola (375g),Fytro,Βρώμη,0.375 kg,kg,6.453,,traganes-mpoykies-brwmhs-me-sokolata-galaktos-granola-375g
+4100151838,Crunchy Oat Bites with Milk Chocolate Granola (375g),Fytro,Βρώμη,0.375 kg,kg,9.947,,traganes-mpoykies-brwmhs-me-sokolata-galaktos-granola-375g
 4100151839,Fytro Crunchy Oat & Nut Granola Clusters (375g),Fytro,Βρώμη,0.375 kg,kg,9.947,,traganes-mpoykies-brwmhs-me-xhroys-karpoys-granola-375g
 4100151840,Fytro Bran Flakes (375g),Fytro,Βρώμη,0.5 kg,kg,6.9,,nifades-olikhs-aleshs-bran-flakes-fytro-375g
 4100151841,Fytro Gluten-Free Corn Cakes (110g),Fytro,Γκοφρέτες καλαμποκιού,0.11 kg,kg,15.182,,kalampogkofretes-xwris-gloytenh-fytro-110g
@@ -6564,6 +6570,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100152326,La Bottega della Torta Lemon Flavoured Cake (400g),La Bottega della Torta,Κέικ,0.4 kg,kg,8.9,,keik-me-geysh-lemoni-la-bottega-della-torta-400g
 4100152327,La Bottega della Torta Chocolate Flavoured Cake (400g),La Bottega della Torta,Κέικ,0.4 kg,kg,8.9,,keik-me-geysh-sokolatas-la-bottega-della-torta-400g
 4100152328,Asolo Dolce Paste de Tegam (200g),Asolo Dolce,Σφολιατίνες,0.2 kg,kg,7.35,,sfoliatines-asolo-dolce-200g
+4100152329,Delicate Savoyard Biscuits (200 g),Delicate,Σαβαγιάρ,0.2 kg,kg,8.65,,mpiskota-sabagiar-delicate-200-g
 4100152330,Labeyrie Gourmet Wild Pacific Smoked Salmon (75g),Labeyrie,Ψάρια καπνιστά,0.075 kg,kg,114.0,,kapnistos-agrios-solomos-eirhnikoy-gourmet-wild-labeyrie-75g
 4100152331,Labeyrie Scottish Refine Smoked Salmon (75g),Labeyrie,Ψάρια καπνιστά,0.075 kg,kg,129.333,,kapnistos-solomos-skwtias-scotish-refine-labeyrie-75g
 4100152332,Organic Greek Fuji Apples (minimum weight 700g),Bio Plus,Μήλα,0.7 kg,kg,5.5,,
@@ -6632,6 +6639,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100152420,Frozen Phyllo Pastry Zagorisio Ηavelas (450 g),Zagorisio,Κρούστας,0.75 kg,kg,4,,fyllo-kroystas-katepsygmeno-zagorisio-xabelas-450g
 4100152421,Frozen Kataifi Pastry Zagorisio Ηavelas (500g),Zagorisio,"Καταΐφι, Βηρυτού",0.5 kg,kg,7.2,,fyllo-kataifi-katepsygmeno-zagorisio-xabelas-450g
 4100152424,"Organic Greek Pomegranate (min. weight 1,25kg)",Bio Plus,"Ρόδια, Κυδώνια, Κουμκουάτ",1.25 kg,kg,5,,rodi-biologiko-ellhniko-elaxisto-baros-125kg
+4100152426,"Bran Cookies Filled with Bitter Chocolate ""Pityron"" Violanta (136 g)",Βιολάντα,Γεμιστά,0.136 kg,kg,11.912,,mpiskota-pitoyroy-gemista-me-bitter-sokolata-pityron-biolanta-136-g
+4100152427,"Bran Cookies Filled with Tahini ""Pityron"" Violanta (136 g)",Βιολάντα,Γεμιστά,0.136 kg,kg,11.912,,mpiskota-pitoyroy-gemista-me-taxini-pityron-biolanta-136-g
 4100152432,Labeyrie Duck Foie Gras (80g),Labeyrie,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.08 kg,kg,225.625,,foya-gkra-papias-foie-gras-labeyrie-80g
 4100152433,Labeyrie Goose Foie Gras (80g),Labeyrie,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.08 kg,kg,225.625,,foya-gkra-xhnas-foie-gras-labeyrie-80g
 4100152435,Coco Pops Kellogg’s (330g),Kellogg's,Muesli,0.33 kg,kg,14.667,,dhmhtriaka-coco-pops-kelloggs-330g-1
@@ -6639,6 +6648,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100152442,Organic Greek Fuji Apples (minimum weight 1.2kg),Bio Plus,Μήλα,1.2 kg,kg,5.5,,mhla-fuji-biologika-ellhnika-elaxisto-baros-12kg
 4100152444,Imported Organic Zucchini (minimum weight 850 g),Bio Plus,"Πιπεριές, Μελιτζάνες, Κολοκυθάκια",0.85 kg,kg,6.8,,kolokythakia-biologika-eisagwghs-elaxisto-baros-850g-1
 4100152446,Organic Greek Sow Thistle Greens (minimum weight 600g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.6 kg,kg,3.6,,xorta-zwxoi-biologika-ellhnika-elaxisto-baros-600g-1
+4100152448,Blinis for Canapes Labeyrie (168 g),Labeyrie,Ψωμί & Πίτες,0.168 kg,kg,21.726,,pswmakia-blinis-gia-kanapedakia-labeyrie-168-g
+4100152450,"Evrytania Sausage with Paprika ""Handmade"" Stremmenos (300 g)",Αλλαντοποιείο Στρεμμένου,Λουκάνικα,0.3 kg,kg,19.933,,loykaniko-eyrytanias-me-paprika-xeiropoihto-stremmenos-300-g
 4100152455,Organic Greek Thin Potatoes (min. weight 1.65kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.65 kg,kg,2.4,,patates-psiles-foyrnoy-biologikes-ellhnikes-elaxisto-baros-165kg-1
 4100152456,"Organic Zucchini, Imported (minimum weight 1.6kg)",Bio Plus,"Πιπεριές, Μελιτζάνες, Κολοκυθάκια",1.6 kg,kg,6.8,,kolokythakia-biologika-eisagwghs-elaxisto-baros-16kg
 4100152470,Organic Greek Sow Thistle Greens (minimum weight 450g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.45 kg,kg,3.6,,xorta-zwxoi-biologika-ellhnika-elaxisto-baros-450g-1
@@ -6648,6 +6659,12 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100152474,Organic Imported Zucchini (minimum weight 750g),Bio Plus,"Πιπεριές, Μελιτζάνες, Κολοκυθάκια",0.75 kg,kg,6.8,,kolokythakia-biologika-eisagwghs-elaxisto-baros-750g-2
 4100152475,Organic Greek Santa Maria Pears (minimum weight 1.25Kg),Bio Plus,Αχλάδια,1.25 kg,kg,4,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-125kg
 4100152476,Organic Greek Fuji Apples (minimum weight 1.4kg),Bio Plus,Μήλα,1.4 kg,kg,5.5,,mhla-fuji-biologika-ellhnika-elaxisto-baros-14kg
+4100152477,Organic Greek Fuji Apples (minimum weight 1.35kg),Bio Plus,Μήλα,1.35 kg,kg,5.504,,mhla-fuji-biologika-ellhnika-elaxisto-baros-135kg
+4100152478,Celery Root Organic Greek (Minimum Weight 500g),Bio Plus,Πράσα,0.5 kg,kg,2.6,,selinoriza-biologikh-ellhnikh-elaxisto-baros-500g
+4100152479,Organic Greek Wild Greens (minimum weight 400g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.4 kg,kg,2.6,,xorta-goylia-biologika-ellhnika-elaxisto-baros-400g
+4100152480,Organic Greek Wild Greens (minimum weight 500g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.5 kg,kg,2.6,,xorta-goylia-biologika-ellhnika-elaxisto-baros-500g
+4100152481,"Organic Greek Beans, Borlotti-type, (min. weight 1.0kg)",Bio Plus,"Φασολάκια, Μπάμιες, Κουκιά",1 kg,kg,6,,fasolakia-mparmpoynia-biologika-ellhnika-elaxisto-baros-10kg
+4100152486,Fresh Chicken Thighs from Arta (minimum weight 1100g),Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,1.1 kg,kg,4.264,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-1100g
 4110000328,"Venus Spa Breeze Replacement Blades, Gillette, 2 packs -4 (2Χ4 pcs)",Gillette,Ξυραφάκια,8 pcs,piece,3.172,,antallaktika-xyrafakia-venus-spa-breeze-gillette-2-sysk-4-2x4tem
 4110000329,"Venus Replacement Blades, Gillette, 2 packs -4 (2Χ4 pcs)",Gillette,Ξυραφάκια,8 pcs,piece,2.623,,antallaktika-xyrafakia-venus-gillette-2sysk-42x4tem
 4110000431,"Napolitana Sauce, Barilla (2x400g) 2pcs -0,70€",Barilla,Για ζυμαρικά,0.8 kg,kg,6.6,,saltsa-napolitana-barilla-2-tem-070-2x400-g
@@ -7829,6 +7846,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4200017237,Malagousia White Wine Ktima Gerovassiliou 2026 (750 ml),Κτήμα Γεροβασιλείου,Λευκά Κρασιά,0.75 lt,l,30.133,,oinos-leykos-malagoyzia-kthma-gerobasileioy-2026-750-ml
 4200017238,Biblia Chora White Wine 2026 (750 ml),Κτήμα Βίβλια Χώρα,Λευκά Κρασιά,0.75 lt,l,27.44,,oinos-leykos-biblia-xwra-2026-750-ml
 4200017240,"Amigdalies Rose Wine, Ktima Avantis 2026 (750 ml)",Κτήμα Avantis,Ροζέ Κρασιά,0.75 lt,l,12.067,,oinos-roze-amygdalies-kthma-abantis-2026-750-ml
+4200017242,Boutari Cretan Red Wine 2025 (750 ml),Μπουτάρη,Κόκκινα Κρασιά,0.75 lt,l,9.6,,oinos-erythros-krhtikos-mpoytarh-2025-750-ml
+4200017244,Boutari Simio Stixis Red Wine 2024 (750 ml),Μπουτάρη,Κόκκινα Κρασιά,0.75 lt,l,11.133,,oinos-erythros-shmeio-stixhs-mpoytarh-2024-750-ml
 4300000064,"Baby wipes with lid, Endless (72 pcs)",Endless,Μωρομάντηλα,72 pcs,piece,0.023,,mwromanthla-me-kapaki-endless-72-tem
 4300000080,"Sanitary Pads, Goodnight Maxi Libresse (10 pcs)",Libresse,Σερβιέτες,10 pcs,piece,0.158,,serbietes-goodnight-maxi-libresse-10-tem
 4300000087,"Panty Liners, Normal Eco Libresse (32 pcs)",Libresse,Σερβιετάκια,32 pcs,piece,0.052,,serbietakia-normal-eco-libresse-32-tem
@@ -8519,7 +8538,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4300007226,"Micellar Water, Essere (500ml)",Essere,"Λοσιόν, Γαλακτώματα & Μάσκες Προσώπου",0.5 lt,l,28.98,,losion-katharismoy-micellar-essere-500ml
 4300007244,Elastic Strips Hansaplast (20pcs),Hansaplast,Επιθέματα & Επίδεσμοι,20 pcs,piece,0.151,,epithemata-elastika-hansaplast-20tem
 4300007247,"Lip Oil, Sweet Nude, Liposan (5,5ml)",Liposan,Μακιγιάζ,1 pcs,piece,7.33,,elaio-xeiliwn-sweet-nude-liposan-55ml
-4300007249,"Cryotherapy Face Mask for Restoration of Elasticity, Hyaluron Cellular Filler Nivea (1pc)",Nivea,Κρέμες Προσώπου,1 pcs,piece,1.96,,
+4300007249,"Cryotherapy Face Mask for Restoration of Elasticity, Hyaluron Cellular Filler Nivea (1pc)",Nivea,Κρέμες Προσώπου,1 pcs,piece,1.96,,yfasmatinh-maska-kryotherapeias-gia-epanafora-elastikothtas-hyaluron-cellular-filler-nivea-1tem
 4300007257,"Men's Deodorant Roll-On, Cool Kick Fresh, Nivea Men (50ml)",Nivea,Roll on,0.05 lt,l,59.6,,andriko-aposmhtiko-roll-on-cool-kick-fresh-nivea-men-50ml
 4300007268,Kid's Mouthwash Minion Colgate (250ml),Colgate,Παιδική Στοματική Υγιεινή,0.25 lt,l,9,,paidiko-stomatiko-dialyma-minion-colgate-250ml
 4300007273,"Antibacterial Hand Wipes with Green Fragrance, Septona (60pcs)",Septona,Χαρτομάντηλα & Υγρά Μαντηλάκια,60 pcs,piece,0.022,,antibakthriaka-manthlakia-xeriwn-me-arwma-prasino-mhlo-septona-60tem
