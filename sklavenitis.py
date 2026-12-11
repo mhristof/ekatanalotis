@@ -13,7 +13,7 @@ SECTIONS = [
     "galata-rofimata-chymoi-psygeioy",
     "giaoyrtia-kremes-galaktos-epidorpia-psygeioy",
     "turokomika-futika-anapliromata",
-    "ayga-voytyro-nopes-zymes-zomoi",
+    "ayga-voytyra-margarines-nopes-zymes-zomoi-psygeioy",
     "allantika",
     "orektika-delicatessen",
     "etoima-geymata",
@@ -90,4 +90,13 @@ def fetch_page(section, page):
 
 
 def sklavenitis(sections=None, max_pages=None):
-    return net.crawl("sklavenitis", sections or SECTIONS, fetch_page, max_pages)
+    # the redesigned site (2026-12) answers 403 to the default 16 requests
+    # in flight, which the old one never did
+    return net.crawl(
+        "sklavenitis",
+        sections or SECTIONS,
+        fetch_page,
+        max_pages,
+        page_workers=2,
+        section_workers=2,
+    )
