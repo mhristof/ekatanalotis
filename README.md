@@ -94,10 +94,17 @@ site search.
   `publish.py build`'s files on GitHub Pages
   (https://mhristof.github.io/ekatanalotis/).
 - `test.yml`: tests on branches and pull requests, github runners only.
-- `release.yml`: a version tag (`1.0.0`, the same as
-  `extension/manifest.json`'s `version`) makes a GitHub release with what
-  a Chrome Web Store upload needs attached: the zip (`make extension-zip`),
-  `store/screenshot-*.png`, the 128px icon and `store/listing.md`.
+- `release.yml`: a new `version` in `extension/manifest.json` pushed to
+  main (or a tag of it, `1.0.0`) makes a GitHub release with the zip
+  (`make extension-zip`), `store/screenshot-*.png`, the 128px icon and
+  `store/listing.md`, and uploads the zip to the Chrome Web Store for
+  review (`scripts/cws_upload.py`, API v2); it is published as soon as it
+  passes. The upload needs a Google Cloud service account with the Chrome
+  Web Store API enabled and no roles, added in the Developer Dashboard's
+  Account page; its JSON key in the `CWS_SERVICE_ACCOUNT_KEY` secret
+  (`gh secret set CWS_SERVICE_ACCOUNT_KEY < key.json`), and the
+  `CWS_PUBLISHER_ID` and `CWS_ITEM_ID` variables. Without them the upload
+  step is skipped.
 
 Both scrape jobs commit `smdata/` and `catalog/` through
 `scripts/commit_push.sh`.

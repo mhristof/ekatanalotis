@@ -1,11 +1,19 @@
 name: Release
 
-# a version tag (1.0.0) makes a GitHub release with what a Chrome Web Store
-# upload needs attached: the zip (make extension-zip), the screenshots, the
-# store icon and the listing text
+# a new extension version makes a GitHub release with what a Chrome Web
+# Store upload needs attached (the zip from make extension-zip, the
+# screenshots, the store icon and the listing text) and uploads the zip to
+# the Chrome Web Store for review (scripts/cws_upload.py).
+#
+# A new version is either a pushed tag of it (1.0.0), or a push to main that
+# changes extension/manifest.json to a version without a release yet; the
+# release then creates the tag. (A tag pushed with the workflow's own token
+# would not start this workflow, so it isn't a separate one.)
 on:
   push:
     tags: ['[0-9]+.[0-9]+.[0-9]+']
+    branches: [main]
+    paths: [extension/manifest.json]
 
 permissions:
   contents: write
@@ -23,26 +31,56 @@ jobs:
           sparse-checkout: |
             extension
             store
+            scripts
           sparse-checkout-cone-mode: true
 
-      - name: Check the tag is the manifest's version
-        run: |
-          version=$(python3 -c 'import json; print(json.load(open("extension/manifest.json"))["version"])')
-          if [ "$version" != "$GITHUB_REF_NAME" ]; then
-            echo "tag $GITHUB_REF_NAME but extension/manifest.json has version $version"
-            exit 1
-          fi
-
-      - name: Build the zip
-        run: make extension-zip
-
-      - name: Release
+      - name: Version
+        id: version
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          version=$(python3 -c 'import json; print(json.load(open("extension/manifest.json"))["version"])')
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            if [ "$version" != "$GITHUB_REF_NAME" ]; then
+              echo "tag $GITHUB_REF_NAME but extension/manifest.json has version $version"
+              exit 1
+            fi
+          elif gh release view "$version" >/dev/null 2>&1; then
+            # manifest.json changed but not its version
+            echo "$version is released already"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build the zip
+        if: steps.version.outputs.skip != 'true'
+        run: make extension-zip
+
+      - name: Release
+        if: steps.version.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
           cp extension/icons/icon128.png dist/store-icon-128.png
-          gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --generate-notes \
-            "dist/ekatanalotis-$GITHUB_REF_NAME.zip" \
+          # --target creates the tag at this commit when there is none
+          gh release create "$VERSION" --target "$GITHUB_SHA" --title "$VERSION" --generate-notes \
+            "dist/ekatanalotis-$VERSION.zip" \
             store/screenshot-*.png \
             dist/store-icon-128.png \
             "store/listing.md#store-listing.md"
+
+      - name: Setup uv
+        if: steps.version.outputs.skip != 'true' && vars.CWS_ITEM_ID != ''
+        uses: astral-sh/setup-uv@v6
+
+      - name: Upload to the Chrome Web Store
+        # skipped until the CWS_* variables and secret are set, see README
+        if: steps.version.outputs.skip != 'true' && vars.CWS_ITEM_ID != ''
+        env:
+          CWS_SERVICE_ACCOUNT_KEY: ${{ secrets.CWS_SERVICE_ACCOUNT_KEY }}
+          CWS_PUBLISHER_ID: ${{ vars.CWS_PUBLISHER_ID }}
+          CWS_ITEM_ID: ${{ vars.CWS_ITEM_ID }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: ./scripts/cws_upload.py "dist/ekatanalotis-$VERSION.zip" "$VERSION"

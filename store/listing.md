@@ -1,11 +1,11 @@
 # Chrome Web Store listing
 
 What to paste into the Developer Dashboard
-(https://chrome.google.com/webstore/devconsole). The package is
-`make extension-zip` (`dist/ekatanalotis-<version>.zip`); raise `version`
-in `extension/manifest.json` before every upload. Pushing a tag of that
-version (`git tag 1.0.1 && git push origin 1.0.1`) also attaches the zip
-to a GitHub release.
+(https://chrome.google.com/webstore/devconsole). New versions are
+uploaded by CI: raise `version` in `extension/manifest.json` and push to
+main, and `.github/workflows/release.yml` makes a GitHub release and
+submits the zip for review (see the README). The listing text and
+screenshots below are still edited by hand in the dashboard.
 
 The name and short description come from `extension/_locales/` (Greek is
 the default language, English the other).
