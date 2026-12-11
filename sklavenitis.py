@@ -5,6 +5,7 @@ import re
 import catalog
 import net
 
+# fallback when the category list can't be read, see discover_sections()
 SECTIONS = [
     "eidi-artozacharoplasteioy",
     "freska-froyta-lachanika",
@@ -31,6 +32,7 @@ SECTIONS = [
     "kallyntika-eidi-prosopikis-ygieinis",
     "aporrypantika-eidi-katharismoy",
     "eidi-oikiakis-chrisis",
+    "chartopoleio",
 ]
 
 # one tile per product, since the 2026-12 redesign:
@@ -89,12 +91,46 @@ def fetch_page(section, page):
     return parse(net.get_text(f"https://www.sklavenitis.gr/katigories/{section}/?pg={page}"))
 
 
+# <a href="/katigories/kava/pota/" class="catNav__subLink ">: the section
+# is the first path segment
+SECTION_LINK = re.compile(r'href="/katigories/([a-z0-9-]+)/')
+
+
+def parse_sections(html_content):
+    return list(dict.fromkeys(SECTION_LINK.findall(html_content)))
+
+
+def discover_sections():
+    """The top level categories, read from the site so that new or renamed
+    ones are scraped; SECTIONS if that fails or looks wrong."""
+    try:
+        found = parse_sections(net.get_text("https://www.sklavenitis.gr/katigories/"))
+    except Exception as e:
+        print(f"[sklavenitis] category list: error {e!r}, using SECTIONS")
+
+        return SECTIONS
+
+    if len(found) < len(SECTIONS) // 2:
+        print(f"[sklavenitis] category list: only {len(found)} sections, using SECTIONS")
+
+        return SECTIONS
+
+    # update SECTIONS when these show up, so the fallback stays current
+    if new := [s for s in found if s not in SECTIONS]:
+        print(f"[sklavenitis] new sections: {', '.join(new)}")
+
+    if gone := [s for s in SECTIONS if s not in found]:
+        print(f"[sklavenitis] sections gone: {', '.join(gone)}")
+
+    return found
+
+
 def sklavenitis(sections=None, max_pages=None):
     # the redesigned site (2026-12) answers 403 to the default 16 requests
     # in flight, which the old one never did
     return net.crawl(
         "sklavenitis",
-        sections or SECTIONS,
+        sections or discover_sections(),
         fetch_page,
         max_pages,
         page_workers=2,
