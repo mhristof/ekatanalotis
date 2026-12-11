@@ -502,7 +502,7 @@ ab-7080897,masoutis,1314723,fuzzy,0.93
 ab-7081370,ab,7081370,fuzzy,0.4
 ab-7081370,galaxias,5201063016211,fuzzy,0.4
 ab-7081384,ab,7081384,fuzzy,0.72
-ab-7081384,mymarket,112050,fuzzy,0.64
+ab-7081384,mymarket,112050,fuzzy,0.63
 ab-7081384,xalkiadakis,28563,fuzzy,0.8
 ab-7081384,galaxias,5201216602018,fuzzy,0.8
 ab-7081400,ab,7081400,fuzzy,0.93
@@ -1367,8 +1367,8 @@ ab-7101606,sklavenitis,1098666,fuzzy,0.86
 ab-7101606,xalkiadakis,175579,fuzzy,0.93
 ab-7101606,efresh,4200003301,fuzzy,0.86
 ab-7101606,masoutis,3077419,fuzzy,0.81
-ab-7101609,ab,7101609,fuzzy,0.77
-ab-7101609,mymarket,431403,fuzzy,0.77
+ab-7101609,ab,7101609,fuzzy,0.76
+ab-7101609,mymarket,431403,fuzzy,0.76
 ab-7101609,efresh,4200017007,fuzzy,0.21
 ab-7101614,ab,7101614,fuzzy,0.41
 ab-7101614,masoutis,2414084,fuzzy,0.41
@@ -1876,8 +1876,10 @@ ab-7123890,sklavenitis,9453705,fuzzy,0.93
 ab-7123890,efresh,4200000535,fuzzy,0.66
 ab-7124431,ab,7124431,fuzzy,0.42
 ab-7124431,mymarket,833706,fuzzy,0.42
-ab-7124439,ab,7124439,fuzzy,0.4
-ab-7124439,xalkiadakis,22877,fuzzy,0.4
+ab-7124439,ab,7124439,fuzzy,0.71
+ab-7124439,mymarket,862709,fuzzy,0.59
+ab-7124439,sklavenitis,4051041,fuzzy,0.71
+ab-7124439,xalkiadakis,22877,fuzzy,0.53
 ab-7125698,ab,7125698,fuzzy,0.53
 ab-7125698,sklavenitis,1466646,fuzzy,0.53
 ab-7126583,ab,7126583,fuzzy,0.93
@@ -2362,7 +2364,7 @@ ab-7148479,ab,7148479,fuzzy,0.54
 ab-7148479,mymarket,719581,fuzzy,0.58
 ab-7148479,xalkiadakis,149382,fuzzy,0.68
 ab-7148479,efresh,4300004474,fuzzy,0.68
-ab-7148479,galaxias,5208070002398,fuzzy,0.5
+ab-7148479,galaxias,5208070002398,fuzzy,0.49
 ab-7148529,ab,7148529,fuzzy,0.75
 ab-7148529,mymarket,719580,fuzzy,0.93
 ab-7148529,sklavenitis,1136451,fuzzy,0.95
@@ -2449,7 +2451,7 @@ ab-7151520,ab,7151520,fuzzy,0.57
 ab-7151520,mymarket,266203,fuzzy,0.83
 ab-7151520,efresh,4100147643,fuzzy,0.83
 ab-7151571,ab,7151571,fuzzy,0.81
-ab-7151571,mymarket,280624,fuzzy,0.6
+ab-7151571,mymarket,280624,fuzzy,0.59
 ab-7151571,xalkiadakis,133232,fuzzy,0.48
 ab-7151571,efresh,4100002765,fuzzy,0.81
 ab-7151571,galaxias,5206674102018,fuzzy,0.65
@@ -2911,8 +2913,8 @@ ab-7310215,ab,7310215,fuzzy,0.59
 ab-7310215,mymarket,262574,fuzzy,0.67
 ab-7310215,efresh,4100136947,fuzzy,0.67
 ab-7310215,masoutis,3742087,fuzzy,0.59
-ab-7310216,ab,7310216,fuzzy,0.48
-ab-7310216,efresh,4100136948,fuzzy,0.48
+ab-7310216,ab,7310216,fuzzy,0.49
+ab-7310216,efresh,4100136948,fuzzy,0.49
 ab-7310647,ab,7310647,fuzzy,0.95
 ab-7310647,efresh,4100149612,fuzzy,0.87
 ab-7310647,galaxias,5201168415223,fuzzy,0.95
@@ -3641,7 +3643,7 @@ ab-7476936,mymarket,710018,fuzzy,0.97
 ab-7476936,xalkiadakis,165931,fuzzy,0.97
 ab-7476936,efresh,4300006364,fuzzy,0.97
 ab-7476936,masoutis,3620937,fuzzy,0.97
-ab-7476936,galaxias,5201314106555,fuzzy,0.66
+ab-7476936,galaxias,5201314106555,fuzzy,0.65
 ab-7476957,ab,7476957,fuzzy,0.97
 ab-7476957,sklavenitis,1709276,fuzzy,0.75
 ab-7476957,xalkiadakis,165928,fuzzy,0.75
@@ -4340,7 +4342,7 @@ ab-7537081,masoutis,3692613,fuzzy,0.93
 ab-7537081,galaxias,5201314114994,fuzzy,0.95
 ab-7537167,ab,7537167,fuzzy,0.89
 ab-7537167,mymarket,273258,fuzzy,0.89
-ab-7537167,xalkiadakis,173206,fuzzy,0.83
+ab-7537167,xalkiadakis,173206,fuzzy,0.84
 ab-7537167,efresh,4100137235,fuzzy,0.41
 ab-7537766,ab,7537766,fuzzy,0.93
 ab-7537766,mymarket,125048,fuzzy,0.95
@@ -6479,7 +6481,7 @@ ab-7658342,ab,7658342,fuzzy,0.43
 ab-7658342,xalkiadakis,211543,fuzzy,0.43
 ab-7658352,ab,7658352,fuzzy,0.86
 ab-7658352,mymarket,706570,fuzzy,0.86
-ab-7658352,sklavenitis,1631476,fuzzy,0.44
+ab-7658352,sklavenitis,1631476,fuzzy,0.45
 ab-7658352,masoutis,3988730,fuzzy,0.41
 ab-7658364,ab,7658364,fuzzy,0.94
 ab-7658364,masoutis,3177474,fuzzy,0.94
@@ -8089,7 +8091,7 @@ ab-7729485,ab,7729485,fuzzy,0.57
 ab-7729485,mymarket,262022,fuzzy,0.75
 ab-7729485,xalkiadakis,182504,fuzzy,0.57
 ab-7729485,efresh,4100141414,fuzzy,0.75
-ab-7729521,ab,7729521,fuzzy,0.84
+ab-7729521,ab,7729521,fuzzy,0.83
 ab-7729521,sklavenitis,1624538,fuzzy,0.93
 ab-7729521,xalkiadakis,196905,fuzzy,0.93
 ab-7729521,efresh,4400004310,fuzzy,0.19
@@ -8579,8 +8581,8 @@ ab-7742241,efresh,4100150116,fuzzy,0.63
 ab-7742241,masoutis,4114898,fuzzy,0.93
 ab-7742418,ab,7742418,fuzzy,0.83
 ab-7742418,xalkiadakis,198688,fuzzy,0.54
-ab-7742418,marketin,89084446,fuzzy,0.74
-ab-7742418,efresh,4100147268,fuzzy,0.74
+ab-7742418,marketin,89084446,fuzzy,0.73
+ab-7742418,efresh,4100147268,fuzzy,0.73
 ab-7742418,galaxias,4751028310614,fuzzy,0.83
 ab-7742479,ab,7742479,fuzzy,0.83
 ab-7742479,mymarket,771626,fuzzy,0.93
@@ -9673,8 +9675,8 @@ ab-7773903,masoutis,4100244,fuzzy,0.93
 ab-7774003,ab,7774003,fuzzy,0.86
 ab-7774003,mymarket,261072,fuzzy,0.77
 ab-7774003,xalkiadakis,180940,fuzzy,0.86
-ab-7774220,ab,7774220,fuzzy,0.29
-ab-7774220,xalkiadakis,174835,fuzzy,0.29
+ab-7774220,ab,7774220,fuzzy,0.3
+ab-7774220,xalkiadakis,174835,fuzzy,0.3
 ab-7774238,ab,7774238,fuzzy,0.74
 ab-7774238,masoutis,4099701,fuzzy,0.74
 ab-7774457,ab,7774457,fuzzy,0.84
@@ -13997,7 +13999,7 @@ kritikos-13011,ab,7092254,ean,0.11
 kritikos-13011,mymarket,411223,ean,0.52
 kritikos-13011,sklavenitis,9185042,fuzzy,0.93
 kritikos-13011,xalkiadakis,30474,fuzzy,0.93
-kritikos-13011,efresh,4200001329,fuzzy,0.46
+kritikos-13011,efresh,4200001329,fuzzy,0.45
 kritikos-13011,masoutis,1180124,fuzzy,0.93
 kritikos-13011,galaxias,5201005080157,ean,0.23
 kritikos-13017,kritikos,13017,ean,
@@ -15721,7 +15723,7 @@ kritikos-219230,ab,7662059,ean,0.3
 kritikos-219230,mymarket,709435,ean,0.53
 kritikos-219230,sklavenitis,1584372,fuzzy,0.97
 kritikos-219230,efresh,4300008439,fuzzy,0.7
-kritikos-219230,masoutis,3923117,fuzzy,0.87
+kritikos-219230,masoutis,3923117,fuzzy,0.88
 kritikos-219230,galaxias,7702018489862,ean,0.45
 kritikos-219232,kritikos,219232,ean,
 kritikos-219232,mymarket,709413,ean,0.54
@@ -15737,7 +15739,7 @@ kritikos-219262,galaxias,5059319020822,ean,0.42
 kritikos-219349,kritikos,219349,ean,
 kritikos-219349,ab,7664536,ean,0.55
 kritikos-219349,mymarket,232000,ean,0.48
-kritikos-219349,sklavenitis,1585122,fuzzy,0.48
+kritikos-219349,sklavenitis,1585122,fuzzy,0.49
 kritikos-219349,xalkiadakis,191620,fuzzy,0.94
 kritikos-219349,efresh,4100143969,fuzzy,0.55
 kritikos-219349,masoutis,4005377,fuzzy,0.92
@@ -20916,7 +20918,7 @@ kritikos-63040,kritikos,63040,ean,
 kritikos-63040,efresh,4100002365,fuzzy,0.64
 kritikos-63040,galaxias,8722700639961,ean,0.72
 kritikos-630490,kritikos,630490,fuzzy,0.58
-kritikos-630490,efresh,4700005723,fuzzy,0.53
+kritikos-630490,efresh,4700005723,fuzzy,0.52
 kritikos-630490,masoutis,3905106,fuzzy,0.58
 kritikos-630491,kritikos,630491,ean,
 kritikos-630491,ab,7650794,ean,0.31
@@ -22797,7 +22799,7 @@ kritikos-703958,kritikos,703958,ean,
 kritikos-703958,ab,7243671,ean,0.4
 kritikos-703958,sklavenitis,1302495,fuzzy,0.93
 kritikos-703958,marketin,89026729,fuzzy,0.93
-kritikos-703958,efresh,4100146845,fuzzy,0.27
+kritikos-703958,efresh,4100146845,fuzzy,0.28
 kritikos-703958,masoutis,4040531,fuzzy,0.37
 kritikos-703962,kritikos,703962,ean,
 kritikos-703962,ab,7232108,ean,0.59
@@ -23912,7 +23914,7 @@ kritikos-710255,masoutis,3239183,fuzzy,0.26
 kritikos-710255,galaxias,3600541744479,ean,0.35
 kritikos-710313,kritikos,710313,ean,
 kritikos-710313,ab,7817124,fuzzy,0.77
-kritikos-710313,mymarket,161361,fuzzy,0.61
+kritikos-710313,mymarket,161361,fuzzy,0.62
 kritikos-710313,sklavenitis,1686830,fuzzy,0.3
 kritikos-710313,xalkiadakis,210701,fuzzy,0.71
 kritikos-710313,efresh,4100013701,fuzzy,0.3
@@ -24936,7 +24938,7 @@ kritikos-716772,kritikos,716772,ean,
 kritikos-716772,ab,7420797,ean,0.49
 kritikos-716772,mymarket,461150,ean,0.7
 kritikos-716772,sklavenitis,6879928,fuzzy,0.88
-kritikos-716772,marketin,13705029,fuzzy,0.9
+kritikos-716772,marketin,13705029,fuzzy,0.91
 kritikos-716772,efresh,4200001306,fuzzy,0.76
 kritikos-716772,galaxias,5202548142029,ean,0.26
 kritikos-717062,kritikos,717062,ean,
@@ -25146,7 +25148,7 @@ kritikos-718390,kritikos,718390,ean,
 kritikos-718390,ab,7535046,ean,0.64
 kritikos-718390,xalkiadakis,172852,fuzzy,0.93
 kritikos-718390,efresh,4200014936,fuzzy,0.37
-kritikos-718390,masoutis,3706454,fuzzy,0.77
+kritikos-718390,masoutis,3706454,fuzzy,0.78
 kritikos-718394,kritikos,718394,ean,
 kritikos-718394,efresh,4300007336,fuzzy,0.89
 kritikos-718394,galaxias,5201314180326,ean,0.23
@@ -25931,7 +25933,7 @@ kritikos-721588,kritikos,721588,ean,
 kritikos-721588,ab,7480234,ean,0.74
 kritikos-721588,mymarket,271310,ean,1.0
 kritikos-721588,xalkiadakis,167816,fuzzy,0.58
-kritikos-721588,marketin,89048642,fuzzy,0.67
+kritikos-721588,marketin,89048642,fuzzy,0.68
 kritikos-721591,kritikos,721591,ean,
 kritikos-721591,efresh,4100022835,fuzzy,0.36
 kritikos-721591,masoutis,3613908,fuzzy,0.78
@@ -26285,7 +26287,7 @@ kritikos-724134,ab,7471963,fuzzy,0.95
 kritikos-724134,mymarket,716319,ean,0.65
 kritikos-724134,xalkiadakis,165661,fuzzy,0.9
 kritikos-724134,marketin,89035491,fuzzy,0.71
-kritikos-724134,efresh,4500002311,fuzzy,0.32
+kritikos-724134,efresh,4500002311,fuzzy,0.31
 kritikos-724134,masoutis,3618873,fuzzy,0.9
 kritikos-724134,galaxias,3574669909181,ean,0.56
 kritikos-724153,kritikos,724153,ean,
@@ -27775,7 +27777,6 @@ kritikos-733457,ab,7544715,ean,0.41
 kritikos-733457,sklavenitis,1471628,fuzzy,0.91
 kritikos-733457,xalkiadakis,173870,fuzzy,0.89
 kritikos-733457,marketin,89046754,fuzzy,0.87
-kritikos-733457,efresh,4200014951,fuzzy,0.32
 kritikos-733457,masoutis,3709086,fuzzy,0.73
 kritikos-733457,galaxias,5201037404945,ean,0.66
 kritikos-733461,kritikos,733461,ean,
@@ -33007,7 +33008,7 @@ kritikos-790365,masoutis,3351798,fuzzy,0.85
 kritikos-790366,kritikos,790366,ean,
 kritikos-790366,ab,7750725,ean,0.67
 kritikos-790366,mymarket,603003,fuzzy,0.93
-kritikos-790366,xalkiadakis,171361,fuzzy,0.6
+kritikos-790366,xalkiadakis,171361,fuzzy,0.59
 kritikos-790366,efresh,4300005049,fuzzy,0.67
 kritikos-790366,masoutis,3351806,fuzzy,0.86
 kritikos-79299,kritikos,79299,ean,
@@ -35543,7 +35544,7 @@ kritikos-81010428,ab,7644187,ean,0.62
 kritikos-81010428,mymarket,119121,fuzzy,0.95
 kritikos-81010428,sklavenitis,1566949,fuzzy,0.83
 kritikos-81010428,marketin,89069280,fuzzy,0.95
-kritikos-81010428,efresh,4100149590,fuzzy,0.29
+kritikos-81010428,efresh,4100149590,fuzzy,0.3
 kritikos-81010428,masoutis,3906658,fuzzy,0.93
 kritikos-81010428,galaxias,5202234631660,ean,0.55
 kritikos-81010454,kritikos,81010454,ean,
@@ -36810,7 +36811,7 @@ kritikos-81013096,marketin,89096186,fuzzy,0.29
 kritikos-81013096,efresh,4100150048,fuzzy,0.65
 kritikos-81013096,galaxias,5202234641102,ean,0.29
 kritikos-81013103,kritikos,81013103,ean,
-kritikos-81013103,masoutis,4088837,fuzzy,0.7
+kritikos-81013103,masoutis,4088837,fuzzy,0.71
 kritikos-81013103,galaxias,9008695421729,ean,0.34
 kritikos-81013127,kritikos,81013127,ean,
 kritikos-81013127,ab,7752347,ean,0.35
@@ -37353,11 +37354,11 @@ kritikos-81015768,masoutis,4102687,fuzzy,0.95
 kritikos-81015768,galaxias,5201005083608,ean,0.52
 kritikos-81015771,kritikos,81015771,ean,
 kritikos-81015771,ab,7770051,ean,0.27
-kritikos-81015771,mymarket,402503,fuzzy,0.86
-kritikos-81015771,sklavenitis,1661805,fuzzy,0.86
+kritikos-81015771,mymarket,402503,fuzzy,0.87
+kritikos-81015771,sklavenitis,1661805,fuzzy,0.87
 kritikos-81015771,xalkiadakis,206014,fuzzy,0.93
-kritikos-81015771,marketin,89097537,fuzzy,0.86
-kritikos-81015771,masoutis,4102653,fuzzy,0.86
+kritikos-81015771,marketin,89097537,fuzzy,0.87
+kritikos-81015771,masoutis,4102653,fuzzy,0.87
 kritikos-81015792,kritikos,81015792,fuzzy,0.2
 kritikos-81015792,ab,7534330,fuzzy,0.2
 kritikos-81015794,kritikos,81015794,fuzzy,0.66
@@ -40242,7 +40243,7 @@ kritikos-852689,galaxias,8711700968904,ean,0.72
 kritikos-852737,kritikos,852737,ean,
 kritikos-852737,ab,7137116,ean,0.23
 kritikos-852737,mymarket,401951,ean,0.62
-kritikos-852737,sklavenitis,1142487,fuzzy,0.86
+kritikos-852737,sklavenitis,1142487,fuzzy,0.87
 kritikos-852737,xalkiadakis,157598,fuzzy,0.95
 kritikos-852737,efresh,4200002499,fuzzy,0.45
 kritikos-852737,masoutis,3012333,fuzzy,0.89
@@ -40482,7 +40483,7 @@ kritikos-854937,kritikos,854937,ean,
 kritikos-854937,ab,7139131,ean,0.52
 kritikos-854937,mymarket,511015,ean,0.51
 kritikos-854937,sklavenitis,1136474,fuzzy,0.8
-kritikos-854937,efresh,4400000816,fuzzy,0.48
+kritikos-854937,efresh,4400000816,fuzzy,0.49
 kritikos-854937,masoutis,3027042,fuzzy,0.88
 kritikos-854937,galaxias,8712561465045,ean,0.52
 kritikos-854938,kritikos,854938,ean,
@@ -42045,7 +42046,7 @@ kritikos-872291,ab,7083101,ean,0.6
 kritikos-872291,mymarket,321912,ean,0.64
 kritikos-872291,xalkiadakis,59987,fuzzy,0.91
 kritikos-872291,marketin,11202004,fuzzy,0.91
-kritikos-872291,efresh,4100002003,fuzzy,0.47
+kritikos-872291,efresh,4100002003,fuzzy,0.46
 kritikos-872291,galaxias,5201434000313,ean,0.42
 kritikos-872303,kritikos,872303,ean,
 kritikos-872303,ab,7130741,ean,0.46
@@ -42404,7 +42405,7 @@ kritikos-874823,masoutis,2685105,fuzzy,0.89
 kritikos-874823,galaxias,5201263086601,ean,0.48
 kritikos-874916,kritikos,874916,ean,
 kritikos-874916,ab,7104639,ean,0.31
-kritikos-874916,sklavenitis,1092976,fuzzy,0.86
+kritikos-874916,sklavenitis,1092976,fuzzy,0.87
 kritikos-874916,xalkiadakis,157614,fuzzy,0.95
 kritikos-874916,marketin,89012363,fuzzy,0.95
 kritikos-874916,efresh,4200002500,fuzzy,0.61
@@ -42595,7 +42596,7 @@ kritikos-875909,ab,7126790,ean,0.15
 kritikos-875909,mymarket,411352,ean,0.4
 kritikos-875909,sklavenitis,7026453,fuzzy,0.49
 kritikos-875909,xalkiadakis,158,fuzzy,0.44
-kritikos-875909,efresh,4200001331,fuzzy,0.46
+kritikos-875909,efresh,4200001331,fuzzy,0.45
 kritikos-875909,masoutis,0747667,fuzzy,0.93
 kritikos-875909,galaxias,5201005079373,ean,0.26
 kritikos-875974,kritikos,875974,ean,
@@ -44922,7 +44923,7 @@ kritikos-994599,ab,7662002,ean,0.26
 kritikos-994599,mymarket,709464,ean,0.57
 kritikos-994599,xalkiadakis,191765,fuzzy,0.97
 kritikos-994599,efresh,4300008442,fuzzy,0.7
-kritikos-994599,masoutis,3923109,fuzzy,0.87
+kritikos-994599,masoutis,3923109,fuzzy,0.88
 kritikos-994599,galaxias,7702018489619,ean,0.49
 kritikos-994635,kritikos,994635,ean,
 kritikos-994635,galaxias,5449000317629,ean,0.48
@@ -46037,7 +46038,7 @@ mymarket-198904,sklavenitis,1461747,fuzzy,0.34
 mymarket-198904,masoutis,3691409,fuzzy,0.95
 mymarket-198904,galaxias,5205461242937,fuzzy,0.29
 mymarket-198959,mymarket,198959,fuzzy,0.95
-mymarket-198959,sklavenitis,1450197,fuzzy,0.86
+mymarket-198959,sklavenitis,1450197,fuzzy,0.85
 mymarket-198959,xalkiadakis,170186,fuzzy,0.88
 mymarket-198959,marketin,89021999,fuzzy,0.37
 mymarket-198959,efresh,4100135800,fuzzy,0.74
@@ -46240,7 +46241,7 @@ mymarket-225922,galaxias,5201119009884,fuzzy,0.49
 mymarket-226011,mymarket,226011,fuzzy,0.75
 mymarket-226011,efresh,4100001042,fuzzy,0.75
 mymarket-226044,mymarket,226044,fuzzy,0.88
-mymarket-226044,xalkiadakis,59239,fuzzy,0.71
+mymarket-226044,xalkiadakis,59239,fuzzy,0.7
 mymarket-226044,efresh,4100001027,fuzzy,0.88
 mymarket-226044,masoutis,4030219,fuzzy,0.82
 mymarket-226044,galaxias,5201066112118,fuzzy,0.82
@@ -46485,7 +46486,7 @@ mymarket-257010,galaxias,5200120911568,fuzzy,0.95
 mymarket-257017,mymarket,257017,fuzzy,0.69
 mymarket-257017,sklavenitis,1233376,fuzzy,0.93
 mymarket-257017,xalkiadakis,177471,fuzzy,0.93
-mymarket-257017,efresh,4100005571,fuzzy,0.56
+mymarket-257017,efresh,4100005571,fuzzy,0.57
 mymarket-257033,mymarket,257033,fuzzy,0.93
 mymarket-257033,sklavenitis,1217252,fuzzy,0.93
 mymarket-257038,mymarket,257038,fuzzy,0.52
@@ -46584,8 +46585,8 @@ mymarket-265163,galaxias,5214000194729,fuzzy,0.22
 mymarket-265291,mymarket,265291,fuzzy,0.93
 mymarket-265291,xalkiadakis,203272,fuzzy,0.93
 mymarket-265927,mymarket,265927,fuzzy,0.39
-mymarket-265927,xalkiadakis,177194,fuzzy,0.51
-mymarket-265927,galaxias,5214001936045,fuzzy,0.51
+mymarket-265927,xalkiadakis,177194,fuzzy,0.5
+mymarket-265927,galaxias,5214001936045,fuzzy,0.5
 mymarket-266201,mymarket,266201,fuzzy,0.82
 mymarket-266201,efresh,4100147644,fuzzy,0.82
 mymarket-268015,mymarket,268015,fuzzy,0.79
@@ -46772,7 +46773,7 @@ mymarket-275208,xalkiadakis,178420,fuzzy,0.4
 mymarket-275208,efresh,4100137777,fuzzy,0.66
 mymarket-275212,mymarket,275212,fuzzy,0.95
 mymarket-275212,marketin,11203083,fuzzy,0.78
-mymarket-275212,efresh,4100002009,fuzzy,0.24
+mymarket-275212,efresh,4100002009,fuzzy,0.23
 mymarket-275212,galaxias,5201434000672,fuzzy,0.95
 mymarket-275213,mymarket,275213,fuzzy,0.93
 mymarket-275213,sklavenitis,4674966,fuzzy,0.93
@@ -46793,8 +46794,8 @@ mymarket-275891,masoutis,3209244,fuzzy,0.86
 mymarket-275891,galaxias,5200300107583,fuzzy,0.91
 mymarket-275899,mymarket,275899,fuzzy,0.76
 mymarket-275899,galaxias,5200300107576,fuzzy,0.76
-mymarket-280005,mymarket,280005,fuzzy,0.74
-mymarket-280005,efresh,4100006039,fuzzy,0.74
+mymarket-280005,mymarket,280005,fuzzy,0.73
+mymarket-280005,efresh,4100006039,fuzzy,0.73
 mymarket-280037,mymarket,280037,fuzzy,0.93
 mymarket-280037,marketin,89011666,fuzzy,0.93
 mymarket-280059,mymarket,280059,fuzzy,0.57
@@ -47881,8 +47882,8 @@ mymarket-501120,mymarket,501120,fuzzy,0.46
 mymarket-501120,efresh,4400003076,fuzzy,0.46
 mymarket-502179,mymarket,502179,fuzzy,0.38
 mymarket-502179,masoutis,3999885,fuzzy,0.38
-mymarket-502181,mymarket,502181,fuzzy,0.43
-mymarket-502181,masoutis,3999893,fuzzy,0.43
+mymarket-502181,mymarket,502181,fuzzy,0.44
+mymarket-502181,masoutis,3999893,fuzzy,0.44
 mymarket-502184,mymarket,502184,fuzzy,0.64
 mymarket-502184,xalkiadakis,195405,fuzzy,0.44
 mymarket-502184,efresh,4400004337,fuzzy,0.48
@@ -48167,7 +48168,7 @@ mymarket-516901,xalkiadakis,94065,fuzzy,0.72
 mymarket-517080,mymarket,517080,fuzzy,0.5
 mymarket-517080,galaxias,5201395151635,fuzzy,0.5
 mymarket-517188,mymarket,517188,fuzzy,0.51
-mymarket-517188,efresh,4700006645,fuzzy,0.2
+mymarket-517188,efresh,4700006645,fuzzy,0.19
 mymarket-517188,masoutis,3109972,fuzzy,0.51
 mymarket-517248,mymarket,517248,fuzzy,0.49
 mymarket-517248,marketin,89105108,fuzzy,0.49
@@ -48188,8 +48189,6 @@ mymarket-520005,mymarket,520005,fuzzy,0.82
 mymarket-520005,sklavenitis,1467366,fuzzy,0.93
 mymarket-520005,xalkiadakis,181946,fuzzy,0.93
 mymarket-520005,marketin,89099603,fuzzy,0.93
-mymarket-520023,mymarket,520023,fuzzy,0.16
-mymarket-520023,masoutis,3850864,fuzzy,0.16
 mymarket-520044,mymarket,520044,fuzzy,0.7
 mymarket-520044,xalkiadakis,204790,fuzzy,0.7
 mymarket-520360,mymarket,520360,fuzzy,0.74
@@ -48202,8 +48201,8 @@ mymarket-521060,xalkiadakis,168876,fuzzy,0.95
 mymarket-521060,masoutis,3654472,fuzzy,0.91
 mymarket-521061,mymarket,521061,fuzzy,0.44
 mymarket-521061,masoutis,4046660,fuzzy,0.44
-mymarket-521064,mymarket,521064,fuzzy,0.49
-mymarket-521064,xalkiadakis,47578,fuzzy,0.49
+mymarket-521064,mymarket,521064,fuzzy,0.5
+mymarket-521064,xalkiadakis,47578,fuzzy,0.5
 mymarket-521068,mymarket,521068,fuzzy,0.48
 mymarket-521068,masoutis,3715885,fuzzy,0.48
 mymarket-521072,mymarket,521072,fuzzy,0.93
@@ -48397,8 +48396,8 @@ mymarket-607032,mymarket,607032,fuzzy,0.8
 mymarket-607032,sklavenitis,1461723,fuzzy,0.8
 mymarket-607032,efresh,4700006607,fuzzy,0.44
 mymarket-607032,masoutis,3688256,fuzzy,0.35
-mymarket-608161,mymarket,608161,fuzzy,0.61
-mymarket-608161,masoutis,1055441,fuzzy,0.61
+mymarket-608161,mymarket,608161,fuzzy,0.6
+mymarket-608161,masoutis,1055441,fuzzy,0.6
 mymarket-608162,mymarket,608162,fuzzy,0.48
 mymarket-608162,masoutis,1633940,fuzzy,0.48
 mymarket-608163,mymarket,608163,fuzzy,0.88
@@ -48559,9 +48558,9 @@ mymarket-702149,galaxias,8710522323144,fuzzy,0.75
 mymarket-702170,mymarket,702170,fuzzy,0.55
 mymarket-702170,sklavenitis,1450845,fuzzy,0.18
 mymarket-702170,efresh,4300006179,fuzzy,0.55
-mymarket-702299,mymarket,702299,fuzzy,0.75
+mymarket-702299,mymarket,702299,fuzzy,0.76
 mymarket-702299,efresh,4300007768,fuzzy,0.7
-mymarket-702299,masoutis,3801990,fuzzy,0.75
+mymarket-702299,masoutis,3801990,fuzzy,0.76
 mymarket-702299,galaxias,5201314143772,fuzzy,0.33
 mymarket-702359,mymarket,702359,fuzzy,0.58
 mymarket-702359,efresh,4500001593,fuzzy,0.58
@@ -50605,7 +50604,7 @@ sklavenitis-8465833,sklavenitis,8465833,fuzzy,0.85
 sklavenitis-8465833,xalkiadakis,34106,fuzzy,0.85
 sklavenitis-8480642,sklavenitis,8480642,fuzzy,0.35
 sklavenitis-8480642,xalkiadakis,12944,fuzzy,0.35
-sklavenitis-8480642,galaxias,5202209533609,fuzzy,0.21
+sklavenitis-8480642,galaxias,5202209533609,fuzzy,0.2
 sklavenitis-8591638,sklavenitis,8591638,fuzzy,0.76
 sklavenitis-8591638,xalkiadakis,24645,fuzzy,0.76
 sklavenitis-8780637,sklavenitis,8780637,fuzzy,0.83
@@ -50723,8 +50722,8 @@ xalkiadakis-141901,xalkiadakis,141901,fuzzy,0.3
 xalkiadakis-141901,masoutis,3145703,fuzzy,0.3
 xalkiadakis-142257,xalkiadakis,142257,fuzzy,0.63
 xalkiadakis-142257,galaxias,3600523192694,fuzzy,0.63
-xalkiadakis-142259,xalkiadakis,142259,fuzzy,0.62
-xalkiadakis-142259,galaxias,3600523192717,fuzzy,0.62
+xalkiadakis-142259,xalkiadakis,142259,fuzzy,0.61
+xalkiadakis-142259,galaxias,3600523192717,fuzzy,0.61
 xalkiadakis-142261,xalkiadakis,142261,fuzzy,0.26
 xalkiadakis-142261,galaxias,5203223403688,fuzzy,0.26
 xalkiadakis-145369,xalkiadakis,145369,fuzzy,0.95
@@ -51228,8 +51227,8 @@ xalkiadakis-204798,xalkiadakis,204798,fuzzy,0.93
 xalkiadakis-204798,efresh,4700006730,fuzzy,0.2
 xalkiadakis-204798,masoutis,1466424,fuzzy,0.93
 xalkiadakis-204798,galaxias,5201137263046,fuzzy,0.4
-xalkiadakis-204884,xalkiadakis,204884,fuzzy,0.55
-xalkiadakis-204884,efresh,4100144984,fuzzy,0.55
+xalkiadakis-204884,xalkiadakis,204884,fuzzy,0.56
+xalkiadakis-204884,efresh,4100144984,fuzzy,0.56
 xalkiadakis-204982,xalkiadakis,204982,fuzzy,0.54
 xalkiadakis-204982,marketin,89089185,fuzzy,0.54
 xalkiadakis-205137,xalkiadakis,205137,fuzzy,0.33
