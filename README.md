@@ -17,16 +17,19 @@ site search.
 
 - `sm.py` - runs every store in `STORES`, drops failed scrapes (no rows,
   or under half of the previous run), writes the csv files and prints a
-  summary. Exits non-zero if any store failed.
-- `<store>.py` - one module per store: `SECTIONS`, `fetch_page(section, page)`
-  and `parse()`. masoutis' api takes POSTs with an anonymous visitor's
+  summary. Exits non-zero if any store failed or had a section with no
+  products (a renamed or blocked one; the other sections are still saved).
+- `<store>.py` - one module per store: `discover_sections()`, which reads
+  the top level categories from the site so new and renamed ones are
+  scraped, `SECTIONS` (its fallback; a warning says when it is out of
+  date), `fetch_page(section, page)` and `parse()`. masoutis' api takes POSTs with an anonymous visitor's
   credentials (`GetCred`) and the site's fixed `PassKey`. galaxias is
   Magento: its public GraphQL api (`/api/graphql`), and its product
   codes (skus) are the barcodes.
 - `slow.py` - stores whose bot protection only allows a trickle of
   requests (xalkiadakis). `.github/workflows/slow.yml` runs hourly and
   scrapes the next 2 sections into `pending/` on a `data/<store>-<day>`
-  branch; the first run of the next day folds it into one commit on main
+  branch (the day's sections are read from the site by its first run); the first run of the next day folds it into one commit on main
   (`smdata/<store>-<day>.csv`) and deletes the branch
   (`scripts/slow_store.sh`).
 - `catalog.py` - reads, merges and writes `catalog/`; fetchers return
@@ -71,8 +74,9 @@ site search.
   once a build, and the newest build there is is used offline. Install
   with chrome://extensions, Developer mode, "Load unpacked", and pick
   `extension/`.
-- `net.py` - shared HTTP session (retries, timeouts, user agent) and the
-  `paginate`/`crawl` helpers that fetch pages and sections concurrently.
+- `net.py` - shared HTTP session (retries, timeouts, user agent), the
+  `paginate`/`crawl` helpers that fetch pages and sections concurrently,
+  and `discover()`, the fallback and warnings for `discover_sections()`.
 
 ## CI
 

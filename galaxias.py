@@ -6,7 +6,8 @@ URL = "https://galaxias.shop/api/graphql"
 HEADERS = {"Referer": "https://galaxias.shop/"}
 PAGE_SIZE = 300
 
-# the top level categories of the menu
+# the top level categories of the menu, read from it by discover_sections();
+# this is the fallback
 SECTIONS = {
     "59": "Τρόφιμα",
     "69": "Είδη Ψυγείου",
@@ -87,14 +88,38 @@ def fetch_page(section, page):
     return parse(data)
 
 
+# the menu's top level categories: the children of the root, 2
+CATEGORIES_QUERY = '{categoryList(filters:{ids:{eq:"2"}}){children{id name include_in_menu}}}'
+
+
+def parse_sections(data):
+    roots = (data.get("data") or {}).get("categoryList") or []
+
+    return {
+        str(c["id"]): c["name"].strip()
+        for root in roots
+        for c in root.get("children") or []
+        if c.get("include_in_menu")
+    }
+
+
+def discover_sections():
+    return net.discover(
+        "galaxias",
+        lambda: parse_sections(net.get(URL, headers=HEADERS, params={"query": CATEGORIES_QUERY}).json()),
+        SECTIONS,
+    )
+
+
 def galaxias(sections=None, max_pages=None):
+    names = SECTIONS if sections else discover_sections()
     rows = net.crawl(
         "galaxias",
-        sections or list(SECTIONS),
+        sections or list(names),
         fetch_page,
         max_pages,
         page_workers=2,
-        label=lambda section: f"{section} {SECTIONS.get(section, '')}".strip(),
+        label=lambda section: f"{section} {names.get(section, '')}".strip(),
     )
 
     # a product can be in more than one category; keep the first

@@ -67,6 +67,46 @@ def get_text(url, session=session, **kwargs):
         raise
 
 
+# store -> the sections that gave no products or failed, in this process;
+# sm.py saves what the other sections gave and then fails the run, so a
+# renamed or blocked section doesn't go unnoticed
+EMPTY = {}
+
+
+def warn(message):
+    """A GitHub Actions warning annotation; plain text elsewhere."""
+    print(f"::warning::{message}")
+
+
+def discover(name, fetch, fallback):
+    """The store's sections as fetch() reads them from the site, so that new
+    and renamed ones are scraped without a code change; fallback (the
+    store's SECTIONS) if that fails or finds less than half as many.
+
+    fetch() returns a list of sections, or {section: name} when fallback is
+    a dict."""
+    try:
+        found = fetch()
+    except Exception as e:
+        warn(f"[{name}] category list: error {e!r}, using SECTIONS")
+
+        return fallback
+
+    if len(found) < len(fallback) // 2:
+        warn(f"[{name}] category list: only {len(found)} sections, using SECTIONS")
+
+        return fallback
+
+    # update SECTIONS when these show up, so the fallback stays current
+    if new := [s for s in found if s not in fallback]:
+        warn(f"[{name}] new sections, not in SECTIONS: {', '.join(map(str, new))}")
+
+    if gone := [s for s in fallback if s not in found]:
+        warn(f"[{name}] sections gone, still in SECTIONS: {', '.join(map(str, gone))}")
+
+    return found
+
+
 # hard stop for paging, in case a site keeps returning products
 MAX_PAGES = 998
 
@@ -121,12 +161,17 @@ def crawl(
                 lambda page: fetch_page(section, page), max_pages, page_workers
             )
         except Exception as e:
-            # keep the other sections; a big drop fails sm.validate()
+            # keep the other sections; it is in EMPTY, and a big drop also
+            # fails sm.validate()
             print(f"[{name}] {label(section)}: error {e!r}")
+            EMPTY.setdefault(name, []).append(label(section))
 
             return []
 
         print(f"[{name}] {label(section)}: {len(this)} items")
+
+        if not this:
+            EMPTY.setdefault(name, []).append(label(section))
 
         return this
 

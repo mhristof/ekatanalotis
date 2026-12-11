@@ -15,8 +15,9 @@ PAGE_SIZE = 50
 session = net.make_session(methods=("GET", "POST"))
 session.headers["Referer"] = "https://www.masoutis.gr/"
 
-# the departments of the site menu; the other menu entries (offers, new,
-# organic, vegan, ...) list products of these again
+# the departments of the site menu, read from it by discover_sections();
+# this is the fallback. the other menu entries (offers, new, organic,
+# vegan, ...) list products of these again
 SECTIONS = {
     "566": "Μανάβικο",
     "565": "Κρεοπωλείο",
@@ -64,17 +65,39 @@ def call(name, body):
 
 
 @functools.cache
+def menu():
+    """The site menu: one entry per (header, item)."""
+    return call("GetScanNShopMenuAllLevelsAutoScheduler", {"PassKey": PASS_KEY})
+
+
+@functools.cache
 def categories():
     """{subcategory code: name} from the site menu; a product's TeamId
     starts with its subcategory's code."""
     try:
-        menu = call("GetScanNShopMenuAllLevelsAutoScheduler", {"PassKey": PASS_KEY})
+        entries = menu()
     except Exception as e:
         print(f"[masoutis] menu: error {e!r}")
 
         return {}
 
-    return {m["MenuItemcode"]: m["MenuItemDescr"].strip() for m in menu}
+    return {m["MenuItemcode"]: m["MenuItemDescr"].strip() for m in entries}
+
+
+def parse_sections(entries):
+    """{department code: name}: the menu headers whose items are
+    subcategories; the others (offers, new, organic, ...) list the
+    departments themselves as their items."""
+    headers = {}
+
+    for m in entries:
+        headers.setdefault(m["HeaderMenuItem"], (m["HeaderMenuItemDescr"].strip(), []))[1].append(m["MenuItemcode"])
+
+    return {code: name for code, (name, items) in headers.items() if not any(i in headers for i in items)}
+
+
+def discover_sections():
+    return net.discover("masoutis", lambda: parse_sections(menu()), SECTIONS)
 
 
 def details(item):
@@ -137,13 +160,14 @@ def fetch_page(section, page):
 
 
 def masoutis(sections=None, max_pages=None):
+    names = SECTIONS if sections else discover_sections()
     rows = net.crawl(
         "masoutis",
-        sections or list(SECTIONS),
+        sections or list(names),
         fetch_page,
         max_pages,
         page_workers=2,
-        label=lambda section: f"{section} {SECTIONS.get(section, '')}".strip(),
+        label=lambda section: f"{section} {names.get(section, '')}".strip(),
     )
 
     # a product can be in more than one department; keep the first

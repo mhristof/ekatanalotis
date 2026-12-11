@@ -1,6 +1,7 @@
 """The CSV files are the product of this repo; make sure the on-disk
 format does not change."""
 
+import sm
 from sm import save_to_file
 
 
@@ -36,3 +37,23 @@ def test_summary():
 
     assert out.splitlines()[1].split() == ["a", "110", "100", "+10.0%", "3s", "ok"]
     assert out.splitlines()[2].split() == ["b", "0", "-", "-", "1s", "FAILED"]
+
+
+def test_insert_all_saves_but_fails_store_with_empty_section(tmp_path, monkeypatch):
+    import net
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(net, "EMPTY", {})
+    monkeypatch.setattr(sm, "previous_count", lambda store, today: None)
+    monkeypatch.setattr(sm, "save_catalog", lambda sms: None)
+
+    def fetch_page(section, page):
+        return [[f"{section}1", "name", 1.5, {}]] if page == 1 and section != "gone" else []
+
+    monkeypatch.setattr(sm, "STORES", {
+        "full": lambda: net.crawl("full", ["a", "b"], fetch_page),
+        "holey": lambda: net.crawl("holey", ["a", "gone"], fetch_page),
+    })
+
+    assert sm.insert_all(["full", "holey"]) == ["holey"]
+    assert len(list((tmp_path / "smdata").glob("holey-*.csv"))) == 1

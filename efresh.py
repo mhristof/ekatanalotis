@@ -1,5 +1,6 @@
 import html
 import json
+import re
 
 import catalog
 import net
@@ -14,6 +15,7 @@ SECTIONS = [
     "home",
     "biologika-proionta-bio-corner",
     "vegan-shop",
+    "christmas-shop",
 ]
 
 # products are json objects in the page's script, starting with
@@ -62,5 +64,21 @@ def fetch_page(section, page):
     return parse(net.get_text(f"https://www.e-fresh.gr/en/{section}?page={page}"))
 
 
+# the category tree is json in a javascript string on every page:
+# {\"id\":3,\"parent_id\":2,\"slug\":\"trofima\",\"slug_en\":\"groceries\",...
+# 2 is "products", the root of the shop's categories
+SECTION = re.compile(r'\\"parent_id\\":2,\\"slug\\":\\"[^\\"]*\\",\\"slug_en\\":\\"([^\\"]+)')
+
+
+def parse_sections(html_content):
+    return list(dict.fromkeys(SECTION.findall(html_content)))
+
+
+def discover_sections():
+    return net.discover(
+        "efresh", lambda: parse_sections(net.get_text("https://www.e-fresh.gr/en/")), SECTIONS
+    )
+
+
 def efresh(sections=None, max_pages=None):
-    return net.crawl("efresh", sections or SECTIONS, fetch_page, max_pages)
+    return net.crawl("efresh", sections or discover_sections(), fetch_page, max_pages)

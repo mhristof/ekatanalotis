@@ -28,6 +28,27 @@ def catalog_path(store, day):
     return f"pending/{store}-{day}.catalog.csv"
 
 
+def sections_path(store, day):
+    return f"pending/{store}-{day}.sections"
+
+
+def day_sections(module, store, day):
+    """The day's sections: read from the site by the day's first run and
+    kept in pending/, so that every run of the day works through the same
+    list; SECTIONS for a store that can't read them."""
+    path = sections_path(store, day)
+
+    if found := [line.strip() for line in read_lines(path) if line.strip()]:
+        return found
+
+    discover = getattr(module, "discover_sections", lambda: module.SECTIONS)
+    found = list(discover())
+    os.makedirs("pending", exist_ok=True)
+    write_lines(path, [f"{s}\n" for s in found])
+
+    return found
+
+
 def read_lines(path):
     try:
         with open(path, encoding="utf-8") as f:
@@ -42,12 +63,13 @@ def write_lines(path, lines):
 
 
 def scrape(store, day, sections_per_run=SECTIONS_PER_RUN):
-    """Fetch the next sections not done yet; failed ones are retried by
-    the next run. Returns False if any section failed."""
+    """Fetch the next sections not done yet; failed ones, and ones with no
+    products, are retried by the next run. Returns False if any failed."""
     module = importlib.import_module(store)
     csv_path, done_path = paths(store, day)
     done = [line.strip() for line in read_lines(done_path)]
-    todo = [s for s in module.SECTIONS if s not in done][:sections_per_run]
+    sections = day_sections(module, store, day)
+    todo = [s for s in sections if s not in done][:sections_per_run]
     rows, failed = [], []
 
     for section in todo:
@@ -60,6 +82,13 @@ def scrape(store, day, sections_per_run=SECTIONS_PER_RUN):
             continue
 
         print(f"[{store}] {section}: {len(this)} items")
+
+        # renamed or blocked; retried by the next run like a failed one
+        if not this:
+            failed.append(section)
+
+            continue
+
         rows += this
         done.append(section)
 
@@ -67,7 +96,7 @@ def scrape(store, day, sections_per_run=SECTIONS_PER_RUN):
     write_lines(csv_path, sm.sort_lines(read_lines(csv_path) + sm.csv_lines(rows, day)))
     write_lines(done_path, [f"{s}\n" for s in done])
     catalog.update(catalog_path(store, day), catalog.products(rows))
-    print(f"[{store}] {day}: {len(done)}/{len(module.SECTIONS)} sections done")
+    print(f"[{store}] {day}: {len(done)}/{len(sections)} sections done")
 
     return not failed
 
@@ -79,7 +108,8 @@ def finalize(store, day):
     csv_path, done_path = paths(store, day)
     lines = read_lines(csv_path)
     done = {line.strip() for line in read_lines(done_path)}
-    missing = [s for s in module.SECTIONS if s not in done]
+    sections = [line.strip() for line in read_lines(sections_path(store, day))] or module.SECTIONS
+    missing = [s for s in sections if s not in done]
 
     if missing:
         print(f"[{store}] {day}: missing sections: {', '.join(missing)}")
@@ -93,7 +123,7 @@ def finalize(store, day):
         write_lines(f"smdata/{store}-{day}.csv", lines)
         catalog.update(catalog.path(store), catalog.read(catalog_path(store, day)))
 
-    for path in (csv_path, done_path, catalog_path(store, day)):
+    for path in (csv_path, done_path, catalog_path(store, day), sections_path(store, day)):
         if os.path.exists(path):
             os.remove(path)
 

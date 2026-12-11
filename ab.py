@@ -107,8 +107,21 @@ def fetch_page(category, page):
     return parse(query(params))
 
 
+# the top level categories, linked from the home page's menu as /c/001;
+# subcategories are /c/001001
+SECTION = re.compile(r'/c/(\d{3})["/?]')
+
+
+def parse_sections(html_content):
+    return list(dict.fromkeys(SECTION.findall(html_content)))
+
+
+def discover_sections():
+    return net.discover("ab", lambda: parse_sections(net.get_text("https://www.ab.gr/")), SECTIONS)
+
+
 def ab(sections=None, max_pages=None):
-    rows = net.crawl("ab", sections or SECTIONS, fetch_page, max_pages)
+    rows = net.crawl("ab", sections or discover_sections(), fetch_page, max_pages)
 
     # products are listed under several categories; keep the first
     seen = {}

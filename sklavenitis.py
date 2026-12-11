@@ -101,28 +101,11 @@ def parse_sections(html_content):
 
 
 def discover_sections():
-    """The top level categories, read from the site so that new or renamed
-    ones are scraped; SECTIONS if that fails or looks wrong."""
-    try:
-        found = parse_sections(net.get_text("https://www.sklavenitis.gr/katigories/"))
-    except Exception as e:
-        print(f"[sklavenitis] category list: error {e!r}, using SECTIONS")
-
-        return SECTIONS
-
-    if len(found) < len(SECTIONS) // 2:
-        print(f"[sklavenitis] category list: only {len(found)} sections, using SECTIONS")
-
-        return SECTIONS
-
-    # update SECTIONS when these show up, so the fallback stays current
-    if new := [s for s in found if s not in SECTIONS]:
-        print(f"[sklavenitis] new sections: {', '.join(new)}")
-
-    if gone := [s for s in SECTIONS if s not in found]:
-        print(f"[sklavenitis] sections gone: {', '.join(gone)}")
-
-    return found
+    return net.discover(
+        "sklavenitis",
+        lambda: parse_sections(net.get_text("https://www.sklavenitis.gr/katigories/")),
+        SECTIONS,
+    )
 
 
 def sklavenitis(sections=None, max_pages=None):

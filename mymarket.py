@@ -81,8 +81,29 @@ def fetch_page(section, page):
     return parse(net.get_text(url))
 
 
+# the top level categories are the headings of the category sitemap:
+# <h2 ...><a href="https://www.mymarket.gr/frouta-lachanika" ...>
+SECTION = re.compile(r'<h2[^>]*>\s*<a href="https://www\.mymarket\.gr/([a-z0-9-]+)"')
+
+
+# sitemap headings that list products of the other sections again
+NOT_SECTIONS = {"offers"}
+
+
+def parse_sections(html_content):
+    return [s for s in dict.fromkeys(SECTION.findall(html_content)) if s not in NOT_SECTIONS]
+
+
+def discover_sections():
+    return net.discover(
+        "mymarket",
+        lambda: parse_sections(net.get_text("https://www.mymarket.gr/sitemap/categories-tree")),
+        SECTIONS,
+    )
+
+
 def mymarket(sections=None, max_pages=None):
-    return net.crawl("mymarket", sections or SECTIONS, fetch_page, max_pages)
+    return net.crawl("mymarket", sections or discover_sections(), fetch_page, max_pages)
 
 
 def search(text):

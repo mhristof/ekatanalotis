@@ -113,5 +113,20 @@ def fetch_page(section, page):
     return parse(net.get_text(f"https://www.market-in.gr/el-gr/{section}?pageno={page}"))
 
 
+# the top level entries of the menu, on every page:
+# <li class="with-submenu"><a href="https://www.market-in.gr/el-gr/kreopoleio-1">
+SECTION = re.compile(r'<li class="with-submenu"><a href="https://www\.market-in\.gr/el-gr/([^"/?]+)"')
+
+
+def parse_sections(html_content):
+    return list(dict.fromkeys(SECTION.findall(html_content)))
+
+
+def discover_sections():
+    return net.discover(
+        "marketin", lambda: parse_sections(net.get_text("https://www.market-in.gr/el-gr/")), SECTIONS
+    )
+
+
 def marketin(sections=None, max_pages=None):
-    return net.crawl("marketin", sections or SECTIONS, fetch_page, max_pages)
+    return net.crawl("marketin", sections or discover_sections(), fetch_page, max_pages)

@@ -74,3 +74,31 @@ def test_finalize_updates_catalog(store, tmp_path):
         f"{s}1,name,{s},,,,," for s in "abc"
     ]
     assert not (tmp_path / "pending/fakestore-2026-10-21.catalog.csv").exists()
+
+
+def test_scrape_retries_empty_section(store, tmp_path):
+    fetch_page = store.fetch_page
+    store.fetch_page = lambda section, page: [] if section == "a" else fetch_page(section, page)
+
+    assert slow.scrape("fakestore", "2026-10-21", 3) is False
+    assert (tmp_path / "pending/fakestore-2026-10-21.done").read_text() == "b\nc\n"
+    assert slow.finalize("fakestore", "2026-10-21") is False
+
+
+def test_scrape_keeps_the_days_sections(store, tmp_path):
+    calls = []
+
+    def discover_sections():
+        calls.append(1)
+        return ["b", "c"]
+
+    store.discover_sections = discover_sections
+
+    for _ in range(2):
+        assert slow.scrape("fakestore", "2026-10-21", 1) is True
+
+    # read from the site once a day, and "a" isn't on it today
+    assert len(calls) == 1
+    assert (tmp_path / "pending/fakestore-2026-10-21.done").read_text() == "b\nc\n"
+    assert slow.finalize("fakestore", "2026-10-21") is True
+    assert not (tmp_path / "pending/fakestore-2026-10-21.sections").exists()

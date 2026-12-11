@@ -16,6 +16,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 import catalog
+import net
 
 from mymarket import mymarket
 from efresh import efresh
@@ -160,7 +161,13 @@ def insert_all(stores=STORES):
     save_catalog(sms)
     print(summary(report, durations))
 
-    return [sm for sm, (_, _, ok) in report.items() if not ok]
+    # saved above, but a section with no products is a renamed or blocked one
+    empty = {sm: net.EMPTY[sm] for sm in stores if net.EMPTY.get(sm)}
+
+    for sm, sections in empty.items():
+        print(f"error in {sm}: no products in sections: {', '.join(sections)}")
+
+    return [sm for sm, (_, _, ok) in report.items() if not ok or sm in empty]
 
 
 def main():

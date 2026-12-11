@@ -1,4 +1,5 @@
 import html
+import re
 import time
 
 import catalog
@@ -37,6 +38,8 @@ SECTIONS = [
     "epochika",
     "proionta-prostasias",
     "vegan-corner",
+    "idi-spitiou",
+    "tilefonia-epikinonia",
 ]
 
 
@@ -115,11 +118,32 @@ def fetch_page(section, page):
     raise Exception(f"blocked by bot protection: {url}: {text[:300]!r}")
 
 
+# the menu links every category as /category/<slug>, and a subcategory's
+# slug starts with its parent's: kritika-prionta-kava
+SECTION = re.compile(r'class="dropdown-item"\s*href="https://xalkiadakis\.gr/category/([a-z0-9-]+)"')
+
+
+def parse_sections(html_content):
+    found = list(dict.fromkeys(SECTION.findall(html_content)))
+
+    return [s for s in found if not any(s.startswith(f"{other}-") for other in found)]
+
+
+def discover_sections():
+    def fetch():
+        time.sleep(DELAY)
+
+        # the challenge page has no menu, so this falls back to SECTIONS
+        return parse_sections(net.get_text("https://xalkiadakis.gr/", session))
+
+    return net.discover("xalkiadakis", fetch, SECTIONS)
+
+
 def xalkiadakis(sections=None, max_pages=None):
     # one request at a time, see DELAY
     rows = net.crawl(
         "xalkiadakis",
-        sections or SECTIONS,
+        sections or discover_sections(),
         fetch_page,
         max_pages,
         page_workers=1,
