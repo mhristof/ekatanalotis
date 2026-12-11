@@ -25,8 +25,9 @@ finalize_previous_days() {
         git fetch -q --depth=1 "$remote" main
         git checkout -q -B main FETCH_HEAD
         git fetch -q --depth=1 "$remote" "$branch"
-        git checkout -q FETCH_HEAD -- pending/
-        git reset -q -- pending/
+        # worktree only: `git reset` after a checkout segfaults in this
+        # shallow, blobless, sparse clone (git 2.43 and 2.50)
+        git restore --source=FETCH_HEAD --worktree -- pending/
 
         python -u slow.py finalize "$store" "$day" || status=1
         rm -rf pending/
@@ -54,9 +55,11 @@ scrape_today() {
     git checkout -q -B "$branch" FETCH_HEAD
 
     # the day branch was cut from main when the day started; run the code
-    # of main so fixes apply the same day, only pending/ is committed below
-    git checkout -q "$main" -- . ':(exclude)pending'
-    git reset -q
+    # of main so fixes apply the same day, only pending/ is committed below.
+    # Worktree only, the index stays the branch's: `git reset` after a
+    # checkout segfaults in this shallow, blobless, sparse clone once main
+    # has files the branch doesn't (git 2.43 and 2.50)
+    git restore --source="$main" --worktree -- . ':(exclude)pending'
 
     python -u slow.py scrape "$store" --date "$today" || status=1
 
