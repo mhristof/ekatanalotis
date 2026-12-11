@@ -130,3 +130,18 @@ make run            # scrape everything into smdata/
 make test           # smoke-test every store: one section, one page
 make test-offline   # only the tests that don't hit the network
 ```
+
+## License
+
+Free to use, share and build on, including in other free and open
+source projects, but not to sell or charge others for:
+
+- the data (`smdata/`, `catalog/`, `history/`, `matches/`, `pending/`
+  and the GitHub Pages files) is under
+  [CC BY-NC-SA 4.0](LICENSE-DATA): credit this repository, don't use it
+  commercially, and share what you make from it under the same license;
+- the code (scrapers, matching, the extension) is under the
+  [PolyForm Noncommercial License 1.0.0](LICENSE): use, change and share
+  it for any non-commercial purpose.
+
+For commercial use, ask for a separate license.
