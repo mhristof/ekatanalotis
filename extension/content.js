@@ -1,6 +1,7 @@
 // On a store's product page, shows the product's price history in every
 // store that sells it, in a panel at the bottom right, in Greek or English:
 // the latest prices, and the price history graph when the user opens it.
+// On a cart page, what the same cart costs in every other store.
 
 (() => {
   // in a fixed order, so a store keeps its color and its place in the table,
@@ -49,6 +50,7 @@
       unit: "Ανά μονάδα",
       date: "Ημερομηνία",
       notListed: "δεν υπάρχει",
+      openIn: (store) => `Άνοιγμα του προϊόντος στο ${store}`,
       ago: (days) => (days <= 0 ? "σήμερα" : days === 1 ? "χθες" : `πριν από ${days} ημέρες`),
       collapse: "Σύμπτυξη",
       language: "Switch to English",
@@ -67,6 +69,13 @@
       // ab.fix_unit(): the store gives a kg or l price per piece
       unitFixed: (stores) => `* Διορθώσαμε τη μονάδα: ${stores} τη δείχνει ανά τεμάχιο.`,
       error: (message) => `Δεν φορτώθηκαν οι τιμές: ${message}`,
+      cartTitle: "Το ίδιο καλάθι σε άλλα καταστήματα",
+      cartSub: (n) => (n === 1 ? "1 προϊόν" : `${n} προϊόντα`),
+      total: "Σύνολο",
+      items: "Είδη",
+      // a store's total against this one's, over the items both have
+      vsHereCommon: "Διαφορά στα κοινά προϊόντα· τα σύνολα μετράνε μόνο όσα προϊόντα έχει το κάθε κατάστημα.",
+      missing: (n) => (n === 1 ? "1 προϊόν δεν βρέθηκε σε άλλο κατάστημα:" : `${n} προϊόντα δεν βρέθηκαν σε άλλο κατάστημα:`),
     },
     en: {
       stores: Object.fromEntries(Object.entries(STORES).map(([s, v]) => [s, v.name])),
@@ -81,6 +90,7 @@
       unit: "Unit",
       date: "Date",
       notListed: "not listed",
+      openIn: (store) => `Open the product in ${store}`,
       ago: (days) => (days <= 0 ? "today" : days === 1 ? "yesterday" : `${days} days ago`),
       collapse: "Collapse",
       language: "Αλλαγή σε ελληνικά",
@@ -97,6 +107,12 @@
       matched: "Matched by barcode or name; check the size before you switch.",
       unitFixed: (stores) => `* We corrected the unit: ${stores} shows it per piece.`,
       error: (message) => `Could not load prices: ${message}`,
+      cartTitle: "This cart in other stores",
+      cartSub: (n) => (n === 1 ? "1 item" : `${n} items`),
+      total: "Total",
+      items: "Items",
+      vsHereCommon: "Difference on the items both stores have; totals count only the items each store has.",
+      missing: (n) => (n === 1 ? "1 item is not matched in another store:" : `${n} items are not matched in another store:`),
     },
   };
   // a store's search page that finds a product by its code
@@ -115,10 +131,15 @@
     const host = location.hostname;
 
     if (host.endsWith("sklavenitis.gr")) {
+      // the product's own cart button, on the page's main block; since the
+      // 2026-12 redesign, before it data-plugin-product on .product-detail
+      const page = document.querySelector(".productPageContent[data-plugin-cartbuttoncontainer]");
       const tile = document.querySelector(".product-detail[data-plugin-product]");
 
       try {
-        const sku = tile && JSON.parse(tile.getAttribute("data-plugin-product")).sku;
+        const sku = page
+          ? JSON.parse(page.getAttribute("data-plugin-cartbuttoncontainer")).SKU
+          : tile && JSON.parse(tile.getAttribute("data-plugin-product")).sku;
 
         return sku ? { store: "sklavenitis", code: String(sku) } : null;
       } catch {
@@ -151,9 +172,104 @@
     return null;
   }
 
+  // "2,70€", "€ 2 27" (ab splits the cents off): the first price in the text
+  function money(text) {
+    const m = (text || "").match(/(\d+)\D{1,3}(\d{2})(?!\d)/);
+
+    return m ? Number(`${m[1]}.${m[2]}`) : null;
+  }
+
+  // the store and its cart on a cart page, or null: items are [{code, qty,
+  // name, weight, total}], qty in kg when weight, total the line's price on
+  // the page (offers included) or null
+  function detectCart() {
+    const host = location.hostname;
+
+    if (host.endsWith("sklavenitis.gr")) {
+      if (!location.pathname.startsWith("/basket")) {
+        return null;
+      }
+
+      const items = [];
+
+      for (const row of document.querySelectorAll(".basketTable__row")) {
+        try {
+          const button = JSON.parse(row.querySelector("[data-plugin-cartbuttoncontainer]").getAttribute("data-plugin-cartbuttoncontainer"));
+          const price = Number(button.Event?.data?.ecommerce?.items?.[0]?.price);
+          items.push({
+            code: String(button.SKU),
+            qty: button.Quantity,
+            name: row.querySelector(".product__title")?.textContent.trim() || "",
+            weight: button.Unit !== "τεμ.",
+            total: Number.isFinite(price) ? price * button.Quantity : null,
+          });
+        } catch {
+          // not a product row
+        }
+      }
+
+      return { store: "sklavenitis", items };
+    }
+
+    if (host.endsWith("ab.gr")) {
+      if (!/^\/(el\/|en\/)?checkout\/?$/.test(location.pathname)) {
+        return null;
+      }
+
+      const items = [];
+
+      for (const block of document.querySelectorAll('[data-testid="products-block"] [data-testid="product-block"]')) {
+        const code = block.querySelector('[data-testid="product-id"]')?.textContent.trim();
+        const qty = Number(block.querySelector('[data-testid="product-block-quantity-input"]')?.dataset.quantity);
+
+        if (code && qty) {
+          items.push({
+            code,
+            qty,
+            name: block.querySelector('[data-testid="product-name"]')?.textContent.trim() || "",
+            weight: false,
+            total: money(block.querySelector('[data-testid="product-total-price"]')?.innerText),
+          });
+        }
+      }
+
+      return { store: "ab", items };
+    }
+
+    if (host.endsWith("masoutis.gr")) {
+      if (!location.pathname.startsWith("/basket")) {
+        return null;
+      }
+
+      // the site keeps the cart in its own localStorage
+      try {
+        const basket = JSON.parse(localStorage.getItem("UserBasket") || "[]");
+
+        return {
+          store: "masoutis",
+          items: basket.map((b) => ({
+            code: String(b.Itemcode),
+            qty: b.Qty,
+            name: b.ItemDescr || "",
+            weight: !!b.IfWeight,
+            total: b.PosPricePlusQty ?? null,
+          })),
+        };
+      } catch {
+        return null;
+      }
+    }
+
+    return null;
+  }
+
   function lookup(store, code) {
+    return ask({ type: "lookup", store, code });
+  }
+
+  function ask(question) {
     return new Promise((resolve, reject) => {
-      chrome.runtime.sendMessage({ type: "lookup", store, code }, (response) => {
+      chrome.runtime.sendMessage(question, (response) => {
         if (chrome.runtime.lastError) {
           reject(new Error(chrome.runtime.lastError.message));
         } else if (response.error) {
@@ -320,6 +436,10 @@
     .cheapest { color: var(--cheap); }
     .dearest { color: var(--dear); }
     .note { color: var(--muted); font-size: 11px; margin-top: 6px; }
+    /* the cart's table is wider: one line a store */
+    table.cart td, table.cart th { white-space: nowrap; }
+    table.cart .count { color: var(--text-2); }
+    ul.alone { margin: 2px 0 0; padding-left: 16px; color: var(--text-2); font-size: 12px; }
     .message { color: var(--text-2); padding: 0 12px 12px; }
     .packs { border: 1px solid var(--accent); border-radius: 8px; padding: 6px 8px; margin-bottom: 10px; }
     .packs .head { font-weight: 600; margin-bottom: 2px; }
@@ -327,6 +447,8 @@
     .packs .head + .alt { border-top: 0; }
     .packs a, .packs .what { color: var(--text); text-decoration: none; }
     .packs a:hover { text-decoration: underline; }
+    a.store { color: inherit; text-decoration: none; }
+    a.store[href]:hover, a.store[href]:focus-visible { text-decoration: underline; }
     .packs .meta { display: flex; gap: 10px; align-items: baseline; }
     .packs .unit { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
     .packs .save { color: var(--accent); font-weight: 600; white-space: nowrap; }
@@ -411,6 +533,40 @@
 
   function color(store) {
     return STORES[store][dark() ? "dark" : "light"];
+  }
+
+  // the store's name, a link to its page of the product. The address is
+  // looked up when the link is first pointed at or focused, so a middle or
+  // ctrl click works, and a store's urls file is only downloaded then; a
+  // click before it is known opens the page from the background
+  function storeLink(store, code) {
+    const a = el("a", { class: "store", href: "#", title: t().openIn(storeName(store)) }, storeName(store));
+    let url = null;
+    const resolve = () =>
+      (url ||= ask({ type: "url", store, code })
+        .catch(() => null)
+        .then((found) => {
+          if (found) {
+            Object.assign(a, { href: found, target: "_blank", rel: "noopener" });
+          } else {
+            // no page known: plain text from now on
+            a.removeAttribute("href");
+            a.removeAttribute("title");
+          }
+
+          return found;
+        }));
+
+    a.addEventListener("pointerenter", resolve);
+    a.addEventListener("focus", resolve);
+    a.addEventListener("click", (event) => {
+      if (a.getAttribute("href") === "#") {
+        event.preventDefault();
+        ask({ type: "open", store, code }).catch(() => {});
+      }
+    });
+
+    return a;
   }
 
   // the store's line sample, as in the graph
@@ -591,7 +747,7 @@
         el(
           "tr",
           { class: store === here ? "here" : "" },
-          el("td", {}, key(store), " ", storeName(store)),
+          el("td", {}, key(store), " ", store === here || !s.code ? storeName(store) : storeLink(store, s.code)),
           price,
           el("td", { class: "num" }, diff),
           el("td", { class: "num" }, unit),
@@ -774,6 +930,145 @@
     footer(body, showHistory);
   }
 
+  // an item's cost in a store, or null when the store doesn't have it: the
+  // cart page's own price in the cart's store, otherwise our latest price
+  // (per kg for weighed items, which only a store selling by the kg has)
+  function cost(item, store, here) {
+    if (store === here && item.total != null) {
+      return item.total;
+    }
+
+    const p = item.prices[store];
+
+    if (!p) {
+      return null;
+    }
+
+    if (item.weight) {
+      return p[2] === "kg" && p[1] != null ? p[1] * item.qty : null;
+    }
+
+    return p[0] * item.qty;
+  }
+
+  // per store: the total of the items it has, how many, and the difference
+  // to the cart's store on the items both have
+  function cartTotals(result, here) {
+    const out = [];
+
+    for (const store of Object.keys(STORES)) {
+      let total = 0;
+      let count = 0;
+      let mine = 0;
+      let theirs = 0;
+
+      for (const item of result.items) {
+        const c = cost(item, store, here);
+        const h = cost(item, here, here);
+
+        if (c == null) {
+          continue;
+        }
+
+        total += c;
+        count += 1;
+
+        if (h != null) {
+          mine += h;
+          theirs += c;
+        }
+      }
+
+      if (count) {
+        out.push({ store, total, count, diff: theirs - mine, pct: mine ? ((theirs - mine) / mine) * 100 : null });
+      }
+    }
+
+    return out;
+  }
+
+  function renderCart(result, here) {
+    shown = () => renderCart(result, here);
+    const p = panel();
+    const n = result.items.length;
+    const rows = cartTotals(result, here);
+    const mine = rows.find((r) => r.store === here);
+    header(p, t().cartTitle, `${t().cartSub(n)}${mine ? ` · ${euro(mine.total)}` : ""}`);
+    const body = el("div", { class: "body" });
+    p.append(body);
+
+    // the store order, or by the difference on the common items
+    const column = settings.sort.replace("-", "");
+    const descending = settings.sort.startsWith("-");
+
+    if (column === "price") {
+      rows.sort((a, b) => (a.store === here ? 0 : a.pct ?? 0) - (b.store === here ? 0 : b.pct ?? 0));
+    }
+
+    if (descending) {
+      rows.reverse();
+    }
+
+    const tbody = el("tbody");
+
+    for (const r of rows) {
+      const pct = Math.round(r.pct ?? 0);
+      const others = r.store !== here;
+      // green cheaper than here, red dearer, on the items both have
+      const rank = !others || !pct ? "" : pct < 0 ? "cheapest" : "dearest";
+      const diff = others && r.pct != null ? `${r.diff > 0 ? "+" : r.diff < 0 ? "−" : ""}${euro(Math.abs(r.diff))} ${pct > 0 ? "+" : pct < 0 ? "−" : ""}${Math.abs(pct)}%` : "";
+      tbody.append(
+        el(
+          "tr",
+          { class: others ? "" : "here" },
+          el("td", {}, key(r.store), " ", storeName(r.store)),
+          el("td", { class: "num" }, euro(r.total)),
+          el("td", { class: "num count" }, `${r.count}/${n}`),
+          el("td", { class: `num ${rank}` }, diff),
+          el("td", { class: "num", title: result.date[r.store] || "" }, result.date[r.store] ? t().ago(daysAgo(result.date[r.store])) : ""),
+        ),
+      );
+    }
+
+    body.append(
+      el(
+        "table",
+        { class: "cart" },
+        el(
+          "thead",
+          {},
+          el(
+            "tr",
+            {},
+            el("th", {}, sortButton("store", t().store)),
+            el("th", { class: "num" }, t().total),
+            el("th", { class: "num" }, t().items),
+            el("th", { class: "num" }, sortButton("price", t().vsHere)),
+            el("th", { class: "num" }, t().date),
+          ),
+        ),
+        tbody,
+      ),
+      el("div", { class: "note" }, t().vsHereCommon),
+    );
+
+    // the items no other store has, so the user knows what's left out
+    const alone = result.items.filter((item) => !Object.keys(STORES).some((s) => s !== here && cost(item, s, here) != null));
+
+    if (alone.length) {
+      const list = el("ul", { class: "alone" });
+
+      for (const item of alone) {
+        list.append(el("li", {}, [item.name, item.size].filter(Boolean).join(" · ")));
+      }
+
+      body.append(el("div", { class: "note" }, t().missing(alone.length)), list);
+    }
+
+    body.append(el("div", { class: "note" }, t().matched));
+    footer(body);
+  }
+
   function message(text) {
     shown = null;
     const p = panel();
@@ -786,6 +1081,12 @@
   let current = null;
 
   async function check() {
+    const basket = detectCart();
+
+    if (basket) {
+      return checkCart(basket);
+    }
+
     const found = detect();
     const key = found ? `${found.store}:${found.code}` : null;
 
@@ -816,6 +1117,46 @@
         host?.remove();
         host = null;
       }
+    } catch (error) {
+      if (current === key) {
+        message(t().error(error.message));
+      }
+    }
+  }
+
+  // the cart page: priced again whenever the cart changes
+  async function checkCart(basket) {
+    const items = basket.items.map(({ code, qty, total }) => [code, qty, total]);
+    const key = `cart:${basket.store}:${JSON.stringify(items)}`;
+
+    if (key === current) {
+      return;
+    }
+
+    current = key;
+
+    if (!basket.items.length) {
+      host?.remove();
+      host = null;
+      shown = null;
+      return;
+    }
+
+    try {
+      await settingsLoaded;
+      const result = await ask({
+        type: "cart",
+        store: basket.store,
+        items: basket.items.map(({ code, qty, name }) => ({ code, qty, name })),
+      });
+
+      if (current !== key) {
+        return;
+      }
+
+      // the page's own details back with our prices
+      result.items.forEach((item, i) => Object.assign(item, { weight: basket.items[i].weight, total: basket.items[i].total }));
+      renderCart(result, basket.store);
     } catch (error) {
       if (current === key) {
         message(t().error(error.message));

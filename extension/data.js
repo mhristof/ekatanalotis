@@ -74,6 +74,27 @@ async function getJSON(path) {
   return response.json();
 }
 
+// a store's product page from the code alone, where its address has it;
+// the other stores' are in urls/<store>.json
+const PRODUCT_PAGE = {
+  ab: (code) => `https://www.ab.gr/p/${code}`,
+  // the page finds the product by the code alone, the name is not checked
+  masoutis: (code) => `https://www.masoutis.gr/categories/item/x?${code}`,
+  galaxias: (code) => `https://galaxias.shop/product/${code}`,
+};
+
+// the store's page of the product, or null; urls/<store>.json is only
+// downloaded when it is first needed, and kept with the build like the rest
+async function productUrl(store, code) {
+  if (PRODUCT_PAGE[store]) {
+    return PRODUCT_PAGE[store](code);
+  }
+
+  const urls = await getJSON(`urls/${store}.json`).catch(() => ({}));
+
+  return urls[code] || null;
+}
+
 async function loadData() {
   const [products, ...perStore] = await Promise.all([
     getJSON("products.json"),
@@ -157,4 +178,34 @@ async function lookup(store, code) {
   }
 
   return { productId, product, stores, pack };
+}
+
+// a store's cart priced in every store: items is [{code, qty, name}] from
+// the cart page. Returns {date: {store: price date}, items: [{code, qty,
+// name, size, prices: {store: [price, unitPrice, unit]}}]}, prices only for
+// the stores the item is matched in and listed by their latest prices, the
+// cart's own store included
+async function cart(store, items) {
+  const d = await data();
+  const date = Object.fromEntries(Object.entries(d.latest).map(([s, l]) => [s, l.date]));
+
+  return {
+    date,
+    items: items.map(({ code, qty, name }) => {
+      const productId = d.ids[store]?.[code];
+      const product = productId ? d.products[productId] : null;
+      const codes = product ? product.codes : { [store]: code };
+      const prices = {};
+
+      for (const [s, c] of Object.entries(codes)) {
+        const [price, unitPrice, unit] = d.latest[s]?.prices[c] || [];
+
+        if (price != null) {
+          prices[s] = [price, unitPrice ?? null, unit ?? null];
+        }
+      }
+
+      return { code, qty, name: product?.name || name, size: product?.size || null, prices };
+    }),
+  };
 }

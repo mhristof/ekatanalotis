@@ -67,7 +67,12 @@ site search.
   masoutis or galaxias product page it shows a panel with the product's latest price
   in every store it is matched in, the store's cheaper pack sizes of it,
   and on request its price history graph, read from the GitHub Pages
-  files. The panel is in Greek or English (Greek by default); the language
+  files. On the sklavenitis (`/basket/`), ab (`/checkout`) or masoutis
+  (`/basket`, read from the site's `UserBasket` in `localStorage`) cart
+  page it shows what the same cart costs in every other store: each
+  store's total of the items matched there, how many of them, and the
+  difference to this store on the items both have (weighed items by
+  their price per kg). galaxias has no online cart. The panel is in Greek or English (Greek by default); the language
   and whether the graph is open are kept in `chrome.storage`, so they
   apply on every store's site. The files are kept in the browser's Cache
   Storage per build (`index.json`'s `updated`), so they are downloaded
