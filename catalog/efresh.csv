@@ -2467,6 +2467,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100136488,Dracoulinia Cheetos Tasty (90 g),Cheetos,Γαριδάκια,0.09 kg,kg,16.444,,drakoylinia-cheetos-tasty-100-g
 4100136489,Snacks with Pizza Flavor Chhetos (110g),Cheetos,Γαριδάκια,0.11 kg,kg,13.455,,garidakia-geysh-pizza-cheetos-tasty-110-g
 4100136491,Pacotinia Cheetos Tasty (125g),Cheetos,Γαριδάκια,0.125 kg,kg,11.84,,pakotinia-cheetos-tasty-125-g
+4100136500,Ανθότυρο Λ.Ορέων Κρήτης Γυπαράκη (ελάχιστο βάρος 500g),Γυπαράκη,Ανθότυρο,0.5 kg,kg,9.84,,anthotyro-lorewn-krhths-gyparakh-elaxisto-baros-500g
 4100136522,Roasted Turkey in slices Nikas (200g),Νίκας,Γαλοπούλα & Κοτόπουλο,0.2 kg,kg,22.6,,galopoyla-pshth-se-fetes-nikas-200g
 4100136529,Chicken Schnitzel Frozen AIA (280g),AIA,Πουλερικά,0.28 kg,kg,14.821,,snitsel-kotopoyloy-pane-katepsygmena-aia-280g
 4100136530,Cordon bleu chicken frozen ΑΙΑ (240g),AIA,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.24 kg,kg,15.0,,cordon-bleu-kotopoyloy-pane-katepsygmena-aia-240g
@@ -2484,6 +2485,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100136630,Pork Sausages Oregano Moutevelis (360 g),Μουτεβελής,Λουκάνικα,0.36 kg,kg,12.806,,loykanika-riganata-xoirina-kapnista-moytebelhs-360-g
 4100136639,Tomato Sauce Barbastathis (370 g),Μπάρμπα Στάθης,Χυμός τομάτας,0.37 kg,kg,3.514,,saltsa-ntomatas-ladera-mparmpastathhs-370-g
 4100136690,HUMMUS SALAD LEMON IFANTIS (400GR),Υφαντής,Σαλάτες & Αλοιφές,0.4 kg,kg,8.25,,salata-hummus-lemon-yfanths-400gr
+4100136692,HUMMUS SALAD IFANTIS (400GR),Υφαντής,Σαλάτες & Αλοιφές,0.4 kg,kg,7.125,,salata-hummus-yfanths-400gr
 4100136706,Υποβρύχιο Μαστίχας Έλμα (300g),Έλμα,"Χαλβάς, Λουκούμια, Μαστίχες",0.3 kg,kg,8.833,,ypobryxio-mastixas-elma-300g
 4100136723,"Mixed Asian Vegetables with Pineapple, Oriental Express (330 g)",Oriental Express,Άπω Ανατολής,0.33 kg,kg,7.061,,anamikta-asiatika-laxanika-me-anana-oriental-express-330-g
 4100136725,"Steamed beetroot, Agrokipos Halvatzi (250 g)",Αγρόκηπος Χαλβατζή,"Χόρτα, Παντζάρια, Σπανάκι",0.25 kg,kg,6.76,,pantzaria-mpoykies-ston-atmo-agrokhpos-xalbatzh-250-g
@@ -2509,6 +2511,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100136906,"Sheep and Goat-Milk, Chocolate Pudding, Kostarelos (180g)",Kostarelos,Κρέμες,0.18 kg,kg,8.611,,krema-sokolata-tyrokomeio-kwstareloy-180g
 4100136907,"Sheep and Goat-Milk, Rice Pudding, Kostarelos (180g)",Kostarelos,Ρυζόγαλο,0.18 kg,kg,7.5,,ryzogalo-tyrokomeio-kwstareloy-180g
 4100136911,"Fresh Cow Milk Butter, Kostarelos (250g)",Kostarelos,Γάλακτος,0.25 kg,kg,17.68,,boytyro-fresko-agelados-tyrokomeio-kwstareloy-250g
+4100136912,"Fresh Sheep and Goat-Milk Butter, Kostarelos (250g)",Kostarelos,Γάλακτος,0.25 kg,kg,19.4,,boytyro-fresko-aigoprobeio-tyrokomeio-kwstareloy-250g
 4100136914,"Feta Cheese, P.D.O., from the barrel, Kostarelos (min. weight 400g)",Kostarelos,Φέτα Π.Ο.Π.,0.4 kg,kg,21.9,,tyri-feta-pop-barelisia-sklhrh-tyrokomeio-kwstareloy-elaxisto-baros-400g
 4100136915,"Feta Cheese, P.D.O., from the barrel, 6 months ripening, Kostarelos (min. weight 200g)",Kostarelos,Φέτα Π.Ο.Π.,0.2 kg,kg,24.1,,tyri-feta-pop-barelisia-6mhnhs-wrimanshs-tyrokomeio-kwstareloy-elaxisto-baros-200g
 4100136916,"Feta Cheese, P.D.O., from the barrel, 12 months ripening, Kostarelos (min. weight 200g)",Kostarelos,Φέτα Π.Ο.Π.,0.2 kg,kg,25.9,,tyri-feta-pop-barelisia-12mhnhs-wrimanshs-tyrokomeio-kwstareloy-elaxisto-baros-200g
@@ -2836,6 +2839,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100138491,"Oat Drink, Olympos (1lt)",OLYMPOS,Φυτικά ροφήματα,1 lt,l,3.28,,rofhma-brwmhs-olympos-10lt
 4100138492,"Oat Hazelnut Drink, Olympos (1lt)",OLYMPOS,Φυτικά ροφήματα,1 lt,l,3.1,,rofhma-brwmhs-foyntoykioy-olympos-10lt
 4100138501,"Jellies, Coccodri, Haribo (175g)",Haribo,Ζελεδάκια,0.175 kg,kg,15.657,,zeledakia-krokodeilaki-haribo-175g
+4100138508,HUMMUS SALAD FLORINA PEPPERS IFANTIS (250GR),Υφαντής,Σαλάτες & Αλοιφές,0.25 kg,kg,11.36,,salata-hummus-me-piperia-flwrinhs-yfanths-400gr
 4100138514,3 Mix Grated Evlogimeno-Diet Type with Vegetable Fats (180g),ΕβΛΟΓΗΜΕΝΟ,Φυτικά αναπληρώματα,0.18 kg,kg,16.389,,trimmeno-nhstisimo-ebloghmeno-eidos-diatrofhs-me-fytika-lipara-180g
 4100138558,"Cereal Bars, Choco Banana, Fitness, Nestle (6x23.5g)",Fitness,Μπάρες δημητριακών,0.141 kg,kg,19.078,,mpares-dhmhtriakwn-sokolata-mpanana-fitness-nestle-6x235g
 4100138580,"Pasta Sauce, Toscana, Barilla (400g)",Barilla,Για ζυμαρικά,0.4 kg,kg,7.425,,saltsa-zymarikwn-toscana-barilla-400g
@@ -4988,6 +4992,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100148477,"Praline and cookies Croissant, Molto (98g)",Molto,Κρουασάν,0.98 kg,kg,1.622,,kroyasan-pralina-foyntoykioy-kai-kommatia-mpiskotoy-molto-98g
 4100148488,Starbucks Cold Cappuccino Coffee Beverage (750ml),Starbucks,Παγωμένοι καφέδες,0.75 lt,l,6.28,,kryo-rofhma-kafe-cappuccino-starbucks-750ml
 4100148504,Frozen Falafel Teriyaki Ifantis (410 g),Υφαντής,Με λαχανικά,0.41 kg,kg,10.341,,katepsygmena-falafel-teriyaki-ifantis-410-g
+4100148506,Hummus & Πίτα Chips Ssalad Ifantis (130gr),Υφαντής,Σαλάτες & Αλοιφές,0.13 kg,kg,14.231,,salata-hummus-pita-chips-ifantis-130gr
 4100148512,Vegan Pizza Alibinisis (400g),Alimpinisis,Οικογενειακές Πίτσες,0.4 kg,kg,9.975,,pitsa-vegan-alimpinishs-400g
 4100148526,Breast Fillet Turkey Nitsiakos (minimun wage 1050 g),Νιτσιάκος,Φιλέτο Στήθος,1.05 kg,kg,11.81,,fileto-sththos-nwpo-galopoylas-nitsiakos-elaxisto-baros-1050-g
 4100148528,"P.D.O. Feta cheese Thessalia in plastic container, Ifantis (400 g)",Υφαντής,Φέτα Π.Ο.Π.,0.4 kg,kg,13.275,,feta-pop-thessalias-se-taper-yfanths400g
@@ -5140,6 +5145,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100149073,Grana Padano Flakes Cremona cheese (250 g),Cremona,Σε Φέτες,0.25 kg,kg,25.4,,tyri-grana-padano-flakes-cremona-250-g
 4100149074,Tortiglioni No.83 Barilla (500g),Barilla,Πένες & ριγκατόνι,0.5 kg,kg,3.48,,tortiglioni-no83-barilla-500g-1
 4100149086,Ifantis Avocado Tzatziki (250g),Υφαντής,Σαλάτες & Αλοιφές,0.25 kg,kg,15.12,,tzatziki-abokanto-ifantis-250g
+4100149087,Baba Ghanoush Ifantis Salad (250gr),Υφαντής,Σαλάτες & Αλοιφές,0.25 kg,kg,12.6,,baba-ghanoush-ifantis-salad-250gr
 4100149091,Tuna In Olive Oil Rio Mare (2x65g),Rio Mare,Τόνος & τονοσαλάτα,0.13 kg,kg,26.846,,tonos-se-elaiolado-rio-mare-2x65g
 4100149094,Hazelnut Cream Filled Cookies Vicenzi Grisbi(135g),Matilde Vicenzi,Γεμιστά,0.135 kg,kg,22.148,,mpiskota-me-gemish-krema-foyntoyki-vicenzi-grisbi-135g
 4100149096,Milk Chocolate with Rum Hazelnut & Raisins Ritter Sport (100g),Ritter,Σοκολάτες,0.1 kg,kg,22.9,,sokolata-galaktos-me-roymi-foyntoyki-stafides-ritter-sport-100g
@@ -5657,6 +5663,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4100150314,Vanilla and Hazelnut flavoured Protein Food to Go Arla (500ml),Arla,Πρωτεϊνικά Προϊόντα,0.5 lt,l,6.9,,rofhma-me-geysh-banilia-kai-foyntoyki-protein-food-to-go-arla-500ml
 4100150315,Ρόφημα με γεύση Σοκολάτα και Καραμέλα Protein Food to Go Arla (500ml),Arla,Πρωτεϊνικά Προϊόντα,0.5 lt,l,6.9,,rofhma-me-geysh-sokolata-kai-karamela-protein-food-to-go-arla-500ml
 4100150325,"Traditional Cheese, Olympos (500 g)",OLYMPOS,Λευκά Τυριά,0.5 kg,kg,14.1,,tyri-leyko-agelados-xwriatiko-olympos-500g
+4100150366,Dry Anthotyros L. Oreon Crete Gypas (minimum weight 450g),Γύπας,Ανθότυρο,0.45 kg,kg,9.844,,xhros-anthotyros-lorewn-krhths-gypas-elaxisto-baros-450g
 4100150368,Pork Steak M/O Fresh EU Nitsiakos (700 g),Nitsiakos Meat,Χοιρινό Κρέας,0.7 kg,kg,8.286,,mprizola-xoirinh-mo-nwph-ee-nitsiakos-700-g
 4100150369,Pork Neck Steak M/O Fresh E.E. Nitsiakos (700 g),Nitsiakos Meat,Χοιρινό Κρέας,0.7 kg,kg,8.286,,mprizola-laimoy-xoirinh-mo-nwph-ee-nitsiakos-700-g-1
 4100150370,Fried Pork Fresh EE Nitsiakos (500 g),Nitsiakos Meat,Χοιρινό Κρέας,0.5 kg,kg,8.4,,thgania-xoirinh-nwph-ee-nitsiakos-500-g-1
@@ -10726,7 +10733,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug
 4500001577,"Bubble Bath, Bedtime, Johnson's (500ml)",Johnson's,Χωρίς αντλία,0.5 lt,l,5.1,,afroloytro-bedtime-bath-johnsons-500ml
 4500001579,"Kids Shampoo, Shiny Drops , Johnson's (500ml)",Johnson's,Χωρίς αντλία,0.5 lt,l,5.08,,sampoyan-shiny-drops-kids-johnsons-500ml
 4500001580,"Baby Bath, Johnson's (750 ml)",Johnson's,Με αντλία,0.75 lt,l,4.027,,afroloytro-baby-bath-johnsons-750ml
-4500001582,"Kids Conditioner, Spray, Shiny Drops, Johnson's (200ml)",Johnson's,Παιδική Φροντίδα Μαλλιών,0.32 lt,l,8.438,,conditioner-se-spray-kids-shiny-drops-johnsons-200ml
+4500001582,"Kids Conditioner, Spray, Shiny Drops, Johnson's (200ml)",Johnson's,Παιδική Φροντίδα Μαλλιών,0.2 lt,l,13.5,,conditioner-se-spray-kids-shiny-drops-johnsons-200ml
 4500001583,"Bubble Bath & Shampoo, 2 in 1, Baby Cotton Touch, Johnson's (500ml)",Johnson's,Με αντλία,0.5 lt,l,5.96,,afroloytro-sampoyan-2-se-1-baby-cotton-touch-johnsons-500ml
 4500001584,"Baby Shampoo, Chamomile , Johnson's (300ml)",Johnson's,Χωρίς αντλία,0.3 lt,l,6.133,,sampoyan-me-xamomhli-baby-shampoo-johnsons-300ml
 4500001586,"Baby Shampoo, Bedtime,Johnson's (500ml)",Johnson's,Χωρίς αντλία,0.5 lt,l,5.02,,sampoyan-bedtime-johnsons-500ml
