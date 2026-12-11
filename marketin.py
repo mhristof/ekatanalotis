@@ -11,7 +11,7 @@ SECTIONS = [
     "trofima",
     "kava",
     "vrefika",
-    "turokomika-allantika",
+    "tyrokomika-allantika",
     "galaktokomika-proionta-psugeiou",
     "katepsugmena",
     "prosopikh-frontida",

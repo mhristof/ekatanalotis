@@ -34,10 +34,9 @@ SECTIONS = [
     "igia-omorfia",
     "ikiaki-frontida",
     "spiti-kouzina",
-    "epochiaka",
+    "epochika",
     "proionta-prostasias",
     "vegan-corner",
-    "vradies-mpalas",
 ]
 
 
