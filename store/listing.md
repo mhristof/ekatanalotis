@@ -2,9 +2,10 @@
 
 What to paste into the Developer Dashboard
 (https://chrome.google.com/webstore/devconsole). New versions are
-uploaded by CI: raise `version` in `extension/manifest.json` and push to
-main, and `.github/workflows/release.yml` makes a GitHub release and
-submits the zip for review (see the README). The listing text and
+released by CI from the commit messages: a `feat(extension): ...` or
+`fix(extension): ...` commit pushed to main makes
+`.github/workflows/release.yml` raise the version, make a GitHub release
+and submit the zip for review (see the README). The listing text and
 screenshots below are still edited by hand in the dashboard.
 
 The name and short description come from `extension/_locales/` (Greek is

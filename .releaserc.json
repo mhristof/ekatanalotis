@@ -1,0 +1,54 @@
+{
+  "branches": ["main"],
+  "tagFormat": "${version}",
+  "plugins": [
+    [
+      "@semantic-release/commit-analyzer",
+      {
+        "preset": "conventionalcommits",
+        "releaseRules": [
+          { "scope": "extension", "breaking": true, "release": "major" },
+          { "scope": "extension", "type": "feat", "release": "minor" },
+          { "scope": "extension", "type": "fix", "release": "patch" },
+          { "scope": "extension", "type": "perf", "release": "patch" },
+          { "scope": "!extension", "release": false },
+          { "scope": null, "release": false }
+        ]
+      }
+    ],
+    ["@semantic-release/release-notes-generator", { "preset": "conventionalcommits" }],
+    [
+      "@semantic-release/exec",
+      {
+        "prepareCmd": "sed -i -E 's/(\"version\": \")[^\"]+/\\1${nextRelease.version}/' extension/manifest.json && make extension-zip && cp extension/icons/icon128.png dist/store-icon-128.png"
+      }
+    ],
+    [
+      "@semantic-release/git",
+      {
+        "assets": ["extension/manifest.json"],
+        "message": "chore(release): ${nextRelease.version} [skip ci]\n\n${nextRelease.notes}"
+      }
+    ],
+    [
+      "@semantic-release/github",
+      {
+        "assets": [
+          { "path": "dist/ekatanalotis-*.zip" },
+          { "path": "store/screenshot-*.png" },
+          { "path": "dist/store-icon-128.png" },
+          { "path": "store/listing.md", "name": "store-listing.md" }
+        ],
+        "successComment": false,
+        "failComment": false,
+        "releasedLabels": false
+      }
+    ],
+    [
+      "@semantic-release/exec",
+      {
+        "publishCmd": "if [ -n \"$CWS_ITEM_ID\" ]; then ./scripts/cws_upload.py dist/ekatanalotis-${nextRelease.version}.zip ${nextRelease.version}; else echo 'CWS_ITEM_ID is not set, not uploading to the Chrome Web Store'; fi"
+      }
+    ]
+  ]
+}

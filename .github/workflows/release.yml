@@ -1,22 +1,30 @@
 name: Release
 
-# a new extension version makes a GitHub release with what a Chrome Web
-# Store upload needs attached (the zip from make extension-zip, the
-# screenshots, the store icon and the listing text) and uploads the zip to
-# the Chrome Web Store for review (scripts/cws_upload.py).
+# semantic-release (.releaserc.json) releases the extension from the commit
+# messages since the last version tag: feat(extension): a minor version,
+# fix(extension): or perf(extension): a patch, a breaking change in either a
+# major. Other commits (the scrapers', CI's data commits) don't release.
 #
-# A new version is either a pushed tag of it (1.0.0), or a push to main that
-# changes extension/manifest.json to a version without a release yet; the
-# release then creates the tag. (A tag pushed with the workflow's own token
-# would not start this workflow, so it isn't a separate one.)
+# A release sets extension/manifest.json's version and commits it, tags it,
+# makes a GitHub release with the zip (make extension-zip), the screenshots,
+# the store icon and the listing text, and uploads the zip to the Chrome
+# Web Store for review (scripts/cws_upload.py; skipped without the CWS_*
+# variables and secret, see README).
 on:
   push:
-    tags: ['[0-9]+.[0-9]+.[0-9]+']
     branches: [main]
-    paths: [extension/manifest.json]
+    # not on every data commit: only when the extension or this changes
+    paths:
+      - extension/**
+      - .releaserc.json
+      - .github/workflows/release.yml
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+# one release at a time
+concurrency: release
 
 jobs:
   release:
@@ -26,7 +34,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # smdata/ is ~3GB; only the extension and its store files are needed
+          ref: main
+          # the history and tags for the commit messages since the last
+          # version; smdata/ is ~3GB, so no blobs, and only what is needed
+          fetch-depth: 0
           filter: blob:none
           sparse-checkout: |
             extension
@@ -34,53 +45,29 @@ jobs:
             scripts
           sparse-checkout-cone-mode: true
 
-      - name: Version
-        id: version
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          version=$(python3 -c 'import json; print(json.load(open("extension/manifest.json"))["version"])')
-          echo "version=$version" >> "$GITHUB_OUTPUT"
-
-          if [ "$GITHUB_REF_TYPE" = tag ]; then
-            if [ "$version" != "$GITHUB_REF_NAME" ]; then
-              echo "tag $GITHUB_REF_NAME but extension/manifest.json has version $version"
-              exit 1
-            fi
-          elif gh release view "$version" >/dev/null 2>&1; then
-            # manifest.json changed but not its version
-            echo "$version is released already"
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Build the zip
-        if: steps.version.outputs.skip != 'true'
-        run: make extension-zip
-
-      - name: Release
-        if: steps.version.outputs.skip != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ steps.version.outputs.version }}
-        run: |
-          cp extension/icons/icon128.png dist/store-icon-128.png
-          # --target creates the tag at this commit when there is none
-          gh release create "$VERSION" --target "$GITHUB_SHA" --title "$VERSION" --generate-notes \
-            "dist/ekatanalotis-$VERSION.zip" \
-            store/screenshot-*.png \
-            dist/store-icon-128.png \
-            "store/listing.md#store-listing.md"
+      - name: Setup node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
 
       - name: Setup uv
-        if: steps.version.outputs.skip != 'true' && vars.CWS_ITEM_ID != ''
         uses: astral-sh/setup-uv@v6
 
-      - name: Upload to the Chrome Web Store
-        # skipped until the CWS_* variables and secret are set, see README
-        if: steps.version.outputs.skip != 'true' && vars.CWS_ITEM_ID != ''
+      - name: Release
         env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: CI
+          GIT_AUTHOR_EMAIL: ci@github.com
+          GIT_COMMITTER_NAME: CI
+          GIT_COMMITTER_EMAIL: ci@github.com
           CWS_SERVICE_ACCOUNT_KEY: ${{ secrets.CWS_SERVICE_ACCOUNT_KEY }}
           CWS_PUBLISHER_ID: ${{ vars.CWS_PUBLISHER_ID }}
           CWS_ITEM_ID: ${{ vars.CWS_ITEM_ID }}
-          VERSION: ${{ steps.version.outputs.version }}
-        run: ./scripts/cws_upload.py "dist/ekatanalotis-$VERSION.zip" "$VERSION"
+        run: >
+          npx --yes
+          -p semantic-release@26
+          -p @semantic-release/exec@7
+          -p @semantic-release/git@11
+          -p @semantic-release/github@12
+          -p conventional-changelog-conventionalcommits@10
+          semantic-release

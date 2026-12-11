@@ -44,6 +44,14 @@ These come from the user; keep them when changing the panel.
   Don't add code that re-downloads the big files on every service worker
   start.
 
+## Releasing the extension
+
+semantic-release releases it from commit messages (`.releaserc.json`):
+write a user-visible extension change as `feat(extension): ...` (new
+version x.Y.0) or `fix(extension): ...` (x.y.Z), and it goes to the
+Chrome Web Store once pushed to main. Other commits, the scrapers' too,
+don't release. Don't edit `version` in `extension/manifest.json` by hand.
+
 ## Testing the extension
 
 Claude can't install the unpacked extension. To test it, serve a page
