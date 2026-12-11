@@ -27,6 +27,8 @@ SECTIONS = [
 ARTICLE = re.compile(r"<article\b([^>]*)>(.*?)</article>", re.DOTALL)
 ITEM_VALUE = re.compile(r'data-google-analytics-item-value="([^"]*)"')
 # <span class="font-semibold">1,05€</span> <span>Τιμή λίτρου</span>
+# the tile's links to the product page: href="https://www.mymarket.gr/kremmydia-xera-..."
+PRODUCT_LINK = re.compile(r'href="(https://www\.mymarket\.gr/[a-z0-9-]+)"')
 UNIT_PRICE = re.compile(
     r'class="measure-label-wrapper">\s*<span[^>]*>([^<]*)</span>\s*<span>([^<]*)</span>'
 )
@@ -43,6 +45,7 @@ def details(data, body):
         "category": next((c for c in reversed(categories) if c), None),
         "unit_price": catalog.price(unit_price.group(1)) if unit else None,
         "unit": unit or None,
+        "url": link.group(1) if (link := PRODUCT_LINK.search(body)) else None,
     }
 
 

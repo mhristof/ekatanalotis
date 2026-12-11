@@ -49,6 +49,7 @@ def details(p):
         # the names are in English, the slug is the Greek name in Latin
         # letters, for matching with the other stores
         "slug": p.get("slug"),
+        "url": (p.get("links") or {}).get("web"),
     }
 
 

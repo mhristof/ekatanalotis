@@ -145,3 +145,12 @@ def test_trusted_keeps_other_stores_and_new_products():
 
     assert publish.trusted("ab", points) == points
     assert publish.trusted("efresh", [["2026-11-20", 2.0]]) == [["2026-11-20", 2.0]]
+
+
+def test_product_urls_only_matched_codes_with_a_url():
+    products = {"p1": {"codes": {"a": "1", "b": "2"}}, "p2": {"codes": {"a": "3"}}}
+    catalogs = {
+        "a": {"1": {"url": "https://a/1"}, "3": {"url": ""}, "9": {"url": "https://a/9"}},
+        "b": {"2": {}},
+    }
+    assert publish.product_urls(products, catalogs) == {"a": {"1": "https://a/1"}}

@@ -28,6 +28,8 @@ def details(item):
         "unit_price": (item.get("unitOfMeasurementFinalPrice") or 0) / 100 or None,
         # old and multipack barcodes are listed too
         "ean": catalog.eans(item.get("barcodes") or []),
+        # "products/manabikh/laxanika/tomates-aaa-1009"
+        "url": f"https://kritikos-sm.gr/{item['slug']}/" if item.get("slug") else None,
     }
 
 

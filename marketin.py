@@ -30,6 +30,7 @@ IMPRESSION = re.compile(r"ga\('ec:addImpression',\s*(\{.*?\})\);", re.DOTALL)
 # name with spaces (the impressions replace them with dashes) and the unit
 # price: <span ...>0,33€/τεμ</span>
 TILE_TITLE = re.compile(r'class="product-ttl">([^<]*)</a>')
+TILE_URL = re.compile(r'href="(https://www\.market-in\.gr/[^"]+)"[^>]*class="product-ttl"')
 TILE_UNIT_PRICE = re.compile(r'class="kg-price-weight">\s*<span>\s*<span[^>]*>([^<]*)</span>')
 # weighed products have no unit price, the price is for a default weight:
 # <span class="new-price ...">0,59 €<span ...> / 600 γρ.</span></span>
@@ -44,6 +45,7 @@ def tiles(text):
 
     for tile in text.split('class="product-item"')[1:]:
         title = TILE_TITLE.search(tile)
+        link = TILE_URL.search(tile)
         unit_price = TILE_UNIT_PRICE.search(tile)
         size = TILE_SIZE.search(tile)
         value, _, unit = unit_price.group(1).partition("/") if unit_price else ("", "", "")
@@ -56,6 +58,7 @@ def tiles(text):
                 "unit_price": catalog.price(value),
                 "unit": catalog.unit(unit) if unit else None,
                 "size": size.group(1) if size else None,
+                "url": link.group(1) if link else None,
             }
         )
 

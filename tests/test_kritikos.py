@@ -20,6 +20,7 @@ def test_parse_details():
         "unitOfMeasurementFinalPrice": 1900,
         # a GTIN-14 case, an in-store code, a bad check digit and two EANs
         "barcodes": ["15201314076619", "22700024865", "5201314076613", "5201314076612", "5201314208006"],
+        "slug": "products/prosopikh-frontida/xyrisma/noxzema-afros-102694",
     }
 
     (row,) = kritikos.parse({"payload": {"products": [item]}})
@@ -32,4 +33,5 @@ def test_parse_details():
         "unit": "l",
         "unit_price": 19.0,
         "ean": "5201314076612;5201314208006",
+        "url": "https://kritikos-sm.gr/products/prosopikh-frontida/xyrisma/noxzema-afros-102694/",
     }

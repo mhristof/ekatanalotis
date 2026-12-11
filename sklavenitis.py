@@ -45,6 +45,10 @@ UNIT_PRICE = re.compile(
 )
 
 
+# <a href="/katigories/kava/.../les-romarins-...-750ml-1416642/" class="product__title">
+PRODUCT_LINK = re.compile(r'<a href="(/katigories/[^"]+)"\s+class="product__title"')
+
+
 def legacy_escape(text):
     """The name as the old site wrote it, and so as the price csvs have it
     since 2023: Greek as is, but &, ', ", <, > and Latin-1 characters
@@ -76,6 +80,10 @@ def parse(html_content):
             "category": item.get("item_category"),
         }
         unit_price = UNIT_PRICE.search(block)
+        link = PRODUCT_LINK.search(block)
+
+        if link:
+            details["url"] = "https://www.sklavenitis.gr" + html.unescape(link.group(1))
 
         if unit_price:
             details["unit_price"] = catalog.price(html.unescape(unit_price.group(1)))

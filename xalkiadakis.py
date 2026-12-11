@@ -48,7 +48,8 @@ def parse(text, category=None):
     price_in_next_line = False
     brand_in_next_line = False
     in_unit_price = False
-    brand, unit_price = None, None
+    link_in_next_line = False
+    brand, unit_price, url = None, None, None
 
     for line in text.split("\n"):
         if "img src=" in line:
@@ -57,7 +58,7 @@ def parse(text, category=None):
             except:
                 uid = None
 
-            brand, unit_price = None, None
+            brand, unit_price, url = None, None, None
 
         # <a class="product-brand-title ..."\n href="...">ORIENTAL EXPRESS</a>
         if 'class="product-brand-title' in line:
@@ -65,6 +66,13 @@ def parse(text, category=None):
         elif brand_in_next_line:
             brand = html.unescape(line.split(">")[1].split("<")[0]).strip()
             brand_in_next_line = False
+
+        # <a class="product-title-link"\n href="https://xalkiadakis.gr/product/...">
+        if 'class="product-title-link"' in line:
+            link_in_next_line = True
+        elif link_in_next_line:
+            url = line.split('href="')[1].split('"')[0] if 'href="' in line else None
+            link_in_next_line = False
 
         if 'class="product-title"' in line:
             name = line.split('title="')[1].split('">')[0]
@@ -85,7 +93,7 @@ def parse(text, category=None):
             if uid is None:
                 raise Exception(f"name: {name}, price: {price}, uid is None")
 
-            details = {"name": html.unescape(name), "brand": brand, "category": category}
+            details = {"name": html.unescape(name), "brand": brand, "category": category, "url": url}
 
             if unit_price:
                 details["unit_price"], details["unit"] = unit_price

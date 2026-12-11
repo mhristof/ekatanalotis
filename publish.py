@@ -8,6 +8,9 @@ price files, the catalog and the matches.
   unit_price, unit]}}`, every product in the store's latest price file
 - `products.json`: `{product_id: {"name", "brand", "size", "codes":
   {store: code}}}`, the products matched in 2 or more stores
+- `urls/<store>.json`: `{code: product page}` of the matched products,
+  from the catalog's url; read by the extension only when a store's name
+  is clicked
 - `history/<product_id>.json`: `{store: [[date, price], ...]}`, the
   matched product's price changes in each store
 - `packs/<store>.json`: the store's products with a pack size that is
@@ -190,6 +193,22 @@ def matched_products(rows, catalogs):
     return out
 
 
+def product_urls(products, catalogs):
+    """{store: {code: product page}} of the matched codes, from the catalogs'
+    url; the extension reads a store's only when its name in the panel is
+    clicked, so products.json doesn't grow."""
+    out = {}
+
+    for store, found in catalogs.items():
+        codes = sorted({p["codes"][store] for p in products.values() if store in p["codes"]})
+        urls = {c: found[c]["url"] for c in codes if found.get(c, {}).get("url")}
+
+        if urls:
+            out[store] = urls
+
+    return out
+
+
 def write_json(path, data):
     os.makedirs(os.path.dirname(path), exist_ok=True)
 
@@ -258,6 +277,9 @@ def build(
     products = matched_products(match.read_csv(fuzzy.MATCHES_PATH), catalogs)
     write_json(f"{out}/products.json", products)
     print(f"{len(products)} matched products")
+
+    for store, urls in product_urls(products, catalogs).items():
+        write_json(f"{out}/urls/{store}.json", urls)
 
     histories = {s: read_history(f"{history_directory}/{s}.csv") for s in fuzzy.STORES}
 
