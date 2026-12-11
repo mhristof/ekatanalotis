@@ -1,4 +1,5 @@
 import html
+import json
 import re
 
 import catalog
@@ -32,47 +33,60 @@ SECTIONS = [
     "eidi-oikiakis-chrisis",
 ]
 
-PRODUCT = re.compile(
-    r"data-plugin-analyticsimpressions=.*?{&quot;item_id&quot;:&quot;(\d+)&quot;,&quot;item_name&quot;:&quot;(.*?)&quot;.*?price&quot;:(\d+\.\d+)",
+# one tile per product, since the 2026-12 redesign:
+# <div class="product extras-container" ... data-plugin-analyticsevent="[{...view_item_list...}]">
+TILE = re.compile(r'<div class="product[ "][^>]*?data-plugin-analyticsevent="([^"]*)"')
+# <div class="priceAnagogis"> ... 7,87&#x20AC;<span class="suffix">/&#x3BB;&#x3AF;&#x3C4;&#x3C1;&#x3BF;</span>
+UNIT_PRICE = re.compile(
+    r'class="priceAnagogis">.*?visually-hidden">[^<]*</span>\s*([^<]*)<span class="suffix">([^<]*)</span>',
     re.DOTALL,
 )
-BRAND = re.compile(r"&quot;item_brand&quot;:&quot;(.*?)&quot;")
-CATEGORY = re.compile(r"&quot;item_category&quot;:&quot;(.*?)&quot;")
-# <div class="priceKil">3,47 €<span>/λίτρο</span>
-UNIT_PRICE = re.compile(r'class="priceKil">\s*([\d.,]+)[^<]*<span>([^<]*)</span>')
 
 
-def field(regex, text):
-    m = regex.search(text)
+def legacy_escape(text):
+    """The name as the old site wrote it, and so as the price csvs have it
+    since 2023: Greek as is, but &, ', ", <, > and Latin-1 characters
+    (e.g. &#233; for é) as entities. The new site encodes every non-ASCII
+    character; keep the csvs comparable across the redesign."""
+    out = []
 
-    return html.unescape(m.group(1)) if m else None
+    for c in text:
+        if c in "&'\"<>" or 160 <= ord(c) <= 255:
+            out.append({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}.get(c, f"&#{ord(c)};"))
+        else:
+            out.append(c)
+
+    return "".join(out)
 
 
 def parse(html_content):
     rows = []
+    tiles = list(TILE.finditer(html_content))
 
-    # one block per product tile
-    for block in html_content.split("data-plugin-product=")[1:]:
-        for code, name, price in PRODUCT.findall(block):
-            unit_price = UNIT_PRICE.search(block)
-            details = {
-                # the price csv keeps the escaped name
-                "name": html.unescape(name),
-                "brand": field(BRAND, block),
-                "category": field(CATEGORY, block),
-            }
+    for i, tile in enumerate(tiles):
+        events = json.loads(html.unescape(tile.group(1)))
+        item = events[0]["data"]["ecommerce"]["items"][0]
+        block = html_content[tile.end() : tiles[i + 1].start() if i + 1 < len(tiles) else None]
+        name = html.unescape(item["item_name"])
+        details = {
+            "name": name,
+            "brand": item.get("item_brand"),
+            "category": item.get("item_category"),
+        }
+        unit_price = UNIT_PRICE.search(block)
 
-            if unit_price:
-                details["unit_price"] = catalog.price(unit_price.group(1))
-                details["unit"] = catalog.unit(unit_price.group(2))
+        if unit_price:
+            details["unit_price"] = catalog.price(html.unescape(unit_price.group(1)))
+            details["unit"] = catalog.unit(html.unescape(unit_price.group(2)))
 
-            rows.append([code, name, float(price), details])
+        rows.append([item["item_id"], legacy_escape(name), float(item["price"]), details])
 
     return rows
 
 
 def fetch_page(section, page):
-    return parse(net.get_text(f"https://www.sklavenitis.gr/{section}/?pg={page}"))
+    # /<section>/ redirects here and drops ?pg, so every page would be page 1
+    return parse(net.get_text(f"https://www.sklavenitis.gr/katigories/{section}/?pg={page}"))
 
 
 def sklavenitis(sections=None, max_pages=None):
