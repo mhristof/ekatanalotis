@@ -10,7 +10,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 102202,Mattel Uno Κάρτες Για 7+ Ετών,MATTEL,epochika,,piece,7.0,,https://xalkiadakis.gr/product/mattel-uno-kartes-gia-7-etwn
 102892,Κρητικές Ζύμες Χυλοπίτες Φαρδιές 500 gr,ΚΡΗΤΙΚΕΣ ΖΥΜΕΣ,kritika-prionta,,kg,5.6,,https://xalkiadakis.gr/product/kritikes-zymes-xilopites-fardies-500-gr
 102893,Κρητικές Ζύμες Χυλοπίτες Ν2 500 gr,ΚΡΗΤΙΚΕΣ ΖΥΜΕΣ,kritika-prionta,,kg,5.36,,https://xalkiadakis.gr/product/kritikes-zymes-xilopites-n2-500-gr
-103011,Fresh Snack Αράβικη Πίτα Με Καπνιστό Φιλέτο Γαλοπούλας Τυρί Edam & Μαγιονέζα 185 gr,FRESH SNACK,kritika-prionta,,kg,12.38,,https://xalkiadakis.gr/product/fresh-snack-araviki-pita-me-kapnisto-fileto-galopoulas-tiri-edam-maghioneza-185-gr
+103011,Fresh Snack Αράβικη Πίτα Με Καπνιστό Φιλέτο Γαλοπούλας Τυρί Edam & Μαγιονέζα 185 gr,FRESH SNACK,etima-geumata,,kg,12.38,,https://xalkiadakis.gr/product/fresh-snack-araviki-pita-me-kapnisto-fileto-galopoulas-tiri-edam-maghioneza-185-gr
 103243,Βόειο Σπάλα Α/Ο Μπουκιές Ελληνικό Τυποποιημένο,,fresko-kreas-poulerika,,kg,16.9,,https://xalkiadakis.gr/product/boeio-spala-ao-mpoykies-elliniko-tipopoiimeno
 103245,Χοιρινό Μπριζόλα Μ/Ο Ελληνικό Τυποποιημένο,,fresko-kreas-poulerika,,kg,7.0,,https://xalkiadakis.gr/product/xoirino-mprizola-mo-elliniko-tipopoiimeno
 103246,Χοιρινό Λαιμός Μ/Ο Ελληνικό Τυποποιημένο,,fresko-kreas-poulerika,,kg,7.4,,https://xalkiadakis.gr/product/xoirino-laimos-mo-elliniko-tipopoiimeno
@@ -20,9 +20,9 @@ code,name,brand,category,size,unit,unit_price,ean,url
 103504,Φήμη Πορτοκαλάδα Αναψυκτικό Γυάλινη Φιάλη 250 ml,ΦΗΜΗ,kritika-prionta,,l,2.16,,https://xalkiadakis.gr/product/fimi-portokalada-anapsiktiko-gialini-fiali-250-ml
 103506,Φήμη Λεμονάδα Αναψυκτικό Γυάλινη Φιάλη 250 ml,ΦΗΜΗ,kritika-prionta,,l,2.16,,https://xalkiadakis.gr/product/fimi-lemonada-anapsiktiko-gialini-fiali-250-ml
 103524,Μύλοι Κρήτης Αλεύρι Για Τσουρέκι 1 kg,ΜΥΛΟΙ ΚΡΗΤΗΣ,kritika-prionta,,kg,1.89,,https://xalkiadakis.gr/product/myloi-kritis-aleuri-gia-tsoyreki-1-kg
-104176,Fresh Snack Double Burger 280 gr,FRESH SNACK,kritika-prionta,,kg,8.64,,https://xalkiadakis.gr/product/fresh-snack-double-burger-280-gr
+104176,Fresh Snack Double Burger 280 gr,FRESH SNACK,etima-geumata,,kg,8.64,,https://xalkiadakis.gr/product/fresh-snack-double-burger-280-gr
 104240,Λαχανόκοσμος Σαλάτα Ανοιξιάτικη Κρήτης 330 gr,ΛΑΧΑΝΟΚΟΣΜΟΣ,frouta-lachanika,,kg,7.42,,https://xalkiadakis.gr/product/lakhanokosmos-salata-anoiksiatiki-kritis-330-gr
-104442,Fresh Snack Αράβικη Πίτα Με Φιλέτο Κοτόπουλο & Chicky's Σως 210 gr,FRESH SNACK,kritika-prionta,,kg,11.52,,https://xalkiadakis.gr/product/fresh-snack-araviki-pita-me-fileto-kotopoylo-chickys-sos-210-gr
+104442,Fresh Snack Αράβικη Πίτα Με Φιλέτο Κοτόπουλο & Chicky's Σως 210 gr,FRESH SNACK,etima-geumata,,kg,11.52,,https://xalkiadakis.gr/product/fresh-snack-araviki-pita-me-fileto-kotopoylo-chickys-sos-210-gr
 105073,Mimikos Κοτόπουλο Μπουτάκια Ελληνικό 590 gr,MIMIKOS,fresko-kreas-poulerika,,kg,11.63,,https://xalkiadakis.gr/product/mimikos-kotopoylo-mpoytakia-elliniko-590-gr
 105074,Mimikos Κοτόπουλο Μπούτι Ελληνικό 800 gr + 35% Δωρεάν Προϊόν,MIMIKOS,fresko-kreas-poulerika,,kg,7.06,,https://xalkiadakis.gr/product/mimikos-kotopoylo-mpouti-elliniko-800-gr-35-dorean-proion
 105075,Mimikos Φιλέτο Μπούτι Κοτόπουλο Ελληνικό 650 gr,MIMIKOS,fresko-kreas-poulerika,,kg,19.25,,https://xalkiadakis.gr/product/mimikos-fileto-mpouti-kotopoylo-elliniko-650-gr
@@ -265,6 +265,11 @@ code,name,brand,category,size,unit,unit_price,ean,url
 143653,Παρασύρης Μυζήθρα Γλυκιά,ΠΑΡΑΣΥΡΗΣ,kritika-prionta,,kg,9.45,,https://xalkiadakis.gr/product/parasyris-mizithra-glikia
 143790,Παπάζογλου Τζατζίκι 500 gr,ΠΑΠΑΖΟΓΛΟΥ,kritika-prionta,,kg,5.96,,https://xalkiadakis.gr/product/papazoghloy-tzatziki-500-gr
 143980,Μπάρμπα Στάθης Φρεσκοκομμένη Σαλάτα Σπανάκι 500 gr,ΜΠΑΡΜΠΑ ΣΤΑΘΗΣ,frouta-lachanika,,kg,7.14,,https://xalkiadakis.gr/product/mparmpa-stathis-freskokommeni-salata-spanaki-500-gr
+144184,Λαβράκι Υδατοκαλλιέργειας Ελληνικό 400 Έως 600 gr,,fresko-psari-thalassina,,kg,11.3,,https://xalkiadakis.gr/product/lavraki-ydatokalliergheias-elliniko-400-eos-600-gr
+144207,Τσιπούρα Υδατοκαλλιέργειας Ελληνική 400 Έως 600 gr,,fresko-psari-thalassina,,kg,10.6,,https://xalkiadakis.gr/product/tsipoura-ydatokalliergheias-elliniki-400-eos-600-gr
+144244,Σολομός Φέτα Εκτροφής Νορβηγίας,,fresko-psari-thalassina,,kg,16.9,,https://xalkiadakis.gr/product/solomos-feta-ektrofis-norvighias
+144253,Σολομός Φιλέτο Με Δέρμα Νορβηγικής Εκτροφής,,fresko-psari-thalassina,,kg,19.9,,https://xalkiadakis.gr/product/solomos-fileto-me-derma-norvighikis-ektrofis
+144435,Γαρίδες Vannamei Αποψυγμένες Εκουαδόρ,,fresko-psari-thalassina,,kg,10.5,,https://xalkiadakis.gr/product/garides-vannamei-apopsighmenes-ekoyador
 144844,Φήμη Πορτοκαλάδα Αναψυκτικό Χωρίς Ανθρακικό 330 ml,ΦΗΜΗ,kritika-prionta,,l,1.45,,https://xalkiadakis.gr/product/fimi-portokalada-anapsiktiko-xoris-anthrakiko-330-ml
 145690,Σταματογιώργης Κεφαλοτύρι Με Βότανα,ΣΤΑΜΑΤΟΓΙΩΡΓΗΣ,kritika-prionta,,kg,17.4,,https://xalkiadakis.gr/product/stamatoghiwrghis-kefalotyri-me-botana
 146100,Βόειο Κόντρα Α/Ο Ε.Ε. Ελληνικής Εκτροφής > 5 Μηνών,,fresko-kreas-poulerika,,kg,18.9,,https://xalkiadakis.gr/product/boeio-kontra-ao-ee-ellinikis-ektrofis-5-minwn
@@ -287,6 +292,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 147867,Αλλαντικά Κασσάκη Λουκάνικο Ξυδάτο Χωρίς Γλουτένη 380 gr,ΑΛΛΑΝΤΙΚΑ ΚΑΣΣΑΚΗ,kritika-prionta,,kg,18.16,,https://xalkiadakis.gr/product/allantika-kassaki-loykaniko-ksidato-xoris-gloyteni-380-gr
 147904,Σαλάτες Οικονομάκη Μαγιονέζα Χωρίς Γλουτένη 500 ml,ΣΑΛΑΤΕΣ ΟΙΚΟΝΟΜΑΚΗ,kritika-prionta,,l,5.78,,https://xalkiadakis.gr/product/salates-oikonomaki-maghioneza-xoris-gloyteni-500-ml
 148295,Desyllas Games Μικρές Αγορές Για 6+ Ετών,DESYLLAS GAMES,epochika,,piece,15.0,,https://xalkiadakis.gr/product/desyllas-games-mikres-aghores-gia-6-etwn
+148382,Κρανιός Μυλοκόπι Νωπό Ελληνικής Εκτροφής,,fresko-psari-thalassina,,kg,13.9,,https://xalkiadakis.gr/product/kranios-milokopi-nopo-ellinikis-ektrofis
 148395,Giochi Preziosi Nenuco Soft Με 5 Λειτουργίες Για 1+ Ετών,GIOCHI PREZIOSI,epochika,,piece,25.0,,https://xalkiadakis.gr/product/giochi-preziosi-nenuco-soft-me-5-leitoyrghies-gia-1-etwn
 148425,Κοτομπουκιές Προψημένες Πανέ,,fresko-kreas-poulerika,,kg,10.8,,https://xalkiadakis.gr/product/kotompoykies-propsimenes-pane
 148430,Κοτόπουλο Σνίτσελ Προψημένο Πανέ,,fresko-kreas-poulerika,,kg,10.8,,https://xalkiadakis.gr/product/kotopoylo-snitsel-propsimeno-pane
@@ -296,7 +302,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 149011,Λαδάκης Farm Αυγά Small 53 gr 6 Τεμάχια,ΛΑΔΑΚΗΣ FARM,kritika-prionta,,piece,0.25,,https://xalkiadakis.gr/product/ladakis-farm-augha-small-53-gr-6-temakhia
 149300,Astir Σοκολατάκια Χριστουγεννιάτικα Με Πραλίνα Φουντουκιου 125 gr,ASTIR,epochika,,kg,24.4,,https://xalkiadakis.gr/product/astir-sokolatakia-xristoyghenniatika-me-pralina-foyntoykioy-125-gr
 149301,Astir Σοκολατάκια Χριστουγεννιάτικα Λούτρινα 100 gr,ASTIR,epochika,,kg,56.5,,https://xalkiadakis.gr/product/astir-sokolatakia-xristoyghenniatika-loutrina-100-gr
-149393,Μελόσπιτο Κουλούρι Κανέλας 100 gr,ΜΕΛΟΣΠΙΤΟ,kritika-prionta,,kg,6.8,,https://xalkiadakis.gr/product/melospito-koylouri-kanelas-100-gr
+149393,Μελόσπιτο Κουλούρι Κανέλας 100 gr,ΜΕΛΟΣΠΙΤΟ,etima-geumata,,kg,6.8,,https://xalkiadakis.gr/product/melospito-koylouri-kanelas-100-gr
 149569,Cretan Nectar Κρέμα Βαλσάμικο Με Θυμαρίσιο Μέλι 200 ml,CRETAN NECTAR,kritika-prionta,,l,15.15,,https://xalkiadakis.gr/product/cretan-nectar-krema-balsamiko-me-thimarisio-meli-200-ml
 149844,Markos Krasanakis Παραδοσιακό Λουκάνικο Ξυδάτο,MARKOS KRASANAKIS,kritika-prionta,,kg,15.28,,https://xalkiadakis.gr/product/markos-krasanakis-paradosiako-loykaniko-ksidato
 149940,Αφοί Σωμαράκη Παραδοσιακά Μελομακάρονα Με Καρύδι 500 gr,ΑΦΟΙ ΣΩΜΑΡΑΚΗ,kritika-prionta,,kg,12.4,,https://xalkiadakis.gr/product/afi-somaraki-paradosiaka-melomakarona-me-karydi-500-gr
@@ -304,7 +310,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 149987,Koundouraki Bakeries Μελομακάρονα 400 gr,KOUNDOURAKI BAKERIES,kritika-prionta,,kg,14.75,,https://xalkiadakis.gr/product/koundouraki-bakeries-melomakarona-400-gr
 149989,Koundouraki Bakeries Κουραμπιέδες Με Αμύγδαλο 400 gr,KOUNDOURAKI BAKERIES,epochika,,kg,14.75,,https://xalkiadakis.gr/product/koundouraki-bakeries-koyrampiedes-me-amyghdalo-400-gr
 150009,Creta Farms Εν Ελλάδι Γαλοπούλα Καπνιστή Με Ελαιόλαδο Σε Φέτες Χωρίς Γλουτένη 300 gr,CRETA FARMS,kritika-prionta,,kg,13.57,,https://xalkiadakis.gr/product/creta-farms-en-elladi-galopoula-kapnisti-me-elaiolado-se-fetes-xoris-gloyteni-300-gr
-150135,Μελόσπιτο Κρουασανάκια Γεμιστά Με Πραλίνα ΙΟΝ NuCrema 6 Τεμάχια 180 gr,ΜΕΛΟΣΠΙΤΟ,kritika-prionta,,kg,13.89,,https://xalkiadakis.gr/product/melospito-kroyasanakia-gemista-me-pralina-ion-nucrema-6-temakhia-180-gr
+150135,Μελόσπιτο Κρουασανάκια Γεμιστά Με Πραλίνα ΙΟΝ NuCrema 6 Τεμάχια 180 gr,ΜΕΛΟΣΠΙΤΟ,etima-geumata,,kg,13.89,,https://xalkiadakis.gr/product/melospito-kroyasanakia-gemista-me-pralina-ion-nucrema-6-temakhia-180-gr
 150271,Κωστάκης Γραβιέρα Με Μπούκοβο,ΚΩΣΤΑΚΗΣ,kritika-prionta,,kg,17.92,,https://xalkiadakis.gr/product/kostakis-graviera-me-mpoukovo
 150629,Οικογένεια Περβολαράκη Σταφίδα Κρήτης Βιολογική 200 gr,ΟΙΚΟΓΕΝΕΙΑ ΠΕΡΒΟΛΑΡΑΚΗ,kritika-prionta,,kg,14.75,,https://xalkiadakis.gr/product/oikogheneia-pervolaraki-stafida-kritis-biologhiki-200-gr
 150631,Βόειο Στήθος Μ/Ο Ε.Ε. Ελληνικής Εκτροφής > 5 Μηνών,,fresko-kreas-poulerika,,kg,12.5,,https://xalkiadakis.gr/product/boeio-stithos-mo-ee-ellinikis-ektrofis-5-minwn
@@ -474,6 +480,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 174472,Κοτόπουλο Μπούτι Ελληνικό,,fresko-kreas-poulerika,,kg,5.45,,https://xalkiadakis.gr/product/kotopoylo-mpouti-elliniko
 174473,Κοτόπουλο Φιλέτο Στήθος Ελληνικό,,fresko-kreas-poulerika,,kg,9.85,,https://xalkiadakis.gr/product/kotopoylo-fileto-stithos-elliniko
 174474,Κοτόπουλο Φτερούγες Ελληνικό,,fresko-kreas-poulerika,,kg,2.9,,https://xalkiadakis.gr/product/kotopoylo-fteroughes-elliniko
+174485,Paliria Σπιτικά Σουτζουκάκια Με Κριθαράκι 400 gr,PALIRIA,etima-geumata,,kg,13.63,,https://xalkiadakis.gr/product/paliria-spitika-soytzoykakia-me-kritharaki-400-gr
 174488,Δίκτη Πρόβειο Γιαούρτι Σε Πήλινο 1 kg,ΔΙΚΤΗ,kritika-prionta,,kg,4.8,,https://xalkiadakis.gr/product/dikti-proveio-giaourti-se-pilino-1-kg
 174503,Βετεράνο Παξιμάδι Επτάζυμο 500 gr,ΒΕΤΕΡΑΝΟ,kritika-prionta,,kg,7.96,,https://xalkiadakis.gr/product/beterano-paksimadi-eptazimo-500-gr
 174721,Amari Γραβιέρα Κρήτης ΠΟΠ,AMARI,kritika-prionta,,kg,14.58,,https://xalkiadakis.gr/product/amari-graviera-kritis-pop
@@ -508,6 +515,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 176411,Αρτοποιία Τσατσάκης Κρουτόν Διπλοφουρνιστά Κρίθινα Ολικής Άλεσης 150 gr,ΑΡΤΟΠΟΙΙΑ ΤΣΑΤΣΑΚΗΣ,kritika-prionta,,kg,11.87,,https://xalkiadakis.gr/product/artopoiia-tsatsakis-kroyton-diplofoyrnista-krithina-olikis-alesis-150-gr
 176415,Αρτοποιία Τσατσάκης Κρουτόν Διπλοφουρνιστά Με Ελαιόλαδο & Σκόρδο Vegan 150 gr,ΑΡΤΟΠΟΙΙΑ ΤΣΑΤΣΑΚΗΣ,kritika-prionta,,kg,11.87,,https://xalkiadakis.gr/product/artopoiia-tsatsakis-kroyton-diplofoyrnista-me-elaiolado-skordo-vegan-150-gr
 176489,Κάστανα Κρήτης,,frouta-lachanika,,kg,7.98,,https://xalkiadakis.gr/product/kastana-kritis
+176497,Φαγκρί Βραχύπτερο Υδατοκαλλιέργειας Ελληνικό 400 Έως 600 gr,,fresko-psari-thalassina,,kg,14.8,,https://xalkiadakis.gr/product/faghkri-brakhyptero-ydatokalliergheias-elliniko-400-eos-600-gr
 176700,Vintage Τρένο Με Ήχο Και Φώς Για 3+ Ετών,,epochika,,piece,17.4,,https://xalkiadakis.gr/product/vintage-treno-me-ikho-kai-fws-gia-3-etwn
 176836,Kinder Ferrero Chalet Advent Calendar 184 gr,KINDER,epochika,,kg,65.11,,https://xalkiadakis.gr/product/kinder-ferrero-chalet-advent-calendar-184-gr
 176867,Astir Σπιτάκι Με Πραλίνες 150 gr,ASTIR,epochika,,kg,26.33,,https://xalkiadakis.gr/product/astir-spitaki-me-pralines-150-gr
@@ -532,6 +540,9 @@ code,name,brand,category,size,unit,unit_price,ean,url
 177836,Mattel Πυραμίδα Για 6+ Μηνών,MATTEL,epochika,,piece,9.0,,https://xalkiadakis.gr/product/mattel-piramida-gia-6-minwn
 178223,Κοτόπουλο Σουβλάκι Μαριναρισμένο Ελληνικό,,fresko-kreas-poulerika,,kg,10.3,,https://xalkiadakis.gr/product/kotopoylo-soyvlaki-marinarismeno-elliniko
 178227,Σαμαριά Παξιμαδοφρυγανιές Με Μέλι Σταφίδες & Αμύγδαλα 180 gr,ΣΑΜΑΡΙΑ,kritika-prionta,,kg,13.61,,https://xalkiadakis.gr/product/samaria-paksimadofrighanies-me-meli-stafides-amyghdala-180-gr
+178286,Φρεσκούλης Σαλάτες Γεύματα Caesar's 260 gr,ΦΡΕΣΚΟΥΛΗΣ,etima-geumata,,kg,16.35,,https://xalkiadakis.gr/product/freskoulis-salates-geumata-caesars-260-gr
+178288,Φρεσκούλης Σαλάτες Γεύματα Italian 220 gr,ΦΡΕΣΚΟΥΛΗΣ,etima-geumata,,kg,16.27,,https://xalkiadakis.gr/product/freskoulis-salates-geumata-italian-220-gr
+178289,Φρεσκούλης Σαλάτες Γεύματα Caprese 250 gr,ΦΡΕΣΚΟΥΛΗΣ,etima-geumata,,kg,15.92,,https://xalkiadakis.gr/product/freskoulis-salates-geumata-caprese-250-gr
 178292,Φρεσκούλης Σαλάτα Καπριτσιόζα 160 gr,ΦΡΕΣΚΟΥΛΗΣ,frouta-lachanika,,kg,9.31,,https://xalkiadakis.gr/product/freskoulis-salata-kapritsioza-160-gr
 178293,Φρεσκούλης Σαλάτα Πανδαισία 160 gr,ΦΡΕΣΚΟΥΛΗΣ,frouta-lachanika,,kg,12.38,,https://xalkiadakis.gr/product/freskoulis-salata-pandaisia-160-gr
 178294,Φρεσκούλης Σαλάτα Δροσερή 200 gr,ΦΡΕΣΚΟΥΛΗΣ,frouta-lachanika,,kg,9.5,,https://xalkiadakis.gr/product/freskoulis-salata-droseri-200-gr
@@ -542,6 +553,12 @@ code,name,brand,category,size,unit,unit_price,ean,url
 178917,Παρασύρης Κεφαλοτύρι Κρήτης,ΠΑΡΑΣΥΡΗΣ,kritika-prionta,,kg,14.98,,https://xalkiadakis.gr/product/parasyris-kefalotyri-kritis
 179142,Μέλι Ανώπολης Σφακίων Θυμαρίσιο 950 gr,ΜΕΛΙ ΑΝΩΠΟΛΗΣ ΣΦΑΚΙΩΝ,kritika-prionta,,kg,13.56,,https://xalkiadakis.gr/product/meli-anwpolis-sfakion-thimarisio-950-gr
 179143,Μέλι Ανώπολης Σφακίων Θυμαρίσιο 450 gr,ΜΕΛΙ ΑΝΩΠΟΛΗΣ ΣΦΑΚΙΩΝ,kritika-prionta,,kg,14.78,,https://xalkiadakis.gr/product/meli-anwpolis-sfakion-thimarisio-450-gr
+179261,Οικογένεια Στεργίου Σάντουιτς Με Γαλοπούλα & Edam 165 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,10.67,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-santoyits-me-galopoula-edam-165-gr
+179262,Οικογένεια Στεργίου Σάντουιτς Με Στήθος Κοτόπουλο 180 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,12.67,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-santoyits-me-stithos-kotopoylo-180-gr
+179263,Οικογένεια Στεργίου Cheeseburger 150 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,13.2,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-cheeseburger-150-gr
+179268,Οικογένεια Στεργίου Κρουασάν Με Γαλοπούλα & Τυρί 170 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,13.41,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-kroyasan-me-galopoula-tiri-170-gr
+179270,Οικογένεια Στεργίου Σάντουιτς Τρίγωνο Γαλοπούλα Καπνιστή & Edam 150 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,16.67,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-santoyits-trighono-galopoula-kapnisti-edam-150-gr
+179326,Οικογένεια Στεργίου Σάντουιτς Με Σολωμό 145 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,20.55,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-santoyits-me-solomo-145-gr
 179327,Big Taste Κρουασάν Με Γέμιση Φράουλα 85 gr,FRESH SNACK,kritika-prionta,,kg,8.24,,https://xalkiadakis.gr/product/big-taste-kroyasan-me-gemisi-fraoyla-85-gr
 179485,Ζώμινθος Κατσικίσιο Παραδοσιακό Γιαούρτι 200 gr,ΖΩΜΙΝΘΟΣ,kritika-prionta,,kg,7.3,,https://xalkiadakis.gr/product/zwminthos-katsikisio-paradosiako-giaourti-200-gr
 179486,Ζώμινθος Κρέμα Σοκολάτας 170 gr,ΖΩΜΙΝΘΟΣ,kritika-prionta,,kg,7.65,,https://xalkiadakis.gr/product/zwminthos-krema-sokolatas-170-gr
@@ -554,12 +571,16 @@ code,name,brand,category,size,unit,unit_price,ean,url
 179842,Χοιρινό Πανσέτα Μαριναρισμένο,,fresko-kreas-poulerika,,kg,7.2,,https://xalkiadakis.gr/product/xoirino-panseta-marinarismeno
 179849,Κοτόπουλο Μπούτι Μαριναρισμένο,,fresko-kreas-poulerika,,kg,6.25,,https://xalkiadakis.gr/product/kotopoylo-mpouti-marinarismeno
 180,Creta Fresh Φυσικός Χυμός Πορτοκάλι 250 ml,CRETA FRESH,kritika-prionta,,l,2.6,,https://xalkiadakis.gr/product/creta-fresh-fisikos-ximos-portokali-250-ml
+180166,Paliria Σπιτικά Μουσακάς 350 gr,PALIRIA,etima-geumata,,kg,18.0,,https://xalkiadakis.gr/product/paliria-spitika-moysakas-350-gr
+180167,Paliria Σπιτικά Γεμιστά 350 gr,PALIRIA,etima-geumata,,kg,15.57,,https://xalkiadakis.gr/product/paliria-spitika-gemista-350-gr
+180168,Paliria Σπιτικά Παστίτσιο 350 gr,PALIRIA,etima-geumata,,kg,15.0,,https://xalkiadakis.gr/product/paliria-spitika-pastitsio-350-gr
 180694,Κουβίδης Παγωτό Βανίλια 630 - 650 gr 1 lt,ΚΟΥΒΙΔΗΣ,kritika-prionta,,kg,9.11,,https://xalkiadakis.gr/product/koyvidis-paghoto-banilia-630-650-gr-1-lt
 180695,Κουβίδης Παγωτό Μπισκότο 630 - 650 gr 1 lt,ΚΟΥΒΙΔΗΣ,kritika-prionta,,kg,10.46,,https://xalkiadakis.gr/product/koyvidis-paghoto-mpiskoto-630-650-gr-1-lt
 180696,Κουβίδης Παγωτό Αμαρένα 630 - 650 gr 1 lt,ΚΟΥΒΙΔΗΣ,kritika-prionta,,kg,9.78,,https://xalkiadakis.gr/product/koyvidis-paghoto-amarena-630-650-gr-1-lt
 180711,Creta Farms Εν Ελλάδι Γαλοπούλα Καπνιστή & Τυρί Edam Μειωμένων Λιπαρών Σε Φέτες Χωρίς Γλουτένη 280 gr,CRETA FARMS,kritika-prionta,,kg,20.64,,https://xalkiadakis.gr/product/creta-farms-en-elladi-galopoula-kapnisti-tiri-edam-meiomenon-liparwn-se-fetes-xoris-gloyteni-280-gr
 180712,Creta Farms Εν Ελλάδι Πάριζα & Gouda Σε Φέτες Χωρίς Γλουτένη 280 gr,CRETA FARMS,kritika-prionta,,kg,16.36,,https://xalkiadakis.gr/product/creta-farms-en-elladi-pariza-gouda-se-fetes-xoris-gloyteni-280-gr
 180713,"Creta Farms ""Χωρίς"" Φιλέτο Γαλοπούλας & Edam 0-3% Σε Φέτες Χωρίς Γλουτένη 280 gr",CRETA FARMS,kritika-prionta,,kg,22.43,,https://xalkiadakis.gr/product/creta-farms-xoris-fileto-galopoulas-edam-0-3-se-fetes-xoris-gloyteni-280-gr
+180729,Paliria Σπιτικά Φασόλια Γιγάντες Φούρνου 400 gr,PALIRIA,etima-geumata,,kg,11.5,,https://xalkiadakis.gr/product/paliria-spitika-fasolia-gighantes-fournoy-400-gr
 181001,Ερωφίλη Κρασί Ημίξηρο Ροζέ Λιάτικο 750 ml,ΕΡΩΦΙΛΗ,kritika-prionta,,l,11.56,,https://xalkiadakis.gr/product/erofili-krasi-hmiksiro-roze-liatiko-750-ml
 181951,Λούτρινα Squishy 4 Σχέδια 20 cm,,epochika,,piece,5.98,,https://xalkiadakis.gr/product/loutrina-squishy-4-skhedia-20-cm
 181978,Χριστουγεννιάτικες Μπάλες Γκλιτ 6 cm 6 Τεμάχια,,epochika,,piece,0.3,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-gklit-6-cm-6-temakhia
@@ -591,6 +612,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 183404,Μ2 Στο Τετράγωνο Ποικιλιακός Ερυθρός Ημίγλυκος Οίνος 750 ml,Μ2 ΣΤΟ ΤΕΤΡΑΓΩΝΟ,kritika-prionta,,l,6.85,,https://xalkiadakis.gr/product/m2-sto-tetraghono-poikiliakos-erithros-hmighlikos-inos-750-ml
 183497,Ψηλορείτης Ανθότυρος Τριμμένος 200 gr,ΨΗΛΟΡΕΙΤΗΣ,kritika-prionta,,kg,17.4,,https://xalkiadakis.gr/product/psiloritis-anthotiros-trimmenos-200-gr
 183540,"Κοπέλι Τσάι Του Βουνού Παραδοσιακό Κρητικό Αφέψημα 20 x 1,2 gr",ΚΟΠΕΛΙ,kritika-prionta,,piece,0.12,,https://xalkiadakis.gr/product/kopeli-tsai-toy-boynou-paradosiako-kritiko-afepsima-20-x-12-gr
+183571,Οικογένεια Στεργίου Αραβική Πίτα Με Κοτόπουλο & Cheddar 155 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,13.16,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-araviki-pita-me-kotopoylo-cheddar-155-gr
+183572,Οικογένεια Στεργίου Αραβική Πίτα Με Γαλοπούλα & Cheddar 130 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,14.31,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-araviki-pita-me-galopoula-cheddar-130-gr
 183788,Alexakis Κρασί Κοτσιφάλι Ερυθρό Ξηρό 750 ml,ALEXAKIS,kritika-prionta,,l,8.48,,https://xalkiadakis.gr/product/alexakis-krasi-kotsifali-erithro-ksiro-750-ml
 183866,Hot Wheels Πίστες City Για 4+ Ετών,HOT WHEELS,epochika,,piece,15.0,,https://xalkiadakis.gr/product/hot-wheels-pistes-city-gia-4-etwn
 183867,Hot Wheels City Πίστες Με Θηρία,HOT WHEELS,epochika,,piece,18.0,,https://xalkiadakis.gr/product/hot-wheels-city-pistes-me-thiria
@@ -641,7 +664,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 187620,Χριστουγεννιάτικο Ελαφάκι Καλαντούλης Με Ελληνικά Κάλαντα 30 cm,,epochika,,piece,14.5,,https://xalkiadakis.gr/product/xristoyghenniatiko-elafaki-kalantoulis-me-ellinika-kalanta-30-cm
 187648,Χριστουγεννιάτικο Δέντρο Colorado 210 cm,,epochika,,piece,34.5,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-colorado-210-cm
 187649,Zita Toys Κούκλα Bonnie Που Τραγουδάει Με Κρεβατάκι & Αξεσουάρ,ZITA TOYS,epochika,,piece,26.5,,https://xalkiadakis.gr/product/zita-toys-koukla-bonnie-poy-traghoydaei-me-krevataki-aksesoyar
-187864,Fresh Snack Texas Burger 240 gr,FRESH SNACK,kritika-prionta,,kg,11.87,,https://xalkiadakis.gr/product/fresh-snack-texas-burger-240-gr
+187864,Fresh Snack Texas Burger 240 gr,FRESH SNACK,etima-geumata,,kg,11.87,,https://xalkiadakis.gr/product/fresh-snack-texas-burger-240-gr
 188423,Βολικάκης Σφακιανή Πίτα 4 Τεμάχια 640 gr,ΒΟΛΙΚΑΚΗΣ,kritika-prionta,,kg,13.28,,https://xalkiadakis.gr/product/bolikakis-sfakiani-pita-4-temakhia-640-gr
 188424,Βολικάκης Μαραθόπιτα 640 gr,ΒΟΛΙΚΑΚΗΣ,kritika-prionta,,kg,13.09,,https://xalkiadakis.gr/product/bolikakis-marathopita-640-gr
 188447,Βολικάκης Μαραθοτυρόπιτα 4 Τεμάχια 640 gr,ΒΟΛΙΚΑΚΗΣ,kritika-prionta,,kg,13.28,,https://xalkiadakis.gr/product/bolikakis-marathotiropita-4-temakhia-640-gr
@@ -676,6 +699,12 @@ code,name,brand,category,size,unit,unit_price,ean,url
 19114,Χοιρινό Α/Ο Ελληνικό,,fresko-kreas-poulerika,,kg,8.25,,https://xalkiadakis.gr/product/xoirino-ao-elliniko
 19115,Χοιρινό Μπουκιές Α/Ο Ελληνικό,,fresko-kreas-poulerika,,kg,7.85,,https://xalkiadakis.gr/product/xoirino-mpoykies-ao-elliniko
 191158,Lyrarakis Κρασί Κοτσιφάλι Ερυθρό Vegan 750 ml,LYRARAKIS,kritika-prionta,,l,10.53,,https://xalkiadakis.gr/product/lyrarakis-krasi-kotsifali-erithro-vegan-750-ml
+191222,Αμβροσία Ελληνική Κουζίνα Μουσακάς 350 gr,ΑΜΒΡΟΣΙΑ,etima-geumata,,kg,13.0,,https://xalkiadakis.gr/product/amvrosia-elliniki-koyzina-moysakas-350-gr
+191223,Αμβροσία Ελληνική Κουζίνα Παστίτσιο 350 gr,ΑΜΒΡΟΣΙΑ,etima-geumata,,kg,13.0,,https://xalkiadakis.gr/product/amvrosia-elliniki-koyzina-pastitsio-350-gr
+191227,Αμβροσία Ελληνική Κουζίνα Μοσχάρι Κοκκινιστό Με Αρακά 350 gr,ΑΜΒΡΟΣΙΑ,etima-geumata,,kg,15.49,,https://xalkiadakis.gr/product/amvrosia-elliniki-koyzina-moskhari-kokkinisto-me-araka-350-gr
+191229,Paliria Σπιτικά Μοσχάρι Γιουβέτσι 400 gr,PALIRIA,etima-geumata,,kg,17.5,,https://xalkiadakis.gr/product/paliria-spitika-moskhari-gioyvetsi-400-gr
+191230,Paliria Σπιτικά Κεφτεδάκια Με Πουρέ Πατάτας 400 gr,PALIRIA,etima-geumata,,kg,14.88,,https://xalkiadakis.gr/product/paliria-spitika-keftedakia-me-poyre-patatas-400-gr
+191231,Paliria Σπιτικά Κοτόπουλο Με Ρύζι 400 gr,PALIRIA,etima-geumata,,kg,13.73,,https://xalkiadakis.gr/product/paliria-spitika-kotopoylo-me-ryzi-400-gr
 191390,Το Μάννα Δαγκωτό Παξιμαδάκια Με Μαύρη Τρούφα 110 gr,ΤΟ ΜΑΝΝΑ,kritika-prionta,,kg,17.27,,https://xalkiadakis.gr/product/to-manna-daghkoto-paksimadakia-me-mauri-troufa-110-gr
 191391,Το Μάννα Δαγκωτό Παξιμαδάκια Με Γραβιέρα & Γλυκιά Πάπρικα 110 gr,ΤΟ ΜΑΝΝΑ,kritika-prionta,,kg,17.27,,https://xalkiadakis.gr/product/to-manna-daghkoto-paksimadakia-me-graviera-glikia-paprika-110-gr
 191392,Το Μάννα Δαγκωτό Παξιμαδάκια Με Ελιά & Λιαστή Τομάτα 110 gr,ΤΟ ΜΑΝΝΑ,kritika-prionta,,kg,17.27,,https://xalkiadakis.gr/product/to-manna-daghkoto-paksimadakia-me-elia-liasti-tomata-110-gr
@@ -734,7 +763,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 194931,Δροσιά Σαλάτα Φαίδρα 250 gr,ΔΡΟΣΙΑ,frouta-lachanika,,kg,6.2,,https://xalkiadakis.gr/product/drosia-salata-faidra-250-gr
 194932,Δροσιά Σαλάτα Αντιγόνη 250 gr,ΔΡΟΣΙΑ,frouta-lachanika,,kg,6.6,,https://xalkiadakis.gr/product/drosia-salata-antighoni-250-gr
 19494,Πορτοκάλια Βιολογικά Ελληνικά,,frouta-lachanika,,kg,1.85,,https://xalkiadakis.gr/product/portokalia-biologhika-ellinika
-195451,Fresh Snack Τοστ Με Φιλέτο Γαλοπούλα Τυρί 150 gr,FRESH SNACK,kritika-prionta,,kg,10.0,,https://xalkiadakis.gr/product/fresh-snack-tost-me-fileto-galopoula-tiri-150-gr
+195186,Paliria Σπιτικά Κριθαρότο Με Γαρίδες 350 gr,PALIRIA,etima-geumata,,kg,16.51,,https://xalkiadakis.gr/product/paliria-spitika-kritharoto-me-garides-350-gr
+195451,Fresh Snack Τοστ Με Φιλέτο Γαλοπούλα Τυρί 150 gr,FRESH SNACK,etima-geumata,,kg,10.0,,https://xalkiadakis.gr/product/fresh-snack-tost-me-fileto-galopoula-tiri-150-gr
 195886,Mattel Barbie Ξανθιά Μπαλαρίνα Για 3+ Ετών,MATTEL,epochika,,piece,7.5,,https://xalkiadakis.gr/product/mattel-barbie-ksanthia-mpalarina-gia-3-etwn
 195894,Mattel Barbie Εξωτική Πισίνα Με Κούκλα Για 3+ Ετών,MATTEL,epochika,,piece,18.0,,https://xalkiadakis.gr/product/mattel-barbie-eksotiki-pisina-me-koukla-gia-3-etwn
 195914,Mattel Barbie Πριγκίπισσα Με Ροζ Ανταύγιες Για 3+ Ετών,MATTEL,epochika,,piece,11.0,,https://xalkiadakis.gr/product/mattel-barbie-prighkipissa-me-roz-antaughies-gia-3-etwn
@@ -742,9 +772,11 @@ code,name,brand,category,size,unit,unit_price,ean,url
 195975,Mattel Εκπαιδευτικό Tablet Για 12-36 Μηνών,MATTEL,epochika,,piece,18.0,,https://xalkiadakis.gr/product/mattel-ekpaideftiko-tablet-gia-12-36-minwn
 195995,Mattel Barbie Pop Star Για 3+ Ετών,MATTEL,epochika,,piece,11.0,,https://xalkiadakis.gr/product/mattel-barbie-pop-star-gia-3-etwn
 196317,Lego City Interstellar Spaceship Για 6+ Ετών,LEGO,epochika,,piece,21.0,,https://xalkiadakis.gr/product/lego-city-interstellar-spaceship-gia-6-etwn
+196334,Φρεσκούλης Σαλάτες Γεύματα Cobb 280 gr,ΦΡΕΣΚΟΥΛΗΣ,etima-geumata,,kg,15.18,,https://xalkiadakis.gr/product/freskoulis-salates-geumata-cobb-280-gr
 196416,Τα Μερακλίδικα Βάση Για Πίτσα Με Ελαιόλαδο 2 x 220 gr,ΤΑ ΜΕΡΑΚΛΙΔΙΚΑ,kritika-prionta,,kg,6.36,,https://xalkiadakis.gr/product/ta-meraklidika-basi-gia-pitsa-me-elaiolado-2-x-220-gr
 196561,Ερωφίλη Αυγενάκης Ντακάκι Ρίγανης 300 gr,ΕΡΩΦΙΛΗ ΑΥΓΕΝΑΚΗΣ,kritika-prionta,,kg,9.73,,https://xalkiadakis.gr/product/erofili-aughenakis-ntakaki-righanis-300-gr
 196563,Ερωφίλη Αυγενάκης Ντακάκι Ντομάτας 300 gr,ΕΡΩΦΙΛΗ ΑΥΓΕΝΑΚΗΣ,kritika-prionta,,kg,9.73,,https://xalkiadakis.gr/product/erofili-aughenakis-ntakaki-ntomatas-300-gr
+196572,Αμβροσία Ελληνική Κουζίνα Μακαρόνια Με Κιμά 400 gr,ΑΜΒΡΟΣΙΑ,etima-geumata,,kg,10.25,,https://xalkiadakis.gr/product/amvrosia-elliniki-koyzina-makaronia-me-kima-400-gr
 196677,Αρτοποιία Τσατσάκης Κριτσίνια Με Καλαμπόκι Vegan 250 gr,ΑΡΤΟΠΟΙΙΑ ΤΣΑΤΣΑΚΗΣ,kritika-prionta,,kg,9.12,,https://xalkiadakis.gr/product/artopoiia-tsatsakis-kritsinia-me-kalampoki-vegan-250-gr
 196678,Αρτοποιία Τσατσάκης Κριτσίνια Με Ελληνική Γραβιέρα 180 gr,ΑΡΤΟΠΟΙΙΑ ΤΣΑΤΣΑΚΗΣ,kritika-prionta,,kg,12.67,,https://xalkiadakis.gr/product/artopoiia-tsatsakis-kritsinia-me-elliniki-graviera-180-gr
 196809,Playmobil Λούνα Παρκ Για 4-10 Ετών,PLAYMOBIL,epochika,,piece,40.0,,https://xalkiadakis.gr/product/playmobil-louna-park-gia-4-10-etwn
@@ -759,7 +791,10 @@ code,name,brand,category,size,unit,unit_price,ean,url
 197487,As Company Music Star Μυστική Ατζέντα,AS COMPANY,epochika,,piece,9.9,,https://xalkiadakis.gr/product/as-company-music-star-mistiki-atzenta
 197643,Βόειο Ribeye Ημιγάλακτος Δανίας,,fresko-kreas-poulerika,,kg,31.9,,https://xalkiadakis.gr/product/boeio-ribeye-hmighalaktos-danias
 197841,Τα Μερακλίδικα Πίτσα Μαργαρίτα Με Αλεύρι Ολικής Αλέσης 2 x 375 gr,ΤΑ ΜΕΡΑΚΛΙΔΙΚΑ,kritika-prionta,,kg,7.84,,https://xalkiadakis.gr/product/ta-meraklidika-pitsa-margharita-me-aleuri-olikis-alesis-2-x-375-gr
+197904,Paliria Σπιτικά Φασολάκια Με Πατάτες 350 gr,PALIRIA,etima-geumata,,kg,12.0,,https://xalkiadakis.gr/product/paliria-spitika-fasolakia-me-patates-350-gr
+197905,Paliria Σπιτικά Πένες Με Κίμα 400 gr,PALIRIA,etima-geumata,,kg,12.5,,https://xalkiadakis.gr/product/paliria-spitika-penes-me-kima-400-gr
 197999,Ένωση Πεζών Το Κρασί Της Παρέας Λευκό Ημίγλυκο 1 lt,ΕΝΩΣΗ ΠΕΖΩΝ,kritika-prionta,,l,4.18,,https://xalkiadakis.gr/product/enosi-pezwn-to-krasi-tis-pareas-lefko-hmighliko-1-lt
+198267,Οικογένεια Στεργίου Brioche Barbeque Burger 220 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,13.09,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-brioche-barbeque-burger-220-gr
 198296,Αρτοποιία Τσατσάκης Μπουκίτσες Κρίθινες Με Ελαιόλαδο Vegan 400 gr,ΑΡΤΟΠΟΙΙΑ ΤΣΑΤΣΑΚΗΣ,kritika-prionta,,kg,8.13,,https://xalkiadakis.gr/product/artopoiia-tsatsakis-mpoykitses-krithines-me-elaiolado-vegan-400-gr
 198299,Zita Toys Σετ Τσαγιού Με Φως & Μουσική Για 3+ Ετών,ZITA TOYS,epochika,,piece,12.8,,https://xalkiadakis.gr/product/zita-toys-set-tsaghiou-me-fos-moysiki-gia-3-etwn
 198308,Αρτοποιία Τσατσάκης Μπουκίτσες Χαρουπιού Με Ελαιόλαδο Vegan 400 gr,ΑΡΤΟΠΟΙΙΑ ΤΣΑΤΣΑΚΗΣ,kritika-prionta,,kg,8.63,,https://xalkiadakis.gr/product/artopoiia-tsatsakis-mpoykitses-xaroypiou-me-elaiolado-vegan-400-gr
@@ -822,7 +857,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 201739,Βιολάντα Μελομακάρονα Σοκολατένια 350 gr,ΒΙΟΛΑΝΤΑ,epochika,,kg,12.0,,https://xalkiadakis.gr/product/biolanta-melomakarona-sokolatenia-350-gr
 201745,Zita Toys Σετ Μποξ Με Γάντια Για 3+ Ετών,ZITA TOYS,epochika,,piece,24.8,,https://xalkiadakis.gr/product/zita-toys-set-mpoks-me-gantia-gia-3-etwn
 201868,Tostaki Λουκάνικα Ριγανάτα Χωρίς Γλουτένη 320 gr,TOSTAKI,kritika-prionta,,kg,4.97,,https://xalkiadakis.gr/product/tostaki-loykanika-righanata-xoris-gloyteni-320-gr
-201968,Fresh Snack Ψωμί Πολύσπορο Γαλοπούλα Μοτσαρέλα & Μαγιονέζα 150 gr,FRESH SNACK,kritika-prionta,,kg,9.2,,https://xalkiadakis.gr/product/fresh-snack-psomi-polysporo-galopoula-motsarela-maghioneza-150-gr
+201968,Fresh Snack Ψωμί Πολύσπορο Γαλοπούλα Μοτσαρέλα & Μαγιονέζα 150 gr,FRESH SNACK,etima-geumata,,kg,9.2,,https://xalkiadakis.gr/product/fresh-snack-psomi-polysporo-galopoula-motsarela-maghioneza-150-gr
 202192,Κοτόπουλο Φτερούγες Πανέ Ελληνικό,,fresko-kreas-poulerika,,kg,4.95,,https://xalkiadakis.gr/product/kotopoylo-fteroughes-pane-elliniko
 202333,Το Μάννα Παξιμάδια Κριθαρένια Mini Αφράτα 220 gr,ΤΟ ΜΑΝΝΑ,kritika-prionta,,kg,10.55,,https://xalkiadakis.gr/product/to-manna-paksimadia-kritharenia-mini-afrata-220-gr
 202359,Λαδάκης Farm Αυγά Κρητικού Αχυρώνα Medium 53 - 63 gr 10 Τεμάχια,ΛΑΔΑΚΗΣ FARM,kritika-prionta,,piece,0.32,,https://xalkiadakis.gr/product/ladakis-farm-augha-kritikou-akhirwna-medium-53-63-gr-10-temakhia
@@ -831,6 +866,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 202447,Candia Μπίρα Lager Φιάλη 750 ml,CANDIA,kritika-prionta,,l,2.64,,https://xalkiadakis.gr/product/candia-mpira-lager-fiali-750-ml
 202527,Lego Creator 3 in 1 Wild Animals Surprising Spider Για 7+ Ετών,LEGO,epochika,,piece,14.0,,https://xalkiadakis.gr/product/lego-creator-3-in-1-wild-animals-surprising-spider-gia-7-etwn
 202533,Lego Ninjago Αγωνιστικό Αυτοκίνητο Pull-Back Του Λόιντ Για 7+ Ετών,LEGO,epochika,,piece,27.0,,https://xalkiadakis.gr/product/lego-ninjago-aghonistiko-autokinito-pull-back-toy-loint-gia-7-etwn
+202554,Κουλούρι Θεσσαλονίκης 75 gr,,etima-geumata,,kg,7.2,,https://xalkiadakis.gr/product/koylouri-thessalonikis-75-gr
 202558,Thamma Αφέψημα Earl Grey Tea Βιολογικό Vegan 12 x 2 gr,THAMMA,kritika-prionta,,piece,0.18,,https://xalkiadakis.gr/product/thamma-afepsima-earl-grey-tea-biologhiko-vegan-12-x-2-gr
 202559,Thamma Αφέψημα Pure Green Tea Βιολογικό Vegan 12 x 2 gr,THAMMA,kritika-prionta,,piece,0.18,,https://xalkiadakis.gr/product/thamma-afepsima-pure-green-tea-biologhiko-vegan-12-x-2-gr
 202947,Φήμη Pink Grapefruit 330 ml,ΦΗΜΗ,kritika-prionta,,l,1.45,,https://xalkiadakis.gr/product/fimi-pink-grapefruit-330-ml
@@ -844,6 +880,13 @@ code,name,brand,category,size,unit,unit_price,ean,url
 203740,Creta Farms Εν Ελλάδι Νοστιμιές Μπιφτέκια Μοσχαρίσια 420 gr,CRETA FARMS,kritika-prionta,,kg,9.95,,https://xalkiadakis.gr/product/creta-farms-en-elladi-nostimies-mpiftekia-moskharisia-420-gr
 203816,As Company Scooter Stitch Για 3+ Ετών,AS COMPANY,epochika,,piece,30.0,,https://xalkiadakis.gr/product/as-company-scooter-stitch-gia-3-etwn
 203819,As Company Κούκλα Κλαψουλίνια Μπανάκι Νινάκι,AS COMPANY,epochika,,piece,30.0,,https://xalkiadakis.gr/product/as-company-koukla-klapsoylinia-mpanaki-ninaki
+203828,Sushida Kyoto Mix 9 Τεμάχια 210 gr,SUSHIDA,etima-geumata,,kg,27.52,,https://xalkiadakis.gr/product/sushida-kyoto-mix-9-temakhia-210-gr
+203829,Sushida Tokyo Mix 9 Τεμάχια 190 gr,SUSHIDA,etima-geumata,,kg,30.42,,https://xalkiadakis.gr/product/sushida-tokyo-mix-9-temakhia-190-gr
+203830,Sushida Philadelphia Roll 8 Τεμάχια 205 gr,SUSHIDA,etima-geumata,,kg,28.2,,https://xalkiadakis.gr/product/sushida-philadelphia-roll-8-temakhia-205-gr
+203831,Sushida California Roll 8 Τεμάχια 205 gr,SUSHIDA,etima-geumata,,kg,28.2,,https://xalkiadakis.gr/product/sushida-california-roll-8-temakhia-205-gr
+203832,Sushida Onigiri California 125 gr,SUSHIDA,etima-geumata,,kg,19.36,,https://xalkiadakis.gr/product/sushida-onigiri-california-125-gr
+203833,Sushida Onigiri Rainbow Trout Teryaki 125 gr,SUSHIDA,etima-geumata,,kg,19.36,,https://xalkiadakis.gr/product/sushida-onigiri-rainbow-trout-teryaki-125-gr
+203834,Sushida Onigiri Tuna 125 gr,SUSHIDA,etima-geumata,,kg,19.36,,https://xalkiadakis.gr/product/sushida-onigiri-tuna-125-gr
 203968,Σπετσωτάκης Ξύγαλο 280 gr,ΣΠΕΤΣΩΤΑΚΗΣ,kritika-prionta,,kg,11.96,,https://xalkiadakis.gr/product/spetsotakis-ksyghalo-280-gr
 203971,Playmobil Θαλάσσια Αστυνομική Καταδίωξη Για 4-10 Ετών,PLAYMOBIL,epochika,,piece,40.0,,https://xalkiadakis.gr/product/playmobil-thalassia-astinomiki-katadioksi-gia-4-10-etwn
 203972,Playmobil Ανθοπωλείο Για 4+ Ετών,PLAYMOBIL,epochika,,piece,40.0,,https://xalkiadakis.gr/product/playmobil-anthopolio-gia-4-etwn
@@ -860,6 +903,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 205291,Τα Μερακλίδικα Φύλλο Για Τηγάνι 500 gr,ΤΑ ΜΕΡΑΚΛΙΔΙΚΑ,kritika-prionta,,kg,6.2,,https://xalkiadakis.gr/product/ta-meraklidika-fyllo-gia-tighani-500-gr
 205454,Samaria Φυσικό Επιτραπέζιο Νερό 12 x 500 ml,SAMARIA,kritika-prionta,,l,0.38,,https://xalkiadakis.gr/product/samaria-fisiko-epitrapezio-nero-12-x-500-ml
 205580,Τομάτες Extra Ελληνικές,,frouta-lachanika,,kg,3.5,,https://xalkiadakis.gr/product/tomates-extra-ellinikes
+205766,Αμβροσία Ελληνική Κουζίνα Γιουβέτσι 350 gr,ΑΜΒΡΟΣΙΑ,etima-geumata,,kg,17.0,,https://xalkiadakis.gr/product/amvrosia-elliniki-koyzina-gioyvetsi-350-gr
+205767,Αμβροσία Ελληνική Κουζίνα Μακαρόνια Με Σάλτσα Τομάτας 350 gr,ΑΜΒΡΟΣΙΑ,etima-geumata,,kg,7.86,,https://xalkiadakis.gr/product/amvrosia-elliniki-koyzina-makaronia-me-saltsa-tomatas-350-gr
 205938,Zaro's Φυσικό Μεταλλικό Νερό 10 x 500 ml + 2 Τεμάχια Δώρο,ZARO'S,kritika-prionta,,l,0.32,,https://xalkiadakis.gr/product/zaros-fisiko-metalliko-nero-10-x-500-ml-2-temakhia-dwro
 205956,Κρητών Άρτος Μικιό Κριτσινάκι Με Γεύση Pizza 80 gr,ΚΡΗΤΩΝ ΑΡΤΟΣ,kritika-prionta,,kg,15.63,,https://xalkiadakis.gr/product/kritwn-artos-mikio-kritsinaki-me-geusi-pizza-80-gr
 205957,Κρητών Άρτος Κουλούρα Λαδιού Με Προζυμι 500 gr,ΚΡΗΤΩΝ ΑΡΤΟΣ,kritika-prionta,,kg,7.28,,https://xalkiadakis.gr/product/kritwn-artos-koyloura-ladiou-me-prozimi-500-gr
@@ -869,9 +914,16 @@ code,name,brand,category,size,unit,unit_price,ean,url
 206147,Οικογένεια Μαυροφρύδη Cake Donut Με Λευκή Επικάλυψη Cookies 90 gr,ΟΙΚΟΓΕΝΕΙΑ ΜΑΥΡΟΦΡΥΔΗ,kritika-prionta,,kg,14.22,,https://xalkiadakis.gr/product/oikogheneia-maurofrydi-cake-donut-me-lefki-epikalipsi-cookies-90-gr
 206148,Οικογένεια Μαυροφρύδη Cake Donut Με Επικάλυψη Φράουλας 90 gr,ΟΙΚΟΓΕΝΕΙΑ ΜΑΥΡΟΦΡΥΔΗ,kritika-prionta,,kg,14.22,,https://xalkiadakis.gr/product/oikogheneia-maurofrydi-cake-donut-me-epikalipsi-fraoylas-90-gr
 206149,Οικογένεια Μαυροφρύδη Cake Donut Με Επικάλυψη Σοκολάτας 90 gr,ΟΙΚΟΓΕΝΕΙΑ ΜΑΥΡΟΦΡΥΔΗ,kritika-prionta,,kg,14.22,,https://xalkiadakis.gr/product/oikogheneia-maurofrydi-cake-donut-me-epikalipsi-sokolatas-90-gr
-206151,Fresh Snack Κρουασάν Με Καπνιστή Γαλοπούλα Edam & Μαγιονέζα 150 gr,FRESH SNACK,kritika-prionta,,kg,15.33,,https://xalkiadakis.gr/product/fresh-snack-kroyasan-me-kapnisti-galopoula-edam-maghioneza-150-gr
+206151,Fresh Snack Κρουασάν Με Καπνιστή Γαλοπούλα Edam & Μαγιονέζα 150 gr,FRESH SNACK,etima-geumata,,kg,15.33,,https://xalkiadakis.gr/product/fresh-snack-kroyasan-me-kapnisti-galopoula-edam-maghioneza-150-gr
+206210,Pannini Pre Grilled 110 gr,,etima-geumata,,kg,6.82,,https://xalkiadakis.gr/product/pannini-pre-grilled-110-gr
+206211,Μπαγκέτα Με Σκόρδο 182 gr,,etima-geumata,,kg,7.03,,https://xalkiadakis.gr/product/mpaghketa-me-skordo-182-gr
+206214,Κρουασάν Blend Με Γέμιση Πραλίνα 95 gr,,etima-geumata,,kg,10.32,,https://xalkiadakis.gr/product/kroyasan-blend-me-gemisi-pralina-95-gr
+206219,Donut Λουκουμάς 135 gr,,etima-geumata,,kg,8.89,,https://xalkiadakis.gr/product/donut-loykoymas-135-gr
+206220,Donut Με Γέμιση Φράουλα 71 gr,,etima-geumata,,kg,12.25,,https://xalkiadakis.gr/product/donut-me-gemisi-fraoyla-71-gr
+206221,Donut Με Γέμιση Πραλίνα & Φουντούκια 71 gr,,etima-geumata,,kg,13.38,,https://xalkiadakis.gr/product/donut-me-gemisi-pralina-foyntoukia-71-gr
 206248,Pasteli Michel Σισαμόπιτα Με Φυστικόψιχα 160 gr,PASTELI MICHEL,kritika-prionta,,kg,21.94,,https://xalkiadakis.gr/product/pasteli-michel-sisamopita-me-fistikopsikha-160-gr
 206249,Οικογένεια Μαυροφρύδη Τσουρεκάκι Μιλφέϊγ 100 gr,ΟΙΚΟΓΕΝΕΙΑ ΜΑΥΡΟΦΡΥΔΗ,kritika-prionta,,kg,12.4,,https://xalkiadakis.gr/product/oikogheneia-maurofrydi-tsoyrekaki-milfeigh-100-gr
+206292,Κρουασάν Βουτύρου 65 gr,,etima-geumata,,kg,14.62,,https://xalkiadakis.gr/product/kroyasan-boytyroy-65-gr
 206428,Αγροκτήματα Κρήτης Αυγά Ελευθέρας Βοσκής Ω3 Medium 6 Τεμάχια,ΑΓΡΟΚΤΗΜΑΤΑ ΚΡΗΤΗΣ,kritika-prionta,,piece,0.39,,https://xalkiadakis.gr/product/aghroktimata-kritis-augha-eleftheras-boskis-o3-medium-6-temakhia
 206488,Big Taste Κρουασάν Με Πραλίνα Φουντουκιού 90 gr,FRESH SNACK,kritika-prionta,,kg,8.67,,https://xalkiadakis.gr/product/big-taste-kroyasan-me-pralina-foyntoykiou-90-gr
 206526,Ο Ξυλόφουρνος Της Γιαγιάς Παξιμάδι Επτάζυμο 500 gr,O ΞΥΛΟΦΟΥΡΝΟΣ ΤΗΣ ΓΙΑΓΙΑΣ,kritika-prionta,,kg,7.8,,https://xalkiadakis.gr/product/o-ksilofoyrnos-tis-giaghias-paksimadi-eptazimo-500-gr
@@ -949,6 +1001,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 209516,Mattel Pictionary Adults Only,MATTEL,epochika,,piece,20.0,,https://xalkiadakis.gr/product/mattel-pictionary-adults-only
 209517,Mattel Scrabble Κλασσικό Με Ξύλινα Γράμματα 2 Σε 1 Για 8+ Ετών,MATTEL,epochika,,piece,17.0,,https://xalkiadakis.gr/product/mattel-scrabble-klassiko-me-ksylina-grammata-2-se-1-gia-8-etwn
 209518,Mattel Uno Dare Adults Only,MATTEL,epochika,,piece,21.0,,https://xalkiadakis.gr/product/mattel-uno-dare-adults-only
+209527,Οικογένεια Στεργίου Αραβική Πίτα Με Ψητό Κοτόπουλο Cheddar & Σως 230 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,11.22,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-araviki-pita-me-psito-kotopoylo-cheddar-sos-230-gr
+209528,Οικογένεια Στεργίου Αραβική Πίτα Με Καπνιστή Γαλοπούλα Cheddar & Σως 230 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,11.22,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-araviki-pita-me-kapnisti-galopoula-cheddar-sos-230-gr
 209650,Mattel Barbie Color Reveal Γοργόνες 4 Σχέδια,MATTEL,epochika,,piece,21.0,,https://xalkiadakis.gr/product/mattel-barbie-color-reveal-gorghones-4-skhedia
 209733,Mattel Τηλεφωνάκι Mini Κλασσικό,MATTEL,epochika,,piece,11.0,,https://xalkiadakis.gr/product/mattel-tilefonaki-mini-klassiko
 210171,Αγροποιήματα Αμπελόφυλλα Σουλτανίνας 500 gr,ΑΓΡΟΠΟΙΗΜΑΤΑ,kritika-prionta,,kg,12.56,,https://xalkiadakis.gr/product/aghropoiimata-ampelofilla-soyltaninas-500-gr
@@ -980,7 +1034,9 @@ code,name,brand,category,size,unit,unit_price,ean,url
 212952,Lego Minecraft The Skeleton Για 10+ Ετών,LEGO,epochika,,piece,48.0,,https://xalkiadakis.gr/product/lego-minecraft-the-skeleton-gia-10-etwn
 212974,Πιπεριές Πράσινες Ελληνικές,,frouta-lachanika,,kg,2.4,,https://xalkiadakis.gr/product/piperies-prasines-ellinikes-1
 212975,Πιπεριές Φλωρίνης Ελληνικές,,frouta-lachanika,,kg,3.5,,https://xalkiadakis.gr/product/piperies-florinis-ellinikes
-213017,Fresh Snack Σάντουιτς Με Γαλοπούλα 230 gr,FRESH SNACK,kritika-prionta,,kg,11.74,,https://xalkiadakis.gr/product/fresh-snack-santoyits-me-galopoula-230-gr
+213012,Οικογένεια Στεργίου Brioche Burger Κοτόπουλο Πανέ Με Cheddar Σως 230 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,16.96,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-brioche-burger-kotopoylo-pane-me-cheddar-sos-230-gr
+213013,Οικογένεια Στεργίου Μπαγκέτα Κοτομπουκιές Φιλέτο Με Golden BBQ Σως 240 gr,ΟΙΚΟΓΕΝΕΙΑ ΣΤΕΡΓΙΟΥ,etima-geumata,,kg,15.62,,https://xalkiadakis.gr/product/oikogheneia-sterghioy-mpaghketa-kotompoykies-fileto-me-golden-bbq-sos-240-gr
+213017,Fresh Snack Σάντουιτς Με Γαλοπούλα 230 gr,FRESH SNACK,etima-geumata,,kg,11.74,,https://xalkiadakis.gr/product/fresh-snack-santoyits-me-galopoula-230-gr
 213023,Χριστουγεννιάτικη Κούπα Πορσελάνης Carousel 480 ml,,epochika,,piece,3.3,,https://xalkiadakis.gr/product/xristoyghenniatiki-koupa-porselanis-carousel-480-ml
 213024,Χριστουγεννιάτικη Κούπα Πορσελάνης Village 480 ml,,epochika,,piece,2.8,,https://xalkiadakis.gr/product/xristoyghenniatiki-koupa-porselanis-village-480-ml
 213026,Χριστουγεννιάτικη Κούπα Πορσελάνης Spirit 350 ml,,epochika,,piece,2.5,,https://xalkiadakis.gr/product/xristoyghenniatiki-koupa-porselanis-spirit-350-ml
@@ -1043,7 +1099,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 213806,Kinder Balls Σοκολατάκια Milk & Hazelnut Sensations 90 gr,KINDER,epochika,,kg,33.22,,https://xalkiadakis.gr/product/kinder-balls-sokolatakia-milk-hazelnut-sensations-90-gr
 213807,Ferrero Collection Σοκολατάκια 15 Τεμάχια 172 gr,FERRERO,epochika,,kg,58.02,,https://xalkiadakis.gr/product/ferrero-collection-sokolatakia-15-temakhia-172-gr
 213808,Kinder Balls Σοκολατάκια Milk & Crisp Sensations 90 gr,KINDER,epochika,,kg,33.22,,https://xalkiadakis.gr/product/kinder-balls-sokolatakia-milk-crisp-sensations-90-gr-1
-213908,Fresh Snack Σάντουιτς Special 240 gr,FRESH SNACK,kritika-prionta,,kg,11.25,,https://xalkiadakis.gr/product/fresh-snack-santoyits-special-240-gr-1
+213908,Fresh Snack Σάντουιτς Special 240 gr,FRESH SNACK,etima-geumata,,kg,11.25,,https://xalkiadakis.gr/product/fresh-snack-santoyits-special-240-gr-1
 213970,Κερί Κυλινδρικό Φλόγα 3D 7.5 x 10 cm,,epochika,,piece,3.5,,https://xalkiadakis.gr/product/keri-kilindriko-flogha-3d-75-x-10-cm
 213981,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 40 cm,,epochika,,piece,7.8,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-40-cm
 213982,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 50 cm,,epochika,,piece,9.98,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-50-cm
@@ -1068,8 +1124,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 214326,Κούκλα Φωτεινούλης Με Ήχους & Φως,,epochika,,piece,11.9,,https://xalkiadakis.gr/product/koukla-foteinoulis-me-ikhoys-fos
 214333,Zita Toys Stand Με 2 Μικρόφωνα Μουσική & Φως Για 3+ Ετών,ZITA TOYS,epochika,,piece,16.8,,https://xalkiadakis.gr/product/zita-toys-stand-me-2-mikrofona-moysiki-fos-gia-3-etwn
 214351,Kit Kat Σοκολάτα F1 Tin Χωρίς Γλουτένη 132 gr,KIT KAT,epochika,,kg,75.61,,https://xalkiadakis.gr/product/kit-kat-sokolata-f1-tin-xoris-gloyteni-132-gr
-214363,Fresh Snack Σάντουιτς Με Κοτόπουλο 250 gr,FRESH SNACK,kritika-prionta,,kg,9.68,,https://xalkiadakis.gr/product/fresh-snack-santoyits-me-kotopoylo-250-gr
-214364,Fresh Snack Σάντουιτς Ham & Cheese 230 gr,FRESH SNACK,kritika-prionta,,kg,10.22,,https://xalkiadakis.gr/product/fresh-snack-santoyits-ham-cheese-230-gr
+214363,Fresh Snack Σάντουιτς Με Κοτόπουλο 250 gr,FRESH SNACK,etima-geumata,,kg,9.68,,https://xalkiadakis.gr/product/fresh-snack-santoyits-me-kotopoylo-250-gr
+214364,Fresh Snack Σάντουιτς Ham & Cheese 230 gr,FRESH SNACK,etima-geumata,,kg,10.22,,https://xalkiadakis.gr/product/fresh-snack-santoyits-ham-cheese-230-gr
 214400,Ρόδι Χριστουγεννιάτικο Χρυσό 7 cm,,epochika,,piece,6.9,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-7-cm
 214402,Ρόδι Χριστουγεννιάτικο Χρυσό 10 cm,,epochika,,piece,8.95,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-10-cm
 214403,Ρόδι Χριστουγεννιάτικο Χρυσό 13 cm,,epochika,,piece,15.5,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-13-cm
@@ -1123,7 +1179,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 214939,Τεμένια Ανθρακούχο Νερό Pink Grapefruit 500 ml,ΤΕΜΕΝΙΑ,kritika-prionta,,l,1.28,,https://xalkiadakis.gr/product/temenia-anthrakoukho-nero-pink-grapefruit-500-ml
 214940,Τεμένια Ανθρακούχο Νερό Λεμόνι 6 x 500 ml,ΤΕΜΕΝΙΑ,kritika-prionta,,l,1.26,,https://xalkiadakis.gr/product/temenia-anthrakoukho-nero-lemoni-6-x-500-ml
 214941,Τεμένια Ανθρακούχο Νερό Λεμόνι 500 ml,ΤΕΜΕΝΙΑ,kritika-prionta,,l,1.28,,https://xalkiadakis.gr/product/temenia-anthrakoukho-nero-lemoni-500-ml
-214951,Fresh Snack Cheese Burger Brioche 190 gr,FRESH SNACK,kritika-prionta,,kg,11.58,,https://xalkiadakis.gr/product/fresh-snack-cheese-burger-brioche-190-gr
+214951,Fresh Snack Cheese Burger Brioche 190 gr,FRESH SNACK,etima-geumata,,kg,11.58,,https://xalkiadakis.gr/product/fresh-snack-cheese-burger-brioche-190-gr
 214952,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο 1 lt,CRETA ELEON,kritika-prionta,,l,5.98,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-1-lt
 214953,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο 3 lt,CRETA ELEON,kritika-prionta,,l,6.3,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-3-lt
 214954,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο 5 lt,CRETA ELEON,kritika-prionta,,l,5.75,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-5-lt
