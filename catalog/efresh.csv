@@ -1891,7 +1891,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100018822,Pork Steak With Bone Organic Evviotopoi (minimum weight 1kg weight),Ευβιότοποι,Χοιρινό Κρέας,1 kg,kg,18.1,,xoirinh-mprizola-mo-biologikh-eybiotopoi-elaxsto-baros-1kg,https://www.e-fresh.gr/en/xoirinh-mprizola-mo-biologikh-eybiotopoi-elaxsto-baros-1kg
 4100018835,Chicken Roll Agelakis (minimum weight of 1 kg),Αγγελάκης,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,1 kg,kg,11.95,,,
 4100018840,Fillet chicken leg Elaiopoulaki Agelakis (600 g) -15%,Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,0.6 kg,kg,15.517,,fileto-mpoyti-kotopoylo-elaiopoylaki-aggelakhs-600-g-15,https://www.e-fresh.gr/en/fileto-mpoyti-kotopoylo-elaiopoylaki-aggelakhs-600-g-15
-4100018843,Chicken breast fillet Elaiopoulaki Agelakis (600 g) -15%,Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,0.6 kg,kg,17.15,,fileto-sththos-kotopoylo-elaiopoylaki-aggelakhs-600-g-15,
+4100018843,Chicken breast fillet Elaiopoulaki Agelakis (600 g) -15%,Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,0.6 kg,kg,17.15,,fileto-sththos-kotopoylo-elaiopoylaki-aggelakhs-600-g-15,https://www.e-fresh.gr/en/fileto-sththos-kotopoylo-elaiopoylaki-aggelakhs-600-g-15
 4100018845,Burgers Chicken Precooked Agelakis (500 g) -15%,Αγγελάκης,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.5 kg,kg,12.76,,mpifteki-kotopoylo-propshmeno-aggelakhs-500-g-15,https://www.e-fresh.gr/en/mpifteki-kotopoylo-propshmeno-aggelakhs-500-g-15
 4100018846,Whole Chicken Elaiopoulaki Agelakis (minimum weight 1500 g) -15%,Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.5 kg,kg,6.12,,,
 4100018923,Organic Frozen Green Beens Biocool (300g),Biocool,Φασολάκια,0.3 kg,kg,7.4,,fasolakia-biologika-biocool-300g,https://www.e-fresh.gr/en/fasolakia-biologika-biocool-300g
@@ -2237,12 +2237,12 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100023511,"Duck Flavoured Noodle Cup, Magic Asia Maggi (63g)",Maggi,Άπω Ανατολής,0.065 kg,kg,24.462,,noodle-cup-me-geysh-papias-magic-asia-maggi-63gr,https://www.e-fresh.gr/en/noodle-cup-me-geysh-papias-magic-asia-maggi-63gr
 4100023521,"Organic Natural Yogurt Dessert,with Soy, Sojade (400 g)",Sojade,Φυτικά επιδόρπια,0.4 kg,kg,6.725,,epidorpio-sogias-fysiko-biologiko-sojade-400-g,https://www.e-fresh.gr/en/epidorpio-sogias-fysiko-biologiko-sojade-400-g
 4100023548,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1600 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.6 kg,kg,6.119,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1600-g-15,
-4100023549,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1700 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.7 kg,kg,6.118,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1700-g-15,
+4100023549,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1700 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.7 kg,kg,6.118,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1700-g-15,https://www.e-fresh.gr/en/kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1700-g-15
 4100023563,"Whole Chicken, Elaiopoulaki, Aggelakis (min.weight 1300 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.3 kg,kg,6.123,,,
 4100023565,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1550 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.55 kg,kg,6.123,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1550-g-15,
-4100023566,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1650 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.65 kg,kg,6.121,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1650-g-15,
+4100023566,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1650 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.65 kg,kg,6.121,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1650-g-15,https://www.e-fresh.gr/en/kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1650-g-15
 4100023568,"Whole Chicken, Elaiopoulaki, Aggelakis (min. weight 1800 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.8 kg,kg,6.122,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1800-g-15,
-4100023569,"Whole Chicken Elaiopoulaki,Aggelakis (min.weight 1850 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.85 kg,kg,6.119,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1850-g-15,
+4100023569,"Whole Chicken Elaiopoulaki,Aggelakis (min.weight 1850 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.85 kg,kg,6.119,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1850-g-15,https://www.e-fresh.gr/en/kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1850-g-15
 4100023571,"Whole Chicken, Elaiopoulaki,Aggelakis (min.weight 1900 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,1.9 kg,kg,6.121,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-1900-g-15,
 4100023572,"Whole Chicken, Eleopoulaki, Aggelakis (min. weight 2000 g) -15%",Αγγελάκης,Κοτόπουλα & Άλλα Πουλερικά,2 kg,kg,6.12,,kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-2000-g-15,https://www.e-fresh.gr/en/kotopoylo-oloklhro-elaiopoylaki-aggelakhs-elaxisto-baros-2000-g-15
 4100023593,"Peas, frozen, Eklekti Sodia (1Kg)",Εκλεκτή Σοδεία,Αρακάς,1 kg,kg,2.36,,arakas-katepsygmenos-eklekth-sodeia-1kg,https://www.e-fresh.gr/en/arakas-katepsygmenos-eklekth-sodeia-1kg
@@ -2675,12 +2675,12 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100137818,"Mozzarella Cheese, Grated, Alpiland (200 g)",Alpiland,Mozzarella,0.2 kg,kg,15.15,,mozzarella-trimmenh-alpiland-200-g,https://www.e-fresh.gr/en/mozzarella-trimmenh-alpiland-200-g
 4100137833,"Mixed Thick Pepper, Helios (50g)",Ήλιος,Μείγμα πιπεριών,0.05 kg,kg,50.8,,piperi-anamikto-xondro-hlios-50g,https://www.e-fresh.gr/en/piperi-anamikto-xondro-hlios-50g
 4100137834,"Thick Pepper, Helios (50g)",Ήλιος,Μείγμα πιπεριών,0.05 kg,kg,33.6,,piperi-xondro-hlios-50g,https://www.e-fresh.gr/en/piperi-xondro-hlios-50g
-4100137845,Bananas (almost ripe) Dole (min. weight 850g),Dole,Μπανάνες,0.85 kg,kg,2.259,,mpananes-sxedon-wrimes-dole-elaxisto-baros-850g,
-4100137846,Bananas (almost ripe) Dole (min. weight 900g),Dole,Μπανάνες,0.9 kg,kg,2.256,,mpananes-sxedon-wrimes-dole-elaxisto-baros-900g,
-4100137847,Bananas (almost ripe) Dole (min. weight 950g),Dole,Μπανάνες,0.95 kg,kg,2.263,,mpananes-sxedon-wrimes-dole-elaxisto-baros-950g-1,
-4100137848,Bananas (almost ripe) Dole (min. weight 1Κg),Dole,Μπανάνες,1 kg,kg,2.26,,mpananes-sxedon-wrimes-dole-elaxisto-baros-1kg-1,
-4100137849,"Bananas (almost ripe) Dole (min. weight 1,05Κg)",Dole,Μπανάνες,1.05 kg,kg,2.257,,mpananes-sxedon-wrimes-dole-elaxisto-baros-105g,
-4100137850,"Bananas (almost ripe) Dole (min. weight 1,1Κg)",Dole,Μπανάνες,1.1 kg,kg,2.264,,mpananes-sxedon-wrimes-dole-elaxisto-baros-11kg-1,
+4100137845,Bananas (almost ripe) Dole (min. weight 850g),Dole,Μπανάνες,0.85 kg,kg,2.259,,mpananes-sxedon-wrimes-dole-elaxisto-baros-850g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-850g
+4100137846,Bananas (almost ripe) Dole (min. weight 900g),Dole,Μπανάνες,0.9 kg,kg,2.256,,mpananes-sxedon-wrimes-dole-elaxisto-baros-900g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-900g
+4100137847,Bananas (almost ripe) Dole (min. weight 950g),Dole,Μπανάνες,0.95 kg,kg,2.263,,mpananes-sxedon-wrimes-dole-elaxisto-baros-950g-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-950g-1
+4100137848,Bananas (almost ripe) Dole (min. weight 1Κg),Dole,Μπανάνες,1 kg,kg,2.26,,mpananes-sxedon-wrimes-dole-elaxisto-baros-1kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-1kg-1
+4100137849,"Bananas (almost ripe) Dole (min. weight 1,05Κg)",Dole,Μπανάνες,1.05 kg,kg,2.257,,mpananes-sxedon-wrimes-dole-elaxisto-baros-105g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-105g
+4100137850,"Bananas (almost ripe) Dole (min. weight 1,1Κg)",Dole,Μπανάνες,1.1 kg,kg,2.264,,mpananes-sxedon-wrimes-dole-elaxisto-baros-11kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-11kg-1
 4100137851,Bananas (ripe) Dole (min. weight 800g),Dole,Μπανάνες,0.8 kg,kg,2.262,,mpananes-wrimes-dole-elaxisto-baros-800g-1,
 4100137852,Bananas (ripe) Dole (min. weight 850g),Dole,Μπανάνες,0.85 kg,kg,2.259,,mpananes-wrimes-dole-elaxisto-baros-850g,
 4100137853,Bananas (ripe) Dole (min. weight 900g),Dole,Μπανάνες,0.9 kg,kg,2.256,,mpananes-wrimes-dole-elaxisto-baros-900g,
@@ -2688,9 +2688,9 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100137855,Bananas (ripe) Dole (min. weight 1Κg),Dole,Μπανάνες,1 kg,kg,2.26,,,
 4100137856,"Bananas (ripe) Dole (min. weight 1,05g)",Dole,Μπανάνες,1.05 kg,kg,2.257,,mpananes-wrimes-dole-elaxisto-baros-105g,
 4100137857,"Bananas (ripe) Dole (min. weight 1,1Κg)",Dole,Μπανάνες,1.1 kg,kg,2.264,,mpananes-wrimes-dole-elaxisto-baros-11kg-1,
-4100137858,Bananas (almost ripe) Chiquita (min. weight 800g),Chiquita,Μπανάνες,0.8 kg,kg,2.337,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-800g-1,
+4100137858,Bananas (almost ripe) Chiquita (min. weight 800g),Chiquita,Μπανάνες,0.8 kg,kg,2.337,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-800g-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-800g-1
 4100137859,Bananas (almost ripe) Chiquita (min. weight 850g),Chiquita,Μπανάνες,0.85 kg,kg,2.2,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-850g-1,
-4100137860,Bananas (almost ripe) Chiquita (min. weight 900g),Chiquita,Μπανάνες,0.9 kg,kg,2.344,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-900g-1,
+4100137860,Bananas (almost ripe) Chiquita (min. weight 900g),Chiquita,Μπανάνες,0.9 kg,kg,2.344,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-900g-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-900g-1
 4100137861,Bananas (ripe) Chiquita (min. weight 800g),Chiquita,Μπανάνες,0.8 kg,kg,2.337,,,
 4100137862,Bananas (ripe) Chiquita (min. weight 850g),Chiquita,Μπανάνες,0.85 kg,kg,2.341,,mpananes-wrimes-chiquita-elaxisto-baros-850g-1,
 4100137863,Bananas (ripe) Chiquita (min. weight 900g),Chiquita,Μπανάνες,0.9 kg,kg,2.344,,mpananes-wrimes-chiquita-elaxisto-baros-900g-1,
@@ -2711,7 +2711,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100137890,"Greek Coffee, Coffee Shop Bravo (300 g)",Bravo,Ελληνικός,0.3 kg,kg,23.833,,kafes-ellhnikos-kafekopteio-bravo-300-g,https://www.e-fresh.gr/en/kafes-ellhnikos-kafekopteio-bravo-300-g
 4100137894,"Greek Coffee, Coffee Shop Bravo (157 g)",Bravo,Ελληνικός,0.157 kg,kg,25.159,,kafes-ellhnikos-kafekopteio-bravo-157-g,https://www.e-fresh.gr/en/kafes-ellhnikos-kafekopteio-bravo-157-g
 4100137901,Imported Giant Mushrooms Pefanis (500 g),Pefanis,Μανιτάρια,0.5 kg,kg,5.04,,manitaria-gigas-eisagwghs-pefanhs-500-g,https://www.e-fresh.gr/en/manitaria-gigas-eisagwghs-pefanhs-500-g
-4100137902,Imported Mushrooms Brown Pefanis (500 g),Pefanis,Μανιτάρια,0.5 kg,kg,5.48,,manitaria-brown-eisagwghs-pefanhs-500-g,
+4100137902,Imported Mushrooms Brown Pefanis (500 g),Pefanis,Μανιτάρια,0.5 kg,kg,5.48,,manitaria-brown-eisagwghs-pefanhs-500-g,https://www.e-fresh.gr/en/manitaria-brown-eisagwghs-pefanhs-500-g
 4100137903,Imported Mushrooms Acaricus Pefanis (250 g),Pefanis,Μανιτάρια,0.25 kg,kg,5.56,,manitaria-leyka-eisagwghs-pefanhs-250-g,
 4100137906,Imported Rasberries (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,28.4,,raspberries-eisagwghs-125g,
 4100137921,"Plant Based Cheese in Slices, Cheddar Flavour, Esti (10 slices) (180g)",Esti,Φυτικά αναπληρώματα,0.18 kg,kg,9.889,,fytiko-tyri-cheddar-esti-180g,https://www.e-fresh.gr/en/fytiko-tyri-cheddar-esti-180g
@@ -2719,9 +2719,9 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100137923,"Plant Based Cheese in Slices, Mozzarella Flavour, Esti (10 slices) (180g)",Esti,Φυτικά αναπληρώματα,0.18 kg,kg,9.889,,fytiko-tyri-mozzarella-se-fetes-esti-180g,https://www.e-fresh.gr/en/fytiko-tyri-mozzarella-se-fetes-esti-180g
 4100137924,"Plant Based Cheese in Block, White, Esti (180g)",Esti,Φυτικά αναπληρώματα,0.18 kg,kg,13.444,,fytiko-leyko-tyri-se-kommati-esti-180g,https://www.e-fresh.gr/en/fytiko-leyko-tyri-se-kommati-esti-180g
 4100137935,"Ketchup 50% Less Sugar & Salt, Heinz (435 g)",Heinz,Κέτσαπ,0.435 kg,kg,9.609,,ketsap-50-ligoterh-zaxarh-alati-heinz-435-g,https://www.e-fresh.gr/en/ketsap-50-ligoterh-zaxarh-alati-heinz-435-g
-4100137950,Bananas (almost ripe) Chiquita (min. weight 950g),Chiquita,Μπανάνες,0.95 kg,kg,2.337,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-950g-1,
-4100137951,Bananas (almost ripe) Chiquita (min. weight 1Kg),Chiquita,Μπανάνες,1 kg,kg,2.34,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-1kg-1,
-4100137952,"Bananas (almost ripe) Chiquita (min. weight 1,05g)",Chiquita,Μπανάνες,1.05 kg,kg,2.343,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-105g,
+4100137950,Bananas (almost ripe) Chiquita (min. weight 950g),Chiquita,Μπανάνες,0.95 kg,kg,2.337,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-950g-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-950g-1
+4100137951,Bananas (almost ripe) Chiquita (min. weight 1Kg),Chiquita,Μπανάνες,1 kg,kg,2.34,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-1kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-1kg-1
+4100137952,"Bananas (almost ripe) Chiquita (min. weight 1,05g)",Chiquita,Μπανάνες,1.05 kg,kg,2.343,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-105g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-105g
 4100137953,"Bananas (ripe) Chiquita (min. weight 1,15Kg)",Chiquita,Μπανάνες,1.15 kg,kg,1.852,,mpananes-wrimes-chiquita-elaxisto-baros-950g-1,
 4100137954,"Bananas (ripe) Chiquita (min. weight 1,1Kg)",Chiquita,Μπανάνες,1.1 kg,kg,1.855,,mpananes-wrimes-chiquita-elaxisto-baros-1kg-1,
 4100137955,Bananas (ripe) Chiquita (min. weight 950g),Chiquita,Μπανάνες,0.95 kg,kg,2.337,,mpananes-wrimes-chiquita-elaxisto-baros-950g-2,
@@ -2734,13 +2734,13 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100138006,"Bananas, organic, (ripe) Chiquita (min. weight 1,05Kg)",Dole,Βιολογικά,1.05 kg,kg,2.086,,mpananes-biologikes-wrimes-dole-elaxisto-baros-105kg-1,
 4100138008,"Bananas, organic, (almost ripe) Chiquita (min. weight 1,05Kg)",Dole,Βιολογικά,1.05 kg,kg,2.086,,mpananes-biologikes-sxedon-wrimes-dole-elaxisto-baros-105kg-1,
 4100138009,"Bananas, organic, (almost ripe) Chiquita (min. weight 1,1Kg)",Dole,Βιολογικά,1 kg,kg,2.09,,mpananes-biologikes-sxedon-wrimes-dole-elaxisto-baros-11kg-1,
-4100138011,"Bananas (almost ripe) Chiquita (min. weight 1,1Κg)",Chiquita,Μπανάνες,1.1 kg,kg,2.336,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-11g,
-4100138012,"Bananas (almost ripe) Dole (min. weight 1,15Κg)",Dole,Μπανάνες,1.15 kg,kg,2.261,,mpananes-sxedon-wrimes-dole-elaxisto-baros-115kg-1,
-4100138013,"Bananas (almost ripe) Dole (min. weight 1,2Κg)",Dole,Μπανάνες,1.2 kg,kg,2.258,,mpananes-sxedon-wrimes-dole-elaxisto-baros-115kg-2,
+4100138011,"Bananas (almost ripe) Chiquita (min. weight 1,1Κg)",Chiquita,Μπανάνες,1.1 kg,kg,2.336,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-11g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-11g
+4100138012,"Bananas (almost ripe) Dole (min. weight 1,15Κg)",Dole,Μπανάνες,1.15 kg,kg,2.261,,mpananes-sxedon-wrimes-dole-elaxisto-baros-115kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-115kg-1
+4100138013,"Bananas (almost ripe) Dole (min. weight 1,2Κg)",Dole,Μπανάνες,1.2 kg,kg,2.258,,mpananes-sxedon-wrimes-dole-elaxisto-baros-115kg-2,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-115kg-2
 4100138014,"Bananas (ripe) Dole (min. weight 1,15Κg)",Dole,Μπανάνες,1.15 kg,kg,1.852,,mpananes-wrimes-dole-elaxisto-baros-115kg-1,
 4100138015,"Bananas (ripe) Dole (min. weight 1,2Κg)",Dole,Μπανάνες,1.2 kg,kg,2.258,,mpananes-wrimes-dole-elaxisto-baros-12kg-1,
-4100138016,"Bananas (almost ripe) Chiquita (min. weight 1,15g)",Chiquita,Μπανάνες,1.15 kg,kg,2.339,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-115g,
-4100138017,"Bananas (almost ripe) Chiquita (min. weight 1,2Κg)",Chiquita,Μπανάνες,1.2 kg,kg,2.342,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-12g,
+4100138016,"Bananas (almost ripe) Chiquita (min. weight 1,15g)",Chiquita,Μπανάνες,1.15 kg,kg,2.339,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-115g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-115g
+4100138017,"Bananas (almost ripe) Chiquita (min. weight 1,2Κg)",Chiquita,Μπανάνες,1.2 kg,kg,2.342,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-12g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-12g
 4100138018,"Bananas (ripe) Chiquita (min. weight 1,2Kg)",Chiquita,Μπανάνες,1.2 kg,kg,1.85,,mpananes-wrimes-chiquita-elaxisto-baros-12kg-1,
 4100138019,"Bananas (ripe) Chiquita (min. weight 1,25Kg)",Chiquita,Μπανάνες,1.25 kg,kg,1.848,,mpananes-wrimes-chiquita-elaxisto-baros-125kg-1,
 4100138026,"Bananas, organic, (almost ripe) Chiquita (min. weight 1,15Kg)",Dole,Βιολογικά,1.15 kg,kg,2.087,,mpananes-biologikes-sxedon-wrimes-dole-elaxisto-baros-115kg-1,
@@ -2769,7 +2769,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100138081,"Μilk Tou Topou Mas, 3.7% fat, Delta (1,5 lt)",Δέλτα,Γάλα και Φυτικά Ροφήματα,1.5 lt,l,1.96,,gala-ypshlhs-thermikhs-epexergasias-toy-topoy-mas-37-lipara-delta-15-lt,https://www.e-fresh.gr/en/gala-ypshlhs-thermikhs-epexergasias-toy-topoy-mas-37-lipara-delta-15-lt
 4100138083,"Organic Μilk Tou Topou Mas, 1.5% fat, Delta (1 lt)",Δέλτα,Γάλα και Φυτικά Ροφήματα,1 lt,l,2.37,,biologiko-gala-ypshlhs-thermikhs-epexergasias-toy-topoy-mas-15-lipara-delta-1-lt,https://www.e-fresh.gr/en/biologiko-gala-ypshlhs-thermikhs-epexergasias-toy-topoy-mas-15-lipara-delta-1-lt
 4100138084,"Organic Μilk Tou Topou Mas, 3,7% fat, Delta (1 lt)",Δέλτα,Γάλα και Φυτικά Ροφήματα,1 lt,l,2.37,,biologiko-gala-ypshlhs-thermikhs-epexergasias-toy-topoy-mas-37-lipara-delta-1-lt,https://www.e-fresh.gr/en/biologiko-gala-ypshlhs-thermikhs-epexergasias-toy-topoy-mas-37-lipara-delta-1-lt
-4100138104,Imported Red Currants Pefanis (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,29.52,,fragkostafyla-eisagwghs-pefanhs-150g,
+4100138104,Imported Red Currants Pefanis (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,29.52,,fragkostafyla-eisagwghs-pefanhs-150g,https://www.e-fresh.gr/en/fragkostafyla-eisagwghs-pefanhs-150g
 4100138106,Organic Bananas (ripe) Dole (min. weight 700g),Dole,Βιολογικά,0.7 kg,kg,2.086,,mpananes-biologikes-wrimes-dole-elaxisto-baros-700g-1,
 4100138108,Organic Bananas (ripe) Dole (min. weight 750g),Dole,Βιολογικά,0.75 kg,kg,2.093,,mpananes-biologikes-wrimes-dole-elaxisto-baros-750g-1,
 4100138109,"Bananas (ripe) Dole (min. weight 1,3Kg)",Dole,Μπανάνες,1.3 kg,kg,1.854,,mpananes-wrimes-dole-elaxisto-baros-13kg-1,
@@ -2784,14 +2784,15 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100138128,Bananas (ripe) Chiquita (min. weight 650g),Chiquita,Μπανάνες,0.65 kg,kg,2.338,,mpananes-wrimes-chiquita-elaxisto-baros-650g,
 4100138129,Bananas (ripe) Chiquita (min. weight 750g),Chiquita,Μπανάνες,0.75 kg,kg,2.333,,mpananes-wrimes-chiquita-elaxisto-baros-750g,
 4100138130,"Bananas (ripe) Chiquita (min. weight 1,4Kg)",Chiquita,Μπανάνες,1.4 kg,kg,1.85,,mpananes-wrimes-chiquita-elaxisto-baros-14kg,
+4100138143,Bananas (almost ripe) Dole (min. weight 750g),Dole,Μπανάνες,0.75 kg,kg,2.253,,mpananes-sxedon-wrimes-dole-elaxisto-baros-750g-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-750g-1
 4100138144,"Bananas (almost ripe) Dole (min. weight 1,35Kg)",Dole,Μπανάνες,1.35 kg,kg,2.259,,mpananes-sxedon-wrimes-dole-elaxisto-baros-135kg-1,
 4100138145,"Bananas (almost ripe) Dole (min. weight 1,45Kg)",Dole,Μπανάνες,1.45 kg,kg,2.262,,mpananes-sxedon-wrimes-dole-elaxisto-baros-145kg-1,
-4100138150,"Bananas (almost ripe) Dole (min. weight 1,25Kg)",Dole,Μπανάνες,1.25 kg,kg,2.256,,mpananes-sxedon-wrimes-dole-elaxisto-baros-125kg-1,
+4100138150,"Bananas (almost ripe) Dole (min. weight 1,25Kg)",Dole,Μπανάνες,1.25 kg,kg,2.256,,mpananes-sxedon-wrimes-dole-elaxisto-baros-125kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-125kg-1
 4100138151,"Bananas (almost ripe) Dole (min. weight 1,3Kg)",Dole,Μπανάνες,1.3 kg,kg,2.262,,mpananes-sxedon-wrimes-dole-elaxisto-baros-13kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-dole-elaxisto-baros-13kg-1
 4100138152,"Bananas (almost ripe) Dole (min. weight 1,4Kg)",Dole,Μπανάνες,1.4 kg,kg,2.257,,mpananes-sxedon-wrimes-dole-elaxisto-baros-14kg-1,
 4100138153,"Bananas (almost ripe) Dole (min. weight 1,5Kg)",Dole,Μπανάνες,1.5 kg,kg,2.26,,mpananes-sxedon-wrimes-dole-elaxisto-baros-15kg-1,
-4100138154,"Bananas (almost ripe) Chiquita (min. weight 1,35Kg)",Chiquita,Μπανάνες,1.35 kg,kg,2.341,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-135kg,
-4100138155,"Bananas (almost ripe) Chiquita (min. weight 1,4Kg)",Chiquita,Μπανάνες,1.4 kg,kg,2.343,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-14kg,
+4100138154,"Bananas (almost ripe) Chiquita (min. weight 1,35Kg)",Chiquita,Μπανάνες,1.35 kg,kg,2.341,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-135kg,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-135kg
+4100138155,"Bananas (almost ripe) Chiquita (min. weight 1,4Kg)",Chiquita,Μπανάνες,1.4 kg,kg,2.343,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-14kg,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-14kg
 4100138160,Organic Bananas (almost ripe) Dole (min. weight 650g),Dole,Βιολογικά,0.65 kg,kg,2.092,,mpananes-biologikes-sxedon-wrimes-dole-elaxisto-baros-650g-1,
 4100138161,Organic Bananas (almost ripe) Dole (min. weight 750g),Dole,Βιολογικά,0.75 kg,kg,2.093,,mpananes-biologikes-sxedon-wrimes-dole-elaxisto-baros-750g-1,
 4100138162,Organic Bananas (almost ripe) Dole (min. weight 1.25Kg),Dole,Βιολογικά,1.25 kg,kg,2.088,,mpananes-biologikes-sxedon-wrimes-dole-elaxisto-baros-125kg-1,
@@ -2800,20 +2801,20 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100138172,"Bananas (almost ripe) Chiquita (min. weight 1,45Kg)",Chiquita,Μπανάνες,1.45 kg,kg,2.338,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-145kg,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-145kg
 4100138173,"Bananas (almost ripe) Chiquita (min. weight 1,5Kg)",Chiquita,Μπανάνες,1.5 kg,kg,2.34,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-15kg,
 4100138174,Organic Bananas (almost ripe) Dole (min. weight 550g),Dole,Βιολογικά,0.55 kg,kg,2.091,,,
-4100138175,Bananas (almost ripe) Chiquita (min. weight 750g),Chiquita,Μπανάνες,0.75 kg,kg,2.333,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-750g,
-4100138176,"Bananas (almost ripe) Chiquita (min. weight 1,25Kg)",Chiquita,Μπανάνες,1.25 kg,kg,2.336,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-125kg-1,
+4100138175,Bananas (almost ripe) Chiquita (min. weight 750g),Chiquita,Μπανάνες,0.75 kg,kg,2.333,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-750g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-750g
+4100138176,"Bananas (almost ripe) Chiquita (min. weight 1,25Kg)",Chiquita,Μπανάνες,1.25 kg,kg,2.336,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-125kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-125kg-1
 4100138178,Bananas (ripe) Chiquita (min. weight 600g),Chiquita,Μπανάνες,0.6 kg,kg,2.333,,,
 4100138187,Argentine Shrimp Pescanova (400gr),Pescanova,Γαρίδες & Όστρακα,0.4 kg,kg,26.2,,gamparh-argentinhs-pescanova-450gr,https://www.e-fresh.gr/en/gamparh-argentinhs-pescanova-450gr
 4100138191,Organic Bananas (almost ripe) Dole (min. weight 600g),Dole,Βιολογικά,0.6 kg,kg,2.083,,mpananes-biologikes-sxedon-wrimes-dole-elaxisto-baros-600g-1,
 4100138192,"Organic Bananas (almost ripe) Dole (min. weight 1,55Kg)",Dole,Βιολογικά,1.55 kg,kg,2.09,,,
 4100138196,"Frozen Pizza,Plant Based, Esti (440g)",Esti,Οικογενειακές Πίτσες,0.44 kg,kg,12.659,,pitsa-katepsygmenh-me-fytika-proionta-esti-440g,https://www.e-fresh.gr/en/pitsa-katepsygmenh-me-fytika-proionta-esti-440g
 4100138200,Bananas (almost ripe) Chiquita (min. weight 700g),Chiquita,Μπανάνες,0.7 kg,kg,2.343,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-700g,
-4100138201,"Bananas (almost ripe) Chiquita (min. weight 1,3Kg)",Chiquita,Μπανάνες,1.3 kg,kg,2.338,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-13kg-1,
+4100138201,"Bananas (almost ripe) Chiquita (min. weight 1,3Kg)",Chiquita,Μπανάνες,1.3 kg,kg,2.338,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-13kg-1,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-13kg-1
 4100138208,"Microwave Pop Corn, Salted, Popbuster (100g)",Popbuster,Ποπ κορν,0.1 kg,kg,8.2,,pop-corn-me-alati-gia-mikrokymata-popbuster-100g,https://www.e-fresh.gr/en/pop-corn-me-alati-gia-mikrokymata-popbuster-100g
 4100138211,"Black Wholegrain Rice, Venere Riso Gallo (500g)",Riso Gallo,Άγριο & Εξωτικό,0.5 kg,kg,9.78,,ryzi-mayro-venere-riso-gallo-500g,https://www.e-fresh.gr/en/ryzi-mayro-venere-riso-gallo-500g
 4100138214,"Messolonghi Salt, Salt Shaker, Special Foods (400g)",Special Foods,Μαγειρικό,0.4 kg,kg,4.425,,alati-mesologgioy-se-alatiera-special-foods-400g,https://www.e-fresh.gr/en/alati-mesologgioy-se-alatiera-special-foods-400g
-4100138224,Bananas (almost ripe) Chiquita (min. weight 650g),Chiquita,Μπανάνες,0.65 kg,kg,2.338,,,
-4100138270,"Strawberries, Greek (min. weight 250 g)",Pefanis,"Φράουλες, Βατόμουρα",0.25 kg,kg,10.2,,fraoyles-ellhnikes-elaxisto-baros-250-g-2,
+4100138224,Bananas (almost ripe) Chiquita (min. weight 650g),Chiquita,Μπανάνες,0.65 kg,kg,2.338,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-650g,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-650g
+4100138270,"Strawberries, Greek (min. weight 250 g)",Pefanis,"Φράουλες, Βατόμουρα",0.25 kg,kg,10.2,,fraoyles-ellhnikes-elaxisto-baros-250-g-2,https://www.e-fresh.gr/en/fraoyles-ellhnikes-elaxisto-baros-250-g-2
 4100138287,"Bananas (ripe) Dole (min. weight 1,5Kg)",Dole,Μπανάνες,1.5 kg,kg,1.853,,mpananes-wrimes-dole-elaxisto-baros-15kg-1,
 4100138291,Organic Bananas (almost ripe) Dole (min. weight 1.5Kg),Dole,Βιολογικά,1.5 kg,kg,2.087,,,
 4100138292,Bananas (almost ripe) Dole (min. weight 1.6Kg),Dole,Μπανάνες,1.6 kg,kg,2.262,,mpananes-sxedon-wrimes-dole-elaxisto-baros-16kg-1,
@@ -2839,7 +2840,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100138416,"Protein Bar with Chocolate, Zemytha, Epiros (5x42g)",Ήπειρος,Μπάρες δημητριακών,0.21 kg,kg,14,,mpara-prwteinhs-me-sokolata-zemytha-hpeiros-2x21g,
 4100138417,"Protein Bar with Apple & Cinnamon, Zemytha, Epiros (5x42g)",Ήπειρος,Μπάρες δημητριακών,0.21 kg,kg,14,,mpara-prwteinhs-me-mhlo-kanella-zemytha-hpeiros-2x21g,https://www.e-fresh.gr/en/mpara-prwteinhs-me-mhlo-kanella-zemytha-hpeiros-2x21g
 4100138454,"Margarine, Light 23% fat, Becel Pro-activ (250 g)",Becel Pro-activ,Μαργαρίνη,0.25 kg,kg,15.84,,margarinh-light-23-lipara-becel-pro-activ-250-g-1,https://www.e-fresh.gr/en/margarinh-light-23-lipara-becel-pro-activ-250-g-1
-4100138486,Imported Blueberries (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,28.4,,blueberries-eisagwghs-125g-2,
+4100138486,Imported Blueberries (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,28.4,,blueberries-eisagwghs-125g-2,https://www.e-fresh.gr/en/blueberries-eisagwghs-125g-2
 4100138487,Imported Blackberries Pefanis (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,28.4,,blackberries-eisagwghs-pefanhs-125g,
 4100138491,"Oat Drink, Olympos (1lt)",OLYMPOS,Φυτικά ροφήματα,1 lt,l,3.28,,rofhma-brwmhs-olympos-10lt,https://www.e-fresh.gr/en/rofhma-brwmhs-olympos-10lt
 4100138492,"Oat Hazelnut Drink, Olympos (1lt)",OLYMPOS,Φυτικά ροφήματα,1 lt,l,3.1,,rofhma-brwmhs-foyntoykioy-olympos-10lt,https://www.e-fresh.gr/en/rofhma-brwmhs-foyntoykioy-olympos-10lt
@@ -2872,7 +2873,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100138775,"Rigatoni, Whole Grain with Carob, Melissa (400g)",Melissa,Πένες & ριγκατόνι,0.4 kg,kg,3.875,,rigkatoni-olikhs-aleshs-me-xaroypi-melissa-400g,https://www.e-fresh.gr/en/rigkatoni-olikhs-aleshs-me-xaroypi-melissa-400g
 4100138777,"Spaghetti with Carrot, Melissa (400g)",Melissa,Σπαγγέτι & άλλα Μακαρόνια,0.4 kg,kg,3.275,,spaggeti-me-karoto-melissa-400g,https://www.e-fresh.gr/en/spaggeti-me-karoto-melissa-400g
 4100138779,"Spaghetti with Spinach, Melissa (400g)",Melissa,Σπαγγέτι & άλλα Μακαρόνια,0.4 kg,kg,3.275,,spaggeti-me-spanaki-melissa-400g,https://www.e-fresh.gr/en/spaggeti-me-spanaki-melissa-400g
-4100138790,Greek Rasberries (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,28.4,,rasberries-ellhnika-125g,
+4100138790,Greek Rasberries (125g),Pefanis,"Φράουλες, Βατόμουρα",0.125 pcs,piece,28.4,,rasberries-ellhnika-125g,https://www.e-fresh.gr/en/rasberries-ellhnika-125g
 4100138814,Organic Snitzel beef Evviotopoi (minimum weight 500g),Ευβιότοποι,Χοιρινό Κρέας,0.5 kg,kg,29.3,,biologiko-snitsel-boeio-eybiotopoi-elaxisto-baros-500g,https://www.e-fresh.gr/en/biologiko-snitsel-boeio-eybiotopoi-elaxisto-baros-500g
 4100138823,Tomato Sauce for Pasta Omospondia (520g),Ομοσπονδία,Παντοπωλείο,0.52 kg,kg,4.096,,saltsa-tomatas-gia-zymarika-omospondia-520g,https://www.e-fresh.gr/en/saltsa-tomatas-gia-zymarika-omospondia-520g
 4100138826,"Capricciosa Salad, Freskoulis (335g)",Φρεσκούλης,Έτοιμες Σαλάτες,0.335 kg,kg,9.552,,salata-kapritsioza-freskoylhs-335g,https://www.e-fresh.gr/en/salata-kapritsioza-freskoylhs-335g
@@ -2891,7 +2892,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100139006,"Mountain Honey, Malotira & Thyme, Meligyris (400g)",Meligyris,Μέλι,0.4 kg,kg,16.525,,meli-tsai-toy-boynoy-malothra-meligyrhs-400g,https://www.e-fresh.gr/en/meli-tsai-toy-boynoy-malothra-meligyrhs-400g
 4100139008,"Mountain Honey, Oak & Chestnut, Meligyris (400g)",Meligyris,Μέλι,0.4 kg,kg,16.525,,meli-apo-ta-ellhnika-dash-me-belanidies-kastanies-meligyrhs-400g,https://www.e-fresh.gr/en/meli-apo-ta-ellhnika-dash-me-belanidies-kastanies-meligyrhs-400g
 4100139009,"Greek Honey with Lemon & Orange Blossom, Meligyris (500g)",Meligyris,Μέλι,0.5 kg,kg,16.5,,meli-ellhniko-me-anthh-lemonias-portokalias-meligyrhs-500g,
-4100139010,"Honey Pine Thyme, Meligyris (500g)",Meligyris,Μέλι,0.5 kg,kg,16.5,,meli-peykothymaro-meligyrhs-500g,
+4100139010,"Honey Pine Thyme, Meligyris (500g)",Meligyris,Μέλι,0.5 kg,kg,16.5,,meli-peykothymaro-meligyrhs-500g,https://www.e-fresh.gr/en/meli-peykothymaro-meligyrhs-500g
 4100139035,Organic Bananas (ripe) Dole (min. weight 600g),Dole,Βιολογικά,0.6 kg,kg,2.083,,mpananes-biologikes-wrimes-dole-elaxisto-baros-600g-1,
 4100139040,"Tortillas, Whole Wheat with Flaxseed, Alfra (370g)",Alfa,Τορτίγες & Τάκος,0.37 kg,kg,6.432,,pita-tortigia-olikhs-aleshs-me-linarosporo-alfa-370g,https://www.e-fresh.gr/en/pita-tortigia-olikhs-aleshs-me-linarosporo-alfa-370g
 4100139057,"Miranda Biscuits 30% Less Sugar, Papadopoulou (6x30g)",Παπαδοπούλου,Κλασικά,0.18 kg,kg,9.444,,mpiskota-miranta-30-ligoterh-zaxarh-papadopoyloy-6x30g,https://www.e-fresh.gr/en/mpiskota-miranta-30-ligoterh-zaxarh-papadopoyloy-6x30g
@@ -2944,7 +2945,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100139458,Organic Spare Ribs Evviotopoi (minimum weight 1 kg),Ευβιότοποι,Χοιρινό Κρέας,1 kg,kg,11.9,,biologika-spare-ribs-eybiotopoi-elaxisto-baros-1-kg,
 4100139468,"Organic Spare Ribs Evviotopoi (minimum weight 1,1 kg)",Ευβιότοποι,Χοιρινό Κρέας,1.1 kg,kg,11.9,,biologika-spare-ribs-eybiotopoi-elaxisto-baros-11-kg,
 4100139482,"Organic Tea, Earl Grey, Clipper (20pcs)",Clipper,Μαύρο,20 pcs,piece,0.175,,biologiko-tsai-earl-grey-clipper-20fak-1,https://www.e-fresh.gr/en/biologiko-tsai-earl-grey-clipper-20fak-1
-4100139485,Bananas (almost ripe) Chiquita (min. weight 1.55Kg),Chiquita,Μπανάνες,1.55 kg,kg,2.342,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-155kg,
+4100139485,Bananas (almost ripe) Chiquita (min. weight 1.55Kg),Chiquita,Μπανάνες,1.55 kg,kg,2.342,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-155kg,https://www.e-fresh.gr/en/mpananes-sxedon-wrimes-chiquita-elaxisto-baros-155kg
 4100139486,Bananas (almost ripe) Chiquita (min. weight 1.6Kg),Chiquita,Μπανάνες,1.6 kg,kg,2.337,,mpananes-sxedon-wrimes-chiquita-elaxisto-baros-16kg,
 4100139490,"Espresso capsules for Iperespresso machine, Classico, Illy (18 pcs)",Illy,Κάψουλες,18 pcs,piece,0.636,,kapsoyles-espresso-classico-gia-mhxanh-iperespresso-illy-18-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-classico-gia-mhxanh-iperespresso-illy-18-tem
 4100139491,"Espresso capsules for Iperespresso machine, Intenso, Illy (18 pcs)",Illy,Κάψουλες,18 pcs,piece,0.639,,kapsoyles-espresso-intenso-gia-mhxanh-iperespresso-illy-18-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-intenso-gia-mhxanh-iperespresso-illy-18-tem
@@ -3217,7 +3218,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100141343,Organic Salad Mix Sfizioso Bonduelle (150 g),Bonduelle,Έτοιμες Σαλάτες,0.15 kg,kg,25.333,,salata-biologikh-mix-sfizioso-bonduelle-150-g,https://www.e-fresh.gr/en/salata-biologikh-mix-sfizioso-bonduelle-150-g
 4100141363,Arta Chicken Leg Fillet (minimum weight 500g),Arta,Φιλέτο Μπούτι,0.5 kg,kg,7.8,,fileto-mpoyti-kotopoyla-artas-elaxisto-baros-500g,https://www.e-fresh.gr/en/fileto-mpoyti-kotopoyla-artas-elaxisto-baros-500g
 4100141364,Arta Chicken Leg Fillet (minimum weight 600g),Arta,Φιλέτο Μπούτι,0.6 kg,kg,7.8,,fileto-mpoyti-kotopoyla-artas-elaxisto-baros-600g,
-4100141375,Fresh Arta Chicken Wing (minimum weight 700g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.7 kg,kg,3.157,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-700g,
+4100141374,Fresh Arta Chicken Wing (minimum weight 600g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.6 kg,kg,3.167,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-600g,https://www.e-fresh.gr/en/fteroyga-nwph-kotopoyla-artas-elaxisto-baros-600g
+4100141375,Fresh Arta Chicken Wing (minimum weight 700g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.7 kg,kg,3.157,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-700g,https://www.e-fresh.gr/en/fteroyga-nwph-kotopoyla-artas-elaxisto-baros-700g
 4100141376,Fresh Arta Chicken Wing (minimum weight 800g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.8 kg,kg,3.162,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-800g,
 4100141377,Fresh Arta Chicken Wing (minimum weight 900g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.9 kg,kg,3.156,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-900g,
 4100141380,Chicken Leg Arta Chickens (minimum weight 700g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.7 kg,kg,6.4,,kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-700g,
@@ -3281,8 +3283,9 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100141672,Chocolate filles with peanut butter with Reese's (42g),Reese's,Γάλακτος,0.042 kg,kg,29.524,,,
 4100141691,"Whole Chicken Arta Chickens (minimum weight 1,2kg)",Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,1.2 kg,kg,4.367,,,
 4100141695,Whole Chicken Arta Chickens (minimum weight 1.5kg),Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,1.5 kg,kg,4.367,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-15kg,
+4100141697,Whole Chicken Arta Chickens (minimum weight 1.6kg),Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,1.6 kg,kg,4.369,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-16kg,https://www.e-fresh.gr/en/kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-16kg
 4100141698,Whole Chicken Arta Chickens (minimum weight 1.7kg),Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,1.7 kg,kg,4.371,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-17kg,
-4100141699,Whole Chicken Arta Chickens (minimum weight 1.8kg),Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,1.8 kg,kg,4.372,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-18kg,
+4100141699,Whole Chicken Arta Chickens (minimum weight 1.8kg),Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,1.8 kg,kg,4.372,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-18kg,https://www.e-fresh.gr/en/kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-18kg
 4100141700,Whole Chicken Arta Chickens (minimum weight 1.9lg),Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,1.9 kg,kg,4.368,,,
 4100141701,Whole Chicken Arta Chickens (minimum weight 2kg),Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,2 kg,kg,4.37,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-2kg,
 4100141736,Stuffed Arta Chicken Roll (minimum weight 1.3kg),Arta,"Ρολά, μπιφτέκια & άλλα έτοιμα γεύματα",1.3 kg,kg,10.8,,,
@@ -3630,6 +3633,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100143524,Italian Pasta Macaroni Marks & Spencer (500g),Marks & Spencer,Βίδες & φιογκάκια,0.5 kg,kg,2.58,,italika-zymarika-macaroni-marks-spencer-500g,https://www.e-fresh.gr/en/italika-zymarika-macaroni-marks-spencer-500g
 4100143529,Fresh Legs Chicken Artas (minimum weight 1kg),Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,1 kg,kg,4.26,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-1kg,
 4100143530,Breast Fillet Artas Chicken (minimum weight 1kg),Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,1 kg,kg,8.1,,fileto-sththos-kotopoyla-artas-elaxisto-baros-1kg,
+4100143533,Chicken Legs Αrtas Chicken (minimum weight 500g),Arta,Φιλέτο Μπούτι,0.5 kg,kg,4.26,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-500g,https://www.e-fresh.gr/en/mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-500g
 4100143534,Chicken Breast Fillet Artas Chicken (minimum weight 500g),Arta,Φιλέτο Μπούτι,0.5 kg,kg,8.1,,,
 4100143540,Paxamas Karamolegos barley (400 g),Καραμολέγκος,Παξιμάδια,0.4 kg,kg,7.425,,paxamas-krithinos-diplofoyrnistos-karamolegkos-400-g,https://www.e-fresh.gr/en/paxamas-krithinos-diplofoyrnistos-karamolegkos-400-g
 4100143545,Seedless Raspberry Jam Marks & Spencer (340g),Marks & Spencer,Βατόμουρο & Βύσσινο,0.34 kg,kg,11.735,,marmelada-batomoyrwn-xwris-koykoytsia-marks-spencer-340g,https://www.e-fresh.gr/en/marmelada-batomoyrwn-xwris-koykoytsia-marks-spencer-340g
@@ -3641,7 +3645,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100143564,Teriyaki Sauce Marks & Spencer (305g),Marks & Spencer,Άπω Ανατολής,0.305 kg,kg,10.787,,saltsa-teriyaki-marks-spencer-305g,https://www.e-fresh.gr/en/saltsa-teriyaki-marks-spencer-305g
 4100143565,Margherita Pizza Sauce Marks & Spencer (280g),Marks & Spencer,Για ζυμαρικά,0.28 kg,kg,10.321,,saltsa-gia-pitsa-margarita-marks-spencer-280g,https://www.e-fresh.gr/en/saltsa-gia-pitsa-margarita-marks-spencer-280g
 4100143566,Artas Chicken Breast Fillet (minimum weight 700g),Arta,Φιλέτο Μπούτι,0.7 kg,kg,8.1,,fileto-sththos-kotopoyla-artas-elaxisto-baros-700g,https://www.e-fresh.gr/en/fileto-sththos-kotopoyla-artas-elaxisto-baros-700g
-4100143567,Artas Chicken Breast Fillet (minimum weight 800g),Arta,Φιλέτο Μπούτι,0.8 kg,kg,8.1,,fileto-sththos-kotopoyla-artas-elaxisto-baros-800g,
+4100143567,Artas Chicken Breast Fillet (minimum weight 800g),Arta,Φιλέτο Μπούτι,0.8 kg,kg,8.1,,fileto-sththos-kotopoyla-artas-elaxisto-baros-800g,https://www.e-fresh.gr/en/fileto-sththos-kotopoyla-artas-elaxisto-baros-800g
 4100143568,Artas Chicken Breast Fillet (minimum weight 700g),Arta,Φιλέτο Μπούτι,0.9 kg,kg,8.1,,fileto-sththos-kotopoyla-artas-elaxisto-baros-900g,
 4100143569,Artas Fresh Chicken Legs (minimum weight 700g),Arta,Φιλέτο Μπούτι,0.7 kg,kg,4.257,,,
 4100143570,Artas Fresh Chicken Legs (minimum weight 800g),Arta,Φιλέτο Μπούτι,0.8 kg,kg,4.263,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-800g,
@@ -3669,18 +3673,19 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100143724,Καφές Espresso σε Sticks AZERA Nescafe (12x3.5 g),Nescafe,"Espesso, Cappuccino & Γεύσεις",0.05 kg,kg,75.6,,kafes-espresso-se-sticks-azera-nescafe-12x35-g,https://www.e-fresh.gr/en/kafes-espresso-se-sticks-azera-nescafe-12x35-g
 4100143729,Arta Chicken Leg Fillet (minimum weight 550g),Arta,Φιλέτο Μπούτι,0.55 kg,kg,7.8,,fileto-mpoyti-kotopoyla-artas-elaxisto-baros-550g,https://www.e-fresh.gr/en/fileto-mpoyti-kotopoyla-artas-elaxisto-baros-550g
 4100143730,Arta Chicken Leg Fillet (minimum weight 650g),Arta,Φιλέτο Μπούτι,0.65 kg,kg,7.8,,fileto-mpoyti-kotopoyla-artas-elaxisto-baros-650g,https://www.e-fresh.gr/en/fileto-mpoyti-kotopoyla-artas-elaxisto-baros-650g
-4100143735,Chicken Breast Fillet Artas Chicken (minimum weight 600g),Arta,Φιλέτο Μπούτι,0.6 kg,kg,8.1,,fileto-sththos-kotopoyla-artas-elaxisto-baros-600g,
+4100143735,Chicken Breast Fillet Artas Chicken (minimum weight 600g),Arta,Φιλέτο Μπούτι,0.6 kg,kg,8.1,,fileto-sththos-kotopoyla-artas-elaxisto-baros-600g,https://www.e-fresh.gr/en/fileto-sththos-kotopoyla-artas-elaxisto-baros-600g
 4100143741,Artas Chicken Breast Fillet (minimum weight 650g),Arta,Φιλέτο Μπούτι,0.65 kg,kg,8.092,,fileto-sththos-kotopoyla-artas-elaxisto-baros-650g,
 4100143743,Artas Chicken Breast Fillet (minimum weight 750g),Arta,Φιλέτο Μπούτι,0.75 kg,kg,8.093,,fileto-sththos-kotopoyla-artas-elaxisto-baros-750g,https://www.e-fresh.gr/en/fileto-sththos-kotopoyla-artas-elaxisto-baros-750g
 4100143744,Chicken Breast Fillet Artas Chicken (minimum weight 550g),Arta,Φιλέτο Μπούτι,0.55 kg,kg,8.109,,fileto-sththos-kotopoyla-artas-elaxisto-baros-550g,https://www.e-fresh.gr/en/fileto-sththos-kotopoyla-artas-elaxisto-baros-550g
-4100143753,Chicken Leg Arta Chickens (minimum weight 650g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.65 kg,kg,6.4,,kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-650g,
-4100143754,Chicken Leg Arta Chickens (minimum weight 750g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.75 kg,kg,6.4,,kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-750g,
+4100143753,Chicken Leg Arta Chickens (minimum weight 650g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.65 kg,kg,6.4,,kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-650g,https://www.e-fresh.gr/en/kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-650g
+4100143754,Chicken Leg Arta Chickens (minimum weight 750g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.75 kg,kg,6.4,,kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-750g,https://www.e-fresh.gr/en/kopanaki-nwpo-kotopoyla-artas-elaxisto-baros-750g
 4100143756,Fresh Arta Chicken Wing (minimum weight 700g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.75 kg,kg,3.16,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-750g,
 4100143762,"Danvita beetroot croutons, Elgen (130g)",Elgen,Φρυγανιές,0.13 kg,kg,16.077,,kritsinia-pantzari-danvita-130g,https://www.e-fresh.gr/en/kritsinia-pantzari-danvita-130g
 4100143763,"Cracker Cheese, Elgen (130g)",Elgen,Φρυγανιές,0.13 kg,kg,16.077,,kritsinia-tyri-danvita-130g,https://www.e-fresh.gr/en/kritsinia-tyri-danvita-130g
 4100143770,Corn Wafers with Ham Flavor Crisp Corn Elgen (130g),Elgen,Γκοφρέτες καλαμποκιού,0.13 kg,kg,18.462,,ryzogkofretes-me-geysh-zampon-crisp-corn-130g,https://www.e-fresh.gr/en/ryzogkofretes-me-geysh-zampon-crisp-corn-130g
 4100143774,Spiced Arta Chicken Wing (minimum weight 750g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.75 kg,kg,4.707,,fteroyga-nwph-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-750g,https://www.e-fresh.gr/en/fteroyga-nwph-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-750g
-4100143777,Artas Fresh Chicken Legs (minimum weight 650g),Arta,Φιλέτο Μπούτι,0.65 kg,kg,4.262,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-650g,
+4100143776,Artas Fresh Chicken Legs (minimum weight 550g),Arta,Φιλέτο Μπούτι,0.55 kg,kg,4.255,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-550g,https://www.e-fresh.gr/en/mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-550g
+4100143777,Artas Fresh Chicken Legs (minimum weight 650g),Arta,Φιλέτο Μπούτι,0.65 kg,kg,4.262,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-650g,https://www.e-fresh.gr/en/mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-650g
 4100143778,Artas Fresh Chicken Legs (minimum weight 750g),Arta,Φιλέτο Μπούτι,0.75 kg,kg,4.253,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-750g,
 4100143779,Artas Fresh Chicken Legs (minimum weight 850g),Arta,Φιλέτο Μπούτι,0.85 kg,kg,4.259,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-850g,
 4100143780,Fried Chicken Arta's Chicken (minimum weight 650g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.65 kg,kg,6.477,,thgania-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-650g,
@@ -3689,7 +3694,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100143785,Τυροκαυτερή Χτυπητή ΒΕΜ (400g),Βεμ,Σαλάτες & Αλοιφές,0.4 kg,kg,11.15,,tyrokayterh-xtyphth-bem-400g,
 4100143786,Φάρμα ΒΕΜ (400g),Βεμ,Σαλάτες & Αλοιφές,0.45 kg,kg,9.289,,farma-bem-400g,https://www.e-fresh.gr/en/farma-bem-400g
 4100143788,"Strained Goat Yoghurt, Evol (200 g)",Εβόλ,Στραγγιστό,0.2 kg,kg,9.5,,giaoyrti-katsikisio-straggisto-ebol-200-g,https://www.e-fresh.gr/en/giaoyrti-katsikisio-straggisto-ebol-200-g
-4100143789,Fresh Chicken Wing Artas Chicken (minimum weight 650g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.65 kg,kg,3.154,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-650g,
+4100143789,Fresh Chicken Wing Artas Chicken (minimum weight 650g),Arta,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,0.65 kg,kg,3.154,,fteroyga-nwph-kotopoyla-artas-elaxisto-baros-650g,https://www.e-fresh.gr/en/fteroyga-nwph-kotopoyla-artas-elaxisto-baros-650g
 4100143790,Fresh Chicken Legs Artas Chicken (minimum weight 900g),Arta,Φιλέτο Μπούτι,0.9 kg,kg,4.256,,mpoyti-nwpo-kotopoyla-artas-elaxisto-baros-900g,
 4100143845,"Fussili pasta Tricolore, Misko (500g)",Misko,Βίδες & φιογκάκια,0.5 kg,kg,4.96,,tribelaki-trikolore-misko-500g,https://www.e-fresh.gr/en/tribelaki-trikolore-misko-500g
 4100143846,"Penne Rigate Tricolore, Misko (500 g)",Misko,Πένες & ριγκατόνι,0.5 kg,kg,4.96,,penne-rigkate-trikolore-misko-500g,https://www.e-fresh.gr/en/penne-rigkate-trikolore-misko-500g
@@ -4024,15 +4029,15 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100144999,Granola Brownie &Cherry Go On Protein (300g),Go On,Δημητριακά,0.3 kg,kg,18.733,,granola-brownie-cherry-go-on-protein-300g,https://www.e-fresh.gr/en/granola-brownie-cherry-go-on-protein-300g
 4100145015,Organic Snitzel pork Evviotopoi (minimum weight 750g),Ευβιότοποι,Χοιρινό Κρέας,0.75 kg,kg,19.493,,,
 4100145017,Fried Spiced Chicken Arta's Chicken (minimum weight 950g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.95 kg,kg,6.484,,thgania-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-950g,
-4100145027,Artas Chicken Breast Fillet (minimum weight 950g),Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.95 kg,kg,8.095,,fileto-sththos-kotopoyla-artas-elaxisto-baros-950g,
-4100145028,Artas Chicken Breast Fillet (minimum weight 850g),Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.85 kg,kg,8.094,,fileto-sththos-kotopoyla-artas-elaxisto-baros-850g,
+4100145027,Artas Chicken Breast Fillet (minimum weight 950g),Arta,Φιλέτο Μπούτι,0.95 kg,kg,8.095,,fileto-sththos-kotopoyla-artas-elaxisto-baros-950g,https://www.e-fresh.gr/en/fileto-sththos-kotopoyla-artas-elaxisto-baros-950g
+4100145028,Artas Chicken Breast Fillet (minimum weight 850g),Arta,Φιλέτο Μπούτι,0.85 kg,kg,8.094,,fileto-sththos-kotopoyla-artas-elaxisto-baros-850g,https://www.e-fresh.gr/en/fileto-sththos-kotopoyla-artas-elaxisto-baros-850g
 4100145029,Smoked Turkey in slices & NOYNOY gouda cheese in slices Yfantis (280g),Υφαντής,Γαλοπούλα & Κοτόπουλο,0.28 kg,kg,17.75,,fileto-galopoylas-kapnisto-tyri-noynoy-gouda-light-ifantis-280g,https://www.e-fresh.gr/en/fileto-galopoylas-kapnisto-tyri-noynoy-gouda-light-ifantis-280g
 4100145030,Smoked Turkey & Milner Cheese Ifantis (280g),Υφαντής,Γαλοπούλα & Κοτόπουλο,0.28 kg,kg,17.75,,galopoyla-kapnisth-tyri-milner-ifantis-280g,https://www.e-fresh.gr/en/galopoyla-kapnisth-tyri-milner-ifantis-280g
 4100145031,Sliced Cooked Parizer & cheese NOYNOY Gouda Ifantis (280 g),Υφαντής,Πάριζα,0.28 kg,kg,14.036,,pariza-brasth-tyri-noynoy-gouda-ifantis-280-g,https://www.e-fresh.gr/en/pariza-brasth-tyri-noynoy-gouda-ifantis-280-g
 4100145032,Smoked Turkey in slices & NOYNOY gouda cheese in slices Yfantis (280g),Υφαντής,Γαλοπούλα & Κοτόπουλο,0.28 kg,kg,17.75,,fileto-galopoylas-kapnisto-tyri-noynoy-gouda-ifantis-280g,https://www.e-fresh.gr/en/fileto-galopoylas-kapnisto-tyri-noynoy-gouda-ifantis-280g
 4100145035,Βread with wholemeal flour Fournismata Vosinakis (500g),Βοσινάκη,Ψωμί σε φέτες,0.5 kg,kg,3.44,,pswmi-se-fetes-prozymenio-me-aleyri-olikhs-aleshs-bosinakh-foyrnismata-500g,
 4100145045,"Lemons, Organic, Greek (min. weight 1.1Kg)",Bio Plus,Λεμόνια & Λάιμ,1.1 kg,kg,2.9,,lemonia-biologika-ellhnika-elaxisto-baros-11kg-1,
-4100145046,Leg Fillet Arta Chicken (minimum weight 450g),Arta,Φιλέτο Μπούτι,0.45 kg,kg,7.8,,fileto-mpoyti-kotopoyla-artas-elaxisto-baros-450g,
+4100145046,Leg Fillet Arta Chicken (minimum weight 450g),Arta,Φιλέτο Μπούτι,0.45 kg,kg,7.8,,fileto-mpoyti-kotopoyla-artas-elaxisto-baros-450g,https://www.e-fresh.gr/en/fileto-mpoyti-kotopoyla-artas-elaxisto-baros-450g
 4100145055,Organic Greek Santa Maria Pears (minimum weight 1.05Kg),Bio Plus,Βιολογικά,1.05 kg,kg,4,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-105kg,
 4100145057,Steamed Vegetables with Chickpeas and Quinoa Agrokipos Halvatzi (220 g),Αγρόκηπος Χαλβατζή,Έτοιμες Σαλάτες,0.22 kg,kg,15.364,,,
 4100145058,Peppa Pig Honey Rings Nutri Valley (375g),Nutri Valley,Παιδικά,0.375 kg,kg,7.147,,dhmhtriaka-peppa-pig-honey-rings-nutri-valley-375g,https://www.e-fresh.gr/en/dhmhtriaka-peppa-pig-honey-rings-nutri-valley-375g
@@ -4782,8 +4787,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100147609,Leg Turkey Nitsiakos (1050Kg),Νιτσιάκος,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,1.05 kg,kg,5.324,,,
 4100147611,Leg Turkey Nitsiakos (minimum wage 1Kg),Νιτσιάκος,Μπούτι Κοτόπουλου & Άλλων Πουλερικών,1 kg,kg,5.32,,mpoyti-galopoylas-nwpo-mo-nitsiakos-elaxisto-baros-1kg,
 4100147612,Kellogg's Cereal Extra with Dried Fruit & Nuts (400g),Kellogg's,Βρώμη,0.4 kg,kg,13.425,,dhmhtriaka-extra-me-apoxhramena-froyta-xhroys-karpoys-kelloggs-400g,https://www.e-fresh.gr/en/dhmhtriaka-extra-me-apoxhramena-froyta-xhroys-karpoys-kelloggs-400g
-4100147616,"Chicken Whole Arta Chickens (minimum weight 1,55kg)",Arta,Ολόκληρα Κοτόπουλα & Πουλερικά,1.55 kg,kg,4.368,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-155kg,
-4100147619,Fried Spiced Chicken Arta's Chicken (minimum weight 850g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.85 kg,kg,6.482,,thgania-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-0850kg-1,
+4100147616,"Chicken Whole Arta Chickens (minimum weight 1,55kg)",Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,1.55 kg,kg,4.368,,kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-155kg,https://www.e-fresh.gr/en/kotopoylo-oloklhro-nwpo-kotopoyla-artas-elaxisto-baros-155kg
+4100147619,Fried Spiced Chicken Arta's Chicken (minimum weight 850g),Arta BBQ,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.85 kg,kg,6.482,,thgania-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-0850kg-1,https://www.e-fresh.gr/en/thgania-mpaxarwmenh-kotopoyla-artas-elaxisto-baros-0850kg-1
 4100147620,Imported Ready to Eat Mangoes (2 pcs),Menelaos Fresh,"Ανανάς, Αβοκάντο, Εξωτικά φρούτα",2 pcs,piece,2.225,,mangko-ready-to-eat-eisagwghs-2-tem,https://www.e-fresh.gr/en/mangko-ready-to-eat-eisagwghs-2-tem
 4100147622,Pre-boiled Imported beets (500g),Menelaos Fresh,"Χόρτα, Παντζάρια, Σπανάκι",0.5 kg,kg,2.2,,pantzaria-probrasmena-lithoyanias-500g,https://www.e-fresh.gr/en/pantzaria-probrasmena-lithoyanias-500g
 4100147629,Greek Organic Carrots (700g),Menelaos Fresh,"Καρότα, Τζίντζερ, Ραπανάκια",0.7 kg,kg,2.686,,karota-ellhnika-biologika-700g,https://www.e-fresh.gr/en/karota-ellhnika-biologika-700g
@@ -5551,7 +5556,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100149996,"Chips, Ketchup, Ruffles (120g)",Ruffles,Πατατάκια,0.12 kg,kg,16.25,,kymatista-patatakia-ketsap-ruffles-120g,https://www.e-fresh.gr/en/kymatista-patatakia-ketsap-ruffles-120g
 4100149997,Lay's Oregano Chips (140g),Lay's,Πατατάκια,0.14 kg,kg,13.929,,patatakia-riganh-lays-140g,https://www.e-fresh.gr/en/patatakia-riganh-lays-140g
 4100149998,Chips Salt Lay's (70g),Lay's,Πατατάκια,0.07 kg,kg,14.143,,patatakia-alati-lays-70g,https://www.e-fresh.gr/en/patatakia-alati-lays-70g
-4100150001,"Stevia Sweetener, Canderel (120 tablets)",Canderel,Υποκατάστατο ζάχαρης,120 pcs,piece,0.042,,glykantiko-apo-to-fyto-stevia-canderel-120-tampletes,
+4100150001,"Stevia Sweetener, Canderel (120 tablets)",Canderel,Υποκατάστατο ζάχαρης,120 pcs,piece,0.042,,glykantiko-apo-to-fyto-stevia-canderel-120-tampletes,https://www.e-fresh.gr/en/glykantiko-apo-to-fyto-stevia-canderel-120-tampletes
 4100150002,Frozen Yogurt Hazelnut Kri Kri (450 ml),Κρι Κρι,Κύπελα,0.45 lt,l,14.6,,frozen-yogurt-hazelnut-kri-kri-450-ml,https://www.e-fresh.gr/en/frozen-yogurt-hazelnut-kri-kri-450-ml
 4100150003,Grilled Chicken Fillet & Milner Cheese Ifantis (280g),Υφαντής,Γαλοπούλα & Κοτόπουλο,0.28 kg,kg,14.107,,fileto-kotopoylo-pshto-tyri-milner-ifantis-280g,https://www.e-fresh.gr/en/fileto-kotopoylo-pshto-tyri-milner-ifantis-280g
 4100150005,"Oat flakes,Protein Nuts and Seeds, Millhouse (500g)",Millhouse,Βρώμη,0.5 kg,kg,4.46,,,
@@ -7406,7 +7411,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200015100,"Beer botle, 7 Beaufort, Nisos (330 ml)",Νήσος,Μπύρες Lager,0.33 lt,l,8.818,,mpyra-fialh-7-mpofor-nhsos-330-ml,https://www.e-fresh.gr/en/mpyra-fialh-7-mpofor-nhsos-330-ml
 4200015110,Ready To Drink Cocktail Espresso Martini Coppa (700 ml),Coppa,Κοκτέιλ - Ready To Mix,0.7 lt,l,28.3,,etoimo-cocktail-espresso-martini-coppa-700-ml,https://www.e-fresh.gr/en/etoimo-cocktail-espresso-martini-coppa-700-ml
 4200015117,"Organic Beer bottle, Nisos (330 ml)",Νήσος,Μπύρες Lager,0.33 lt,l,7.727,,biologikh-mpyra-fialh-all-day-nhsos-500-ml,https://www.e-fresh.gr/en/biologikh-mpyra-fialh-all-day-nhsos-500-ml
-4200015118,"Champagne, Veuve Clicquot Rose (750 ml)",Veuve,Fine Drinking,0.75 lt,l,102.4,,sampania-veuve-clicquot-rose-750-ml,https://www.e-fresh.gr/en/sampania-veuve-clicquot-rose-750-ml
+4200015118,"Champagne, Veuve Clicquot Rose (750 ml)",Veuve,Σαμπάνιες,0.75 lt,l,102.4,,sampania-veuve-clicquot-rose-750-ml,https://www.e-fresh.gr/en/sampania-veuve-clicquot-rose-750-ml
 4200015122,"Orangeade, can, Schweppes (6x330 ml)",Schweppes,Με γλυκαντικές ουσίες,1.98 lt,l,2.758,,portokalada-koyti-schweppes-6x330-ml,https://www.e-fresh.gr/en/portokalada-koyti-schweppes-6x330-ml
 4200015123,"Lemonade, can, Schweppes (6x330 ml)",Schweppes,Με γλυκαντικές ουσίες,1.32 lt,l,4.129,,lemonada-koyti-schweppes-6x330-ml,https://www.e-fresh.gr/en/lemonada-koyti-schweppes-6x330-ml
 4200015124,"Pink grapefruit soda, can, Schweppes (6x330 ml)",Schweppes,Με ζάχαρη,1.98 lt,l,2.758,,anapsyktiko-me-geysh-pink-grapefruit-schweppes-6x330-ml,https://www.e-fresh.gr/en/anapsyktiko-me-geysh-pink-grapefruit-schweppes-6x330-ml
