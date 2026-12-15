@@ -6432,6 +6432,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 746624,ΜΕΒΓΑΛ ΚΕΦΙΡ ΚΑΤΣΙΚΙΣΙΟ 200ML,ΜΕΒΓΑΛ,200ml,galaxias,5201083347531,ΜΕΒΓΑΛ ΚΑΤΣΙΚΙΣΙΟ ΚΕΦΙΡ ΦΙΑΛΗ 200ML.,,,0.53,ok
 746624,ΜΕΒΓΑΛ ΚΕΦΙΡ ΚΑΤΣΙΚΙΣΙΟ 200ML,ΜΕΒΓΑΛ,200ml,mymarket,114411,Μεβγάλ Κεφίρ Κατσικίσιο 200ml,Μεβγάλ,,1.0,ok
 746631,PESCANOVA ΓΑΡΙΔΕΣ ΠΑΝΕ ΚΤΨ 240ΓΡ,PESCANOVA,240γρ.,ab,7811916,Γαρίδες Πανέ 240g,PESCANOVA,240 γρ,0.65,ok
+746631,PESCANOVA ΓΑΡΙΔΕΣ ΠΑΝΕ ΚΤΨ 240ΓΡ,PESCANOVA,240γρ.,galaxias,5202296080444,PESCANOVA ΓΑΡΙΔΕΣ ΠΑΝΕ 240g,,,0.65,ok
 746631,PESCANOVA ΓΑΡΙΔΕΣ ΠΑΝΕ ΚΤΨ 240ΓΡ,PESCANOVA,240γρ.,mymarket,144559,Pescanova Γαρίδες Πανέ Κατεψυγμένες 240gr,Pescanova,,0.6,ok
 746632,PESCANOVA ^ΜΑΓΕΙΡΕΥΩ^ ΓΑΡΙΔΟΜΑΚΑΡΟΝΑΔΑ ΚΤΨ 310ΓΡ,PESCANOVA,310γρ.,galaxias,8410063088785,"PESCANOVA ""ΜΑΓΕΙΡΕΥΩ"" ΓΑΡΙΔΟΜΑΚΑΡΟΝΑΔΑ  310g",,,0.76,ok
 746666,ΦΑΣΟΛΙΑ ΧΑΝΤΡΕΣ ΚΤΨ 600ΓΡ ΜΠ.ΣΤΑΘΗΣ,ΜΠΑΡΜΠΑ ΣΤΑΘΗΣ,600γρ.,ab,7603612,Φασόλια Χάντρες Κατεψυγμένα 600g,ΜΠΑΡΜΠΑ ΣΤΑΘΗΣ,600 γρ,0.56,ok
@@ -7152,8 +7153,10 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 769187,ΣΤΑΜΟΥ ZELE CREAM 170ΓΡ,ΣΤΑΜΟΥ,170gr,mymarket,115082,Στάμου Ζελέ Cream 170gr,Στάμου,,1.0,ok
 769188,ΖΕΛΕ ΦΡΑΟΥΛΑ ΧΩΡΙΣ ΠΡΟΣΘ. ΖΑΧΑΡΗΣ 165ΓΡ,ΣΤΑΜΟΥ,165gr,galaxias,5202736000070,ΣΤΑΜΟΥ ΖΕΛΕ ΦΡΑΟΥΛΑ Χ.ΠΡΟΣΘΗΚΗ ΖΑΧΑΡΗΣ 165γρ.,,,0.69,ok
 769189,ΣΤΑΜΟΥ ΖΕΛΕ ΡΟΔΑΚΙΝΟ 165ΓΡ,ΣΤΑΜΟΥ,165gr,ab,7725088,Ζελέ Ροδάκινο 165g,ΣΤΑΜΟΥ,165 γρ,0.87,ok
+769189,ΣΤΑΜΟΥ ΖΕΛΕ ΡΟΔΑΚΙΝΟ 165ΓΡ,ΣΤΑΜΟΥ,165gr,galaxias,5202736000049,ΣΤΑΜΟΥ ΖΕΛΕΚΡΕΜΑ ΒΑΝΙΛΙΑ-ΦΡΑΟΥΛΑ 170g,,,0.17,ok
 769189,ΣΤΑΜΟΥ ΖΕΛΕ ΡΟΔΑΚΙΝΟ 165ΓΡ,ΣΤΑΜΟΥ,165gr,mymarket,115081,Στάμου Ζελέ Ροδάκινο & Κομματάκια Φρούτων 165gr,Στάμου,,0.51,ok
 769190,ΣΤΑΜΟΥ ΖΕΛΕ ΦΡΑΟΥΛΑ 165ΓΡ,ΣΤΑΜΟΥ,165gr,ab,7725061,Ζελέ Φράουλα 165g,ΣΤΑΜΟΥ,165 γρ,0.86,ok
+769190,ΣΤΑΜΟΥ ΖΕΛΕ ΦΡΑΟΥΛΑ 165ΓΡ,ΣΤΑΜΟΥ,165gr,galaxias,5202736000001,ΣΤΑΜΟΥ ΖΕΛΕ ΦΡΑΟΥΛΑ 165g,,,0.86,ok
 769190,ΣΤΑΜΟΥ ΖΕΛΕ ΦΡΑΟΥΛΑ 165ΓΡ,ΣΤΑΜΟΥ,165gr,mymarket,115083,Στάμου Ζελέ Φράουλα 165gr,Στάμου,,1.0,ok
 770007,LE PETIT MARS. ΑΦΡΟΛ. ALMOND 650ML,LE PETIT MARSEILLAIS,650ml,ab,7621330,Αφρόλουτρο Εξαιρετικά Απαλό Γάλα Γλυκού Αμυγδάλου 650ml,LE PETIT MARSEILLAIS,650 ml,0.32,ok
 770007,LE PETIT MARS. ΑΦΡΟΛ. ALMOND 650ML,LE PETIT MARSEILLAIS,650ml,galaxias,3574661711324,PETIT MARSELLAIS ΑΦΡΟΛΟΥΤΡΟ ALMOND 650ML,,,0.55,ok
@@ -9382,7 +9385,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 81022279,DIXAN ΥΓΡΟ ΠΛΥΝΤ.ΦΡΕΣΚΑΔΑ ΩΚΕΑΝΟΥ 86ΜΕΖ,DIXAN,86μεζ.,galaxias,5201395176638,"Dixan Υγρό Απορρυπαντικό Πλυντηρίου Ρούχων Φρεσκάδα Ωκεανού 3,87lt 86μεζ",,,0.4,ok
 81022282,DIXAN ΥΓΡΟ ΠΛΥΝΤ.EXPERT FRESHNESS 44MEZ,DIXAN,44μεζ.,galaxias,5201395176836,"Dixan Υγρό Απορρυπαντικό Πλυντηρίου Ρούχων Expert Freshness  1,98lt 44μεζ",,,0.4,ok
 81022283,BREF WC SELF ACTIVE CHLORINE 50ΓΡ,BREF,50gr,mymarket,509117,Bref WC Block Blue Activ Hygiene 50gr,Bref,,0.28,ok
-81022284,BREF WC SELF ACTIVE FLOWER DUO 2*50ΓΡ,BREF,2*50gr,ab,7606771,Μπλοκ Τουαλέτας WC Blue Activ Floral 2x50g,BREF,100 γρ,0.14,ok
+81022284,BREF WC SELF ACTIVE FLOWER DUO 2*50ΓΡ,BREF,2*50gr,ab,7606771,Μπλοκ Τουαλέτας WC Block Self Active Flower 2x50g,BREF,100 γρ,0.33,ok
 81022284,BREF WC SELF ACTIVE FLOWER DUO 2*50ΓΡ,BREF,2*50gr,mymarket,509299,Bref WC Block Blue Active Floral Duo 2x50gr,Bref,,0.35,ok
 81022287,FANTA EXOTIC ZERO KOYTI 6*330ML,FANTA,6*330ml,ab,7803626,Αναψυκτικό Exotic Zero Sugar 6x330ml,FANTA,"1,98 λιτ",0.29,ok
 81022291,"PALETTE ICC N.8,5 ΞΑΝΘΟ ΑΝΟΙΧΤΟ ΧΡΥΣΟ 50ML",PALETTE,50ml,ab,7825445,Βαφή Μαλλιών Intensive Color 8.50 Ξανθό Ανοιχτό Χρυσό 1 Τεμάχιο,PALETTE,1 τεμ,0.3,ok
@@ -9446,10 +9449,10 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 81023102,DOVE MEN ΑΠΟΣΜ/ΚΟ SPRAY MARINE 150ML,DOVE,150ml,ab,7811383,Αποσμητικό Spray Marine 150ml,DOVE,150 ml,0.57,ok
 81023109,TESORI ΣΥΜΠ.ΜΑΛ/ΚΟ VANILLA&GINGER 58MEZ,TESORI,58μεζ.,ab,7827279,Συμπυκνωμένο Μαλακτικό Vanilla & Ginger 58 Μεζούρες,TESORI,58 μεζ,0.5,ok
 81023111,ΔΕΛΤΑ VITALINE ΠΟΥΤΙΓΚΑ DOUBLE WHITE CHOCO 200ΓΡ,ΔΕΛΤΑ,200gr,ab,7819727,Επιδόρπιο Γάλακτος Πρωτείνης Πουτίγκα Διπλή Λευκή Σοκολάτα 200g,VITALINE,200 γρ,0.17,ok
-81023112,BREF WC SELF ACTIVE FLOWER 50ΓΡ,BREF,50gr,ab,7293524,Μπλοκ Τουαλέτας WC Blue Activ Floral 50g,BREF,50 γρ,0.15,ok
+81023112,BREF WC SELF ACTIVE FLOWER 50ΓΡ,BREF,50gr,ab,7293524,Μπλοκ Τουαλέτας WC Block Self Active Flower 50g,BREF,50 γρ,0.43,ok
 81023112,BREF WC SELF ACTIVE FLOWER 50ΓΡ,BREF,50gr,mymarket,509872,Bref WC Block Blue Active Θήκη Floral 50gr,Bref,,0.27,ok
 81023113,ΔΕΛΤΑ VITALINE ΠΟΥΤΙΓΚΑ ΣΟΚΟΛ. ΜΕ TOPPING 4*125ΓΡ,ΔΕΛΤΑ,4*125gr,ab,7821181,Επιδόρπιο Γάλακτος Πρωτείνης Πουτίγκα Βανίλια Σοκολάτα 4x125g,VITALINE,500 γρ,0.21,ok
-81023115,BREF WC SELF ACTIVE CHLORINE DUO 2*50ΓΡ,BREF,2*50gr,ab,7543568,Μπλοκ Τουαλέτας WC Blue Activ Hygiene,BREF,100 γρ,0.1,ok
+81023115,BREF WC SELF ACTIVE CHLORINE DUO 2*50ΓΡ,BREF,2*50gr,ab,7543568,Μπλοκ Τουαλέτας WC Block Self Active Chlorine 2x50g,BREF,100 γρ,0.36,ok
 81023115,BREF WC SELF ACTIVE CHLORINE DUO 2*50ΓΡ,BREF,2*50gr,mymarket,509294,Bref WC Block Blue Active Hygiene Duo 2x50gr,Bref,,0.3,ok
 81023116,NEOMAT ΥΓΡΟ ΠΛΥΝΤ. ALLIN1 F.GOOD PINK ORHCΗ.72MEZ,NEOMAT,72μεζ.,galaxias,5201395174030,"Neomat Aromatherapy Υγρό Απορρυπαντικό Ρούχων All in 1 Feel Good Pink Orchidea 3,240lt 72μεζ",,,0.24,ok
 81023118,ΦΙΞ ΜΠΥΡΑ ΑΝΕΥ ΚΟΥΤΙ 4*500ML,ΦΙΞ,4*500ml,ab,7841459,Μπύρα Άνευ Χωρίς Αλκοόλ Κουτί 4x500ml,FIX,2 λιτ,0.42,ok
@@ -9460,7 +9463,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 81023125,NEOMAT ΥΓΡΟ ΠΛΥΝΤ. ALLIN1 F.GOOD BLUE LOTUS 32MEZ,NEOMAT,32μεζ.,galaxias,5201395174139,"Neomat Aromatherapy Υγρό Απορρυπαντικό Ρούχων All in 1 Feel Good Blue Lotus 1,440lt 32μεζ",,,0.29,ok
 81023127,DIXAN ΥΓΡΟ ΠΛΥΝΤ. EXPRESS FRESHNESS 64MEZ,DIXAN,64μεζ.,ab,7811086,Υγρό Πλυντηρίου Ρούχων Expert Freshness 64 Μεζούρες,DIXAN,64 μεζ,0.45,ok
 81023127,DIXAN ΥΓΡΟ ΠΛΥΝΤ. EXPRESS FRESHNESS 64MEZ,DIXAN,64μεζ.,galaxias,5201395176935,"Dixan Υγρό Απορρυπαντικό Πλυντηρίου Ρούχων Expert Freshness  2,88lt 64μεζ",,,0.31,ok
-81023129,BREF WC SELF ACTIVE FLOWER TRIO 3*50ΓΡ,BREF,3*50gr,ab,7634680,Μπλοκ Τουαλέτας WC Blue Active Floral 3x50g,BREF,150 γρ,0.19,ok
+81023129,BREF WC SELF ACTIVE FLOWER TRIO 3*50ΓΡ,BREF,3*50gr,ab,7634680,Μπλοκ Τουαλέτας WC Block Self Active Flower 3x50g,BREF,150 γρ,0.33,ok
 81023129,BREF WC SELF ACTIVE FLOWER TRIO 3*50ΓΡ,BREF,3*50gr,mymarket,509266,Bref WC Block Blue Active Floral Trio 3x50gr,Bref,,0.36,ok
 81023138,EXTRA ΤΥΡΟΓΑΡΙΔΑΚΙΑ CHEESE 80ΓΡ Π.Τ.1?,EXTRA,80gr,ab,7813023,Τυρογαριδάκια  80g,EXTRA,80 γρ,0.52,ok
 81023142,EXTRA ΤΥΡΟΓΑΡΙΔΑΚΙΑ 120ΓΡ,EXTRA,120γρ,ab,7812968,Τυρογαριδάκια  120g,EXTRA,120 γρ,0.87,ok
