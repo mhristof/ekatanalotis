@@ -352,8 +352,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 113765,Croco Brezel Με Αλάτι 80 gr,CROCO,proino-rofimata-snaks,,kg,6.5,,https://xalkiadakis.gr/product/croco-brezel-me-alati-80-gr
 113775,Nutricia Almiron Γάλα Ν3 Νηπιακό Ρόφημα Γάλακτος 1-2 Ετών Σε Σκόνη 800 gr,NUTRICIA,moro,,kg,27.81,,https://xalkiadakis.gr/product/nutricia-almiron-gala-n3-nipiako-rofima-galaktos-1-2-etwn-se-skoni-800-gr
 11381,Free Step Κορδόνια Στρογγυλά 130 cm,FREE STEP,spiti-kouzina,,piece,2.8,,https://xalkiadakis.gr/product/free-step-kordonia-stroghghila-130-cm
-113890,17 Μουστάρδα Απαλή 250 gr,17,siskeuasmena-trofima,,kg,7.04,,https://xalkiadakis.gr/product/17-moystarda-apali-250-gr
-113891,17 Μουστάρδα Πικάντικη 250 gr,17,siskeuasmena-trofima,,kg,7.04,,https://xalkiadakis.gr/product/17-moystarda-pikantiki-250-gr
+113890,17 Μουστάρδα Απαλή 250 gr,17,siskeuasmena-trofima,,kg,7.36,,https://xalkiadakis.gr/product/17-moystarda-apali-250-gr
+113891,17 Μουστάρδα Πικάντικη 250 gr,17,siskeuasmena-trofima,,kg,7.36,,https://xalkiadakis.gr/product/17-moystarda-pikantiki-250-gr
 113892,17 Κέτσαπ 250 gr,17,siskeuasmena-trofima,,kg,7.28,,https://xalkiadakis.gr/product/17-ketsap-250-gr
 113900,Vileda Σιδερόπανο Rapid 135 x 45 cm,VILEDA,idi-spitiou,,piece,9.8,,https://xalkiadakis.gr/product/vileda-sideropano-rapid-135-x-45-cm
 113924,Fytro Πλιγούρι Vegan 500 gr,FYTRO,vegan-corner,,kg,3.94,,https://xalkiadakis.gr/product/fytro-plighouri-vegan-500-gr
@@ -545,7 +545,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 118429,Γλυκοπατάτες Ελληνικές,,frouta-lachanika,,kg,1.58,,https://xalkiadakis.gr/product/glikopatates-ellinikes
 118439,Ρόκα Ελληνική Σε Φύλλα 100 gr,,frouta-lachanika,,kg,11.7,,https://xalkiadakis.gr/product/roka-elliniki-se-fylla-100-gr
 118448,Καρότα Βιολογικά Ελληνικά,,frouta-lachanika,,kg,2.45,,https://xalkiadakis.gr/product/karota-biologhika-ellinika-1
-118449,Μαρούλι Κρήτης Τεμάχιο,,frouta-lachanika,,piece,0.95,,https://xalkiadakis.gr/product/marouli-kritis-temakhio
+118449,Μαρούλι Κρήτης Τεμάχιο,,frouta-lachanika,,piece,0.98,,https://xalkiadakis.gr/product/marouli-kritis-temakhio
 118469,Σπανάκι Baby Ελληνικό 100 gr,,frouta-lachanika,,kg,11.8,,https://xalkiadakis.gr/product/spanaki-baby-elliniko-100-gr-1
 118479,Royal Chateau Κρέμα Σαντιγύ Spray 500 ml,ROYAL CHATEAU,galaktokomika-idi-psigiou,,l,10.9,,https://xalkiadakis.gr/product/royal-chateau-krema-santighy-spray-500-ml
 118517,Hellmann's Σάλτσα BBQ Με Μέλι 250 ml,HELLMANN'S,siskeuasmena-trofima,,l,11.0,,https://xalkiadakis.gr/product/hellmanns-saltsa-bbq-me-meli-250-ml
@@ -1389,7 +1389,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 145370,Γιώτης Creme Υποκατάστατο Σαντιγί 250 gr,ΓΙΩΤΗΣ,siskeuasmena-trofima,,kg,8.6,,https://xalkiadakis.gr/product/giwtis-creme-ypokatastato-santighi-250-gr
 145379,Gelatomania Χωνάκια Παγωτού Βάφλας 19 Τεμάχια 72 gr,GELATOMANIA,siskeuasmena-trofima,,kg,31.94,,https://xalkiadakis.gr/product/gelatomania-xonakia-paghotou-baflas-19-temakhia-72-gr
 145432,Twinings Πράσινο Τσάι Jasmine 10 x 1.8 gr,TWIΝINGS,proino-rofimata-snaks,,piece,0.39,,https://xalkiadakis.gr/product/twinings-prasino-tsai-jasmine-10-x-18-gr
-145434,"Purina One Adult Ξηρά Τροφή Για Γάτες Με Κοτόπουλο & Δημητριακά Ολικής Άλεσης 1,5 kg",PURINA,katikidia,,kg,7.73,,https://xalkiadakis.gr/product/purina-one-adult-ksira-trofi-gia-gates-me-kotopoylo-dimitriaka-olikis-alesis-15-kg
+145434,Purina One Adult Ξηρά Τροφή Για Γάτες Με Κοτόπουλο & Δημητριακά Ολικής Άλεσης 1.5 kg,PURINA,katikidia,,kg,7.73,,https://xalkiadakis.gr/product/purina-one-adult-ksira-trofi-gia-gates-me-kotopoylo-dimitriaka-olikis-alesis-15-kg
 145443,Eurolamp Λάμπα Led Θερμό Λευκό 6W 175 - 250V E14,EUROLAMP,idi-spitiou,,piece,2.1,,https://xalkiadakis.gr/product/eurolamp-lampa-led-thermo-lefko-6w-220-240v-e14
 145465,Sanitas Σακούλες Απορριμμάτων Αρωματικές Μεγάλες Με Κορδόνι 52 x 75 cm 10 Τεμάχια,SANITAS,idi-spitiou,,piece,0.2,,https://xalkiadakis.gr/product/sanitas-sakoules-aporrimmaton-aromatikes-meghales-me-kordoni-52-x-75-cm-10-temakhia
 145466,Κρι Κρι Superspoon High Protein Επιδόρπιο Γιαουρτιού Super Fruits Γκότζι Μπέρι 2 x 170 gr,ΚΡΙ ΚΡΙ,galaktokomika-idi-psigiou,,kg,6.85,,https://xalkiadakis.gr/product/kri-kri-superspoon-high-protein-epidorpio-giaoyrtiou-super-fruits-gkotzi-mperi-2-x-170-gr
@@ -1515,7 +1515,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 148430,Κοτόπουλο Σνίτσελ Προψημένο Πανέ,,fresko-kreas-poulerika,,kg,10.8,,https://xalkiadakis.gr/product/kotopoylo-snitsel-propsimeno-pane
 148431,Πολίτικο Μπιφτέκι (Κεμπάπ),,fresko-kreas-poulerika,,kg,10.5,,https://xalkiadakis.gr/product/politiko-mpifteki-kempap
 148526,ION Σοκολάτα Υγείας Αμυγδάλου Με Στέβια 60 gr,ΙΟΝ,proino-rofimata-snaks,,kg,36.17,,https://xalkiadakis.gr/product/ion-sokolata-yghias-amighdaloy-me-stevia-60-gr
-148527,Atlantikos Μπακαλιάρος Χωρίς Κεφάλι 665 gr,ATLANTIKOS,katepsigmena,,kg,5.89,,https://xalkiadakis.gr/product/atlantikos-mpakaliaros-xoris-kefali-665-gr
+148527,Atlantikos Μπακαλιάρος Χωρίς Κεφάλι 665 gr,ATLANTIKOS,katepsigmena,,kg,7.4,,https://xalkiadakis.gr/product/atlantikos-mpakaliaros-xoris-kefali-665-gr
 148535,Cretamel Μαντολάτο Mini Με Φυστίκι Ξηρούς Καρπούς & Μέλι 200 gr,ORINO,proino-rofimata-snaks,,kg,17.25,,
 148553,Φάγε Κρέμα Γάλακτος Light 15% 330 ml,ΦΑΓΕ,galaktokomika-idi-psigiou,,l,5.52,,https://xalkiadakis.gr/product/faghe-krema-galaktos-light-15-330-ml
 148555,Φάγε Κρέμα Γάλακτος 35% 330 ml,ΦΑΓΕ,galaktokomika-idi-psigiou,,l,10.27,,https://xalkiadakis.gr/product/faghe-krema-galaktos-35-330-ml
@@ -1566,7 +1566,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 149300,Astir Σοκολατάκια Χριστουγεννιάτικα Με Πραλίνα Φουντουκιου 125 gr,ASTIR,epochika,,kg,24.4,,https://xalkiadakis.gr/product/astir-sokolatakia-xristoyghenniatika-me-pralina-foyntoykioy-125-gr
 149301,Astir Σοκολατάκια Χριστουγεννιάτικα Λούτρινα 100 gr,ASTIR,epochika,,kg,56.5,,https://xalkiadakis.gr/product/astir-sokolatakia-xristoyghenniatika-loutrina-100-gr
 149316,Nan Γάλα Optipro N3 3ης Βρεφικής Ηλικίας 12+ Μηνών Σε Σκόνη 800 gr,NAN,moro,,kg,26.68,,https://xalkiadakis.gr/product/nan-gala-optipro-n3-3is-brefikis-hlikias-12-minwn-se-skoni-800-gr
-149342,Λαχανόκοσμος Γιαχνερά Φρέσκα Κομμένα Κρήτης 500 gr,ΛΑΧΑΝΟΚΟΣΜΟΣ,frouta-lachanika,,kg,7.26,,
+149342,Λαχανόκοσμος Γιαχνερά Φρέσκα Κομμένα Κρήτης 500 gr,ΛΑΧΑΝΟΚΟΣΜΟΣ,frouta-lachanika,,kg,7.26,,https://xalkiadakis.gr/product/lakhanokosmos-giakhnera-freska-kommena-kritis-500-gr
 149344,Ποτήρια Χάρτινα Για Ζεστά 4OZ 50 Τεμάχια,,spiti-kouzina,,piece,0.03,,https://xalkiadakis.gr/product/potiria-xartina-gia-zesta-4oz-50-temakhia
 149345,Ποτήρια Χάρτινα Για Ζεστά 8OZ 50 Τεμάχια,,spiti-kouzina,,piece,0.05,,https://xalkiadakis.gr/product/potiria-xartina-gia-zesta-8oz-50-temakhia
 149359,Evergreen Ζάχαρη Καρύδας Βιολογική Vegan 250 gr,EVERGREEN,vegan-corner,,kg,7.92,,https://xalkiadakis.gr/product/evergreen-zakhari-karydas-biologhiki-vegan-250-gr
@@ -2009,7 +2009,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 158237,Puravita Χαρτί Υγείας 3φυλλο 10 Τεμάχια 900 gr,PURAVITA,ikiaki-frontida,,kg,3.63,,https://xalkiadakis.gr/product/puravita-xarti-yghias-3fillo-10-temakhia-900-gr
 158260,Garnier Skin Active Διφασικό Micellaire Όλα σε 1 Ντεμακιγιάζ 100 ml,GARNIER,igia-omorfia,,l,29.5,,https://xalkiadakis.gr/product/garnier-skin-active-difasiko-micellaire-ola-se-1-ntemakighiaz-100-ml
 158275,Ζαγόρι Φυσικό Μεταλλικό Νερό 12 x 500 ml,ΖΑΓΟΡΙ,pota-chimi-anapsiktika,,l,0.42,,https://xalkiadakis.gr/product/zaghori-fisiko-metalliko-nero-12-x-500-ml
-158293,Viakal Καθαριστικό Αλάτων 500 ml,VIAKAL,ikiaki-frontida,,l,5.96,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-500-ml
+158293,Viakal Καθαριστικό Αλάτων 500 ml,VIAKAL,ikiaki-frontida,,l,4.58,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-500-ml
 158441,"Dettol Απολυμαντικό Υγρό Ρούχων Χωρίς Άρωμα 1,5 lt",DETTOL,ikiaki-frontida,,l,3.45,,https://xalkiadakis.gr/product/dettol-apolimantiko-yghro-roukhon-xoris-aroma-15-lt
 158442,Granarolo Τυρί Grana Padano ΠΟΠ 200 gr,GRANAROLO,tirokomika-fitika-anapliromata,,kg,23.8,,https://xalkiadakis.gr/product/granarolo-tiri-grana-padano-200-gr
 158477,Σηφάκης Ξηροί Καρποί Κοκτέιλ Σνακ Ελληνικό 200 gr,ΣΗΦΑΚΗΣ,proino-rofimata-snaks,,kg,11.5,,https://xalkiadakis.gr/product/sifakis-ksiri-karpi-kokteil-snak-elliniko-200-gr
@@ -2210,8 +2210,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 162407,Εδέμ Αγγουράκι Μέτριο Σε Άλμη Vegan 185 gr,ΕΔΕΜ,vegan-corner,,kg,16.32,,https://xalkiadakis.gr/product/edem-aghghoyraki-metrio-se-almi-vegan-185-gr
 162410,Εδέμ Πάστα Ελιάς Καλαμών Vegan 135 gr,ΕΔΕΜ,vegan-corner,,kg,24.07,,https://xalkiadakis.gr/product/edem-pasta-elias-kalamwn-vegan-135-gr
 162431,Colgate Οδοντόκρεμα Family Action 100 ml,COLGATE,igia-omorfia,,l,13.7,,https://xalkiadakis.gr/product/colgate-odontokrema-family-action-100-ml
-162441,Χριστουγεννιάτικες Μπάλες Κόκκινες Glitter 6 cm 6 Τεμάχια,,idi-spitiou,,piece,0.3,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-kokkines-glitter-6-cm-6-temakhia
-162442,Χριστουγεννιάτικες Μπάλες Κόκκινες Gliter 8 cm 6 Τεμάχια,,idi-spitiou,,piece,0.58,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-kokkines-gliter-8-cm-6-temakhia
+162441,Χριστουγεννιάτικες Μπάλες Κόκκινες Glitter 6 cm 6 Τεμάχια,,epochika,,piece,0.3,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-kokkines-glitter-6-cm-6-temakhia
+162442,Χριστουγεννιάτικες Μπάλες Κόκκινες Gliter 8 cm 6 Τεμάχια,,epochika,,piece,0.58,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-kokkines-gliter-8-cm-6-temakhia
 162453,Χριστουγεννιάτικη Στέκα Τάρανδος Καφέ,,idi-spitiou,,piece,2.7,,https://xalkiadakis.gr/product/xristoyghenniatiki-steka-tarandos-kafe
 162475,Λαδάκης Farm Αυγά Ελευθέρας Βοσκής 53+ gr 6 Τεμάχια,ΛΑΔΑΚΗΣ FARM,galaktokomika-idi-psigiou,,piece,0.61,,https://xalkiadakis.gr/product/ladakis-farm-augha-eleftheras-boskis-53-gr-6-temakhia
 162478,Barilla Σάλτσα Pesto Basilico Vegan Χωρίς Γλουτένη 195 gr,BARILLA,vegan-corner,,kg,18.72,,https://xalkiadakis.gr/product/barilla-saltsa-pesto-basilico-vegan-xoris-gloyteni-195-gr
@@ -2598,7 +2598,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 169496,Πατάκι Μπάνιου Αντιολισθητικό Μπεζ 50 x 80 cm,,spiti-kouzina,,piece,5.8,,
 169515,Kokkalis Μπαρμπούνια Ατλαντικού 630 gr,KOKKALIS,katepsigmena,,kg,6.03,,https://xalkiadakis.gr/product/kokkalis-mparmpounia-atlantikou-630-gr
 169574,Fa Men Αποσμητικό Roll On Sport 50 ml,FA,igia-omorfia,,l,44.0,,https://xalkiadakis.gr/product/fa-men-aposmitiko-roll-on-sport-50-ml
-169641,Τομάτες Α' Κρητης,,frouta-lachanika,,kg,1.95,,https://xalkiadakis.gr/product/tomates-a-kritis
+169641,Τομάτες Α' Κρητης,,frouta-lachanika,,kg,2.1,,https://xalkiadakis.gr/product/tomates-a-kritis
 169663,Εδέμ Πιπεράκια Σε Άλμη Vegan 170 gr,ΕΔΕΜ,vegan-corner,,kg,15.76,,https://xalkiadakis.gr/product/edem-piperakia-se-almi-vegan-170-gr
 169684,Jacobs Καφές Espresso 10 Intenso 40 Κάψουλες 208 gr,JACOBS,proino-rofimata-snaks,,piece,0.28,,https://xalkiadakis.gr/product/jacobs-kafes-espresso-10-intenso-40-kapsoyles-208-gr
 169764,Δωδώνη Τυρί Λευκό Ελαφρύ Σε Άλμη 400 gr,ΔΩΔΩΝΗ,tirokomika-fitika-anapliromata,,kg,19.65,,https://xalkiadakis.gr/product/dodwni-tiri-lefko-elafry-se-almi-400-gr
@@ -2798,7 +2798,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 172911,Sanex Αφρόλουτρο Παιδικό Με Αντλία Vegan 750 ml,SANEX,moro,,l,4.04,,https://xalkiadakis.gr/product/sanex-afroloytro-paidiko-me-antlia-vegan-750-ml
 172914,Θαλασσινός Γάντια Μιας Χρήσης Νιτριλίου Μαύρα Medium 100 Τεμάχια,ΘΑΛΑΣΣΙΝΟΣ,proionta-prostasias,,piece,0.04,,https://xalkiadakis.gr/product/thalassinos-gantia-mias-xrisis-nitrilioy-maura-medium-100-temakhia
 172915,Θαλασσινός Γάντια Μιας Χρήσης Νιτριλίου Μαύρα Large 100 Τεμάχια,ΘΑΛΑΣΣΙΝΟΣ,proionta-prostasias,,piece,0.04,,https://xalkiadakis.gr/product/thalassinos-gantia-mias-xrisis-nitrilioy-maura-large-100-temakhia
-172922,Σχοινόπρασο Συσκευασμένο Κρήτης 25 gr,,frouta-lachanika,,kg,43.2,,
+172922,Σχοινόπρασο Συσκευασμένο Κρήτης 25 gr,,frouta-lachanika,,kg,43.2,,https://xalkiadakis.gr/product/skhoinopraso-siskefasmeno-kritis-25-gr
 172923,Κρίταμος Συσκυεασμένο Κρήτης 25 gr,,frouta-lachanika,,kg,46.0,,https://xalkiadakis.gr/product/kritamos-siskieasmeno-kritis-25-gr
 172948,Sani Sensitive Lady Cotton Σερβιέτες Ακράτειας N4 Extra 16 Τεμάχια,SANI,igia-omorfia,,piece,0.27,,https://xalkiadakis.gr/product/sani-sensitive-lady-cotton-servietes-akrateias-n4-extra-16-temakhia
 172960,Μονή Τοπλού Κρασί Λευκό Βιολογικό 750 ml,TOPLOU,pota-chimi-anapsiktika,,l,10.64,,https://xalkiadakis.gr/product/moni-toplou-krasi-lefko-biologhiko-750-ml
@@ -2871,10 +2871,10 @@ code,name,brand,category,size,unit,unit_price,ean,url
 173807,Sanex Αφρόλουτρο Zero% Family Με Αντλία Vegan 750 ml,SANEX,igia-omorfia,,l,4.04,,https://xalkiadakis.gr/product/sanex-afroloytro-zero-family-me-antlia-vegan-750-ml
 173813,Baker Master Σπανακοτυρόπιτα Χωριάτικη 850 gr,BAKER MASTER,katepsigmena,,kg,6.51,,https://xalkiadakis.gr/product/baker-master-spanakotiropita-xoriatiki-850-gr
 173818,Septona Kids Calm N' Care Σαμπουάν & Αφρόλουτρο Για Αγόρια & Κορίτσια 3+ Ετών 750 ml,SEPTONA,moro,,l,3.87,,https://xalkiadakis.gr/product/septona-kids-calm-n-care-sampoyan-afroloytro-gia-aghoria-koritsia-3-etwn-750-ml
-173867,Life Tsai Green & Matcha Ice Tea Πράσινο Μήλο Δυόσμος Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.0,,https://xalkiadakis.gr/product/life-tsai-green-matcha-ice-tea-prasino-milo-diosmos-xoris-zakhari-500-ml
-173868,Life Tsai Green Ice Tea Λεμόνι Τζίντζερ Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.0,,https://xalkiadakis.gr/product/life-tsai-green-ice-tea-lemoni-tzintzer-xoris-zakhari-500-ml
-173869,Life Tsai Ceylon Ice Tea Ροδάκινο Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.0,,https://xalkiadakis.gr/product/life-tsai-ceylon-ice-tea-rodakino-xoris-zakhari-500-ml
-173870,Life Tsai Earl Gray Ice Tea Λεμόνι Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.0,,https://xalkiadakis.gr/product/life-tsai-earl-gray-ice-tea-lemoni-xoris-zakhari-500-ml
+173867,Life Tsai Green & Matcha Ice Tea Πράσινο Μήλο Δυόσμος Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.1,,https://xalkiadakis.gr/product/life-tsai-green-matcha-ice-tea-prasino-milo-diosmos-xoris-zakhari-500-ml
+173868,Life Tsai Green Ice Tea Λεμόνι Τζίντζερ Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.1,,https://xalkiadakis.gr/product/life-tsai-green-ice-tea-lemoni-tzintzer-xoris-zakhari-500-ml
+173869,Life Tsai Ceylon Ice Tea Ροδάκινο Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.1,,https://xalkiadakis.gr/product/life-tsai-ceylon-ice-tea-rodakino-xoris-zakhari-500-ml
+173870,Life Tsai Earl Gray Ice Tea Λεμόνι Χωρίς Ζάχαρη 500 ml,LIFE TSAI,pota-chimi-anapsiktika,,l,3.1,,https://xalkiadakis.gr/product/life-tsai-earl-gray-ice-tea-lemoni-xoris-zakhari-500-ml
 173888,Bic Whiteboard Velleda 1741 Blue BL1,BIC,idi-spitiou,,piece,1.22,,https://xalkiadakis.gr/product/bic-whiteboard-velleda-1741-blue-bl1
 173899,Kinder Cards Μπισκότα Γεμιστά 128 gr,KINDER,proino-rofimata-snaks,,kg,26.41,,https://xalkiadakis.gr/product/kinder-cards-mpiskota-gemista-128-gr
 173900,A&G Paper Σπιράλ Β5 2 Θέματα Back 2 Black 60 Φύλλα,A&G PAPER,idi-spitiou,,piece,1.98,,https://xalkiadakis.gr/product/ag-paper-spiral-b5-2-themata-back-2-black-60-fylla
@@ -3024,7 +3024,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 175392,Όλυμπος Ρόφημα Γάλακτος Παιδικό Μεγαλώνω Αγελαδινό 1 lt,ΟΛΥΜΠΟΣ,galaktokomika-idi-psigiou,,l,2.35,,https://xalkiadakis.gr/product/olimpos-rofima-galaktos-paidiko-meghalwno-agheladino-1-lt
 175393,Όλυμπος Ρόφημα Γάλακτος Παιδικό Μεγαλώνω Κατσικίσιο 1 lt,ΟΛΥΜΠΟΣ,galaktokomika-idi-psigiou,,l,3.14,,https://xalkiadakis.gr/product/olimpos-rofima-galaktos-paidiko-meghalwno-katsikisio-1-lt
 175394,Όλυμπος Ρόφημα Γάλακτος Παιδικό Μεγαλώνω Αγελαδινό Χωρίς Λακτόζη 1 lt,ΟΛΥΜΠΟΣ,galaktokomika-idi-psigiou,,l,2.6,,https://xalkiadakis.gr/product/olimpos-rofima-galaktos-paidiko-meghalwno-agheladino-xoris-laktozi-1-lt
-175439,Λούτρινος Τάρανδος Σε Διάφορα Χρώματα 27 cm,,idi-spitiou,,piece,7.9,,https://xalkiadakis.gr/product/loutrinos-tarandos-27-cm-se-diafora-xrwmata
+175439,Λούτρινος Τάρανδος Σε Διάφορα Χρώματα 27 cm,,epochika,,piece,7.9,,https://xalkiadakis.gr/product/loutrinos-tarandos-27-cm-se-diafora-xrwmata
 175504,Agrino Ρυζογκοφρέτες Με Σοκολάτα Γάλακτος Χωρίς Γλουτένη 60 gr,AGRINO,proino-rofimata-snaks,,kg,34.17,,https://xalkiadakis.gr/product/agrino-rizoghkofretes-me-sokolata-galaktos-xoris-gloyteni-60-gr
 175505,Agrino Ρυζογκοφρέτες Με Μαύρη Σοκολάτα Χωρίς Γλουτένη 60 gr,AGRINO,proino-rofimata-snaks,,kg,34.17,,https://xalkiadakis.gr/product/agrino-rizoghkofretes-me-mauri-sokolata-xoris-gloyteni-60-gr
 175506,Nativa Ξηρά Τροφή Για Γάτες Adult Ψάρι 2 kg,NATIVA,katikidia,,kg,1.89,,https://xalkiadakis.gr/product/nativa-ksira-trofi-gia-gates-adult-psari-2-kg
@@ -3319,8 +3319,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 179097,Αλλατίνη Σπιτικά Ζυμώματα Αλεύρι Για Pizza & Focaccia 1 kg,ΑΛΛΑΤΙΝΗ,siskeuasmena-trofima,,kg,1.79,,https://xalkiadakis.gr/product/allatini-aleuri-bread-you-love-italika-zimwmata-1-kg
 179098,Αλλατίνη Σπιτικά Ζυμώματα Αλεύρι Για Χωριάτικο Ψωμί & Πίτες 1 kg,ΑΛΛΑΤΙΝΗ,siskeuasmena-trofima,,kg,1.82,,https://xalkiadakis.gr/product/allatini-aleuri-bread-you-love-hpeirwtika-zimwmata-1-kg
 179099,Αλλατίνη Σπιτικά Ζυμώματα Αλεύρι Ολικής Άλεσης Πετρόμυλου 1 kg,ΑΛΛΑΤΙΝΗ,siskeuasmena-trofima,,kg,1.85,,https://xalkiadakis.gr/product/allatini-aleuri-bread-you-love-aghioritiko-1-kg
-179118,"Νουνού Στραγγιστό Γιαούρτι 1,5% 1 kg",ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,kg,4.67,,https://xalkiadakis.gr/product/noynou-straghghisto-giaourti-15-1-kg
-179119,Νουνού Στραγγιστό Γιαούρτι 5% 1 kg,ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,kg,4.67,,https://xalkiadakis.gr/product/noynou-straghghisto-giaourti-5-1-kg
+179118,"Νουνού Στραγγιστό Γιαούρτι 1,5% 1 kg",ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,kg,3.5,,https://xalkiadakis.gr/product/noynou-straghghisto-giaourti-15-1-kg
+179119,Νουνού Στραγγιστό Γιαούρτι 5% 1 kg,ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,kg,3.5,,https://xalkiadakis.gr/product/noynou-straghghisto-giaourti-5-1-kg
 179120,Lurpak Βούτυρο Ανάλατο Light 200 gr,LURPAK,galaktokomika-idi-psigiou,,kg,16.4,,https://xalkiadakis.gr/product/lurpak-boutiro-analato-light-200-gr
 179124,Heineken Μπίρα Lager Κουτί 6 x 330 ml,HEINEKEN,pota-chimi-anapsiktika,,l,4.09,,https://xalkiadakis.gr/product/heineken-mpira-lager-koyti-6-x-330-ml-1
 179125,Heineken Μπίρα Lager Κουτί 330 ml,HEINEKEN,pota-chimi-anapsiktika,,l,4.09,,https://xalkiadakis.gr/product/heineken-mpira-lager-koyti-330-ml
@@ -3577,8 +3577,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 181721,Bioten Μάσκα Προσώπου Tissue Hyaluronic 20 ml,BIOTEN,igia-omorfia,,l,71.0,,https://xalkiadakis.gr/product/bioten-maska-proswpoy-tissue-hyaluronic-20-ml
 181862,Μπάρμπα Στάθης Φασόλια Χάντρες 600 gr,ΜΠΑΡΜΠΑ ΣΤΑΘΗΣ,katepsigmena,,kg,7.87,,https://xalkiadakis.gr/product/mparmpa-stathis-fasolia-xantres-600-gr
 181946,Boss Καμφορά 12 Τεμάχια,BOSS,spiti-kouzina,,piece,0.21,,https://xalkiadakis.gr/product/boss-kamfora-12-temakhia
-181951,Λούτρινα Squishy 4 Σχέδια 20 cm,,idi-spitiou,,piece,5.98,,https://xalkiadakis.gr/product/loutrina-squishy-4-skhedia-20-cm
-181978,Χριστουγεννιάτικες Μπάλες Γκλιτ 6 cm 6 Τεμάχια,,idi-spitiou,,piece,0.3,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-gklit-6-cm-6-temakhia
+181951,Λούτρινα Squishy 4 Σχέδια 20 cm,,epochika,,piece,5.98,,https://xalkiadakis.gr/product/loutrina-squishy-4-skhedia-20-cm
+181978,Χριστουγεννιάτικες Μπάλες Γκλιτ 6 cm 6 Τεμάχια,,epochika,,piece,0.3,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-gklit-6-cm-6-temakhia
 181979,Χριστουγεννιάτικες Μπάλες Γκλιτ 8 cm 6 Τεμάχια,,idi-spitiou,,piece,0.58,,https://xalkiadakis.gr/product/xristoyghenniatikes-mpales-gklit-8-cm-6-temakhia
 182013,Puravita Υγρό Κρεμοσάπουνο Αντ/κό Aloe Vera 750 ml,PURAVITA,igia-omorfia,,l,2.25,,https://xalkiadakis.gr/product/puravita-yghro-kremosapoyno-antko-aloe-vera-750-ml
 182014,Puravita Αφρόλουτρο Βανίλια & Argan Oil 750 ml,PURAVITA,igia-omorfia,,l,2.64,,https://xalkiadakis.gr/product/puravita-afroloytro-banilia-argan-oil-750-ml
@@ -4126,8 +4126,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 187610,Hellmann's Σάλτσα Αβοκάντο Top Down Vegan 250 ml,HELLMANN'S,siskeuasmena-trofima,,l,11.16,,https://xalkiadakis.gr/product/hellmanns-saltsa-avokanto-top-down-vegan-250-ml
 187612,Knorr Σάλτσα Ζυμαρικών Τομάτα Πιπεριά 400 gr,KNORR,siskeuasmena-trofima,,kg,6.45,,https://xalkiadakis.gr/product/knorr-saltsa-zimarikwn-tomata-piperia-400-gr
 187615,Mulino Bianco Γεμιστά Μπισκότα Με Σοκολάτα 260 gr,MULINO BIANCO,proino-rofimata-snaks,,kg,12.23,,https://xalkiadakis.gr/product/mulino-bianco-gemista-mpiskota-me-sokolata-260-gr
-187620,Χριστουγεννιάτικο Ελαφάκι Καλαντούλης Με Ελληνικά Κάλαντα 30 cm,,idi-spitiou,,piece,14.5,,https://xalkiadakis.gr/product/xristoyghenniatiko-elafaki-kalantoulis-me-ellinika-kalanta-30-cm
-187648,Χριστουγεννιάτικο Δέντρο Colorado 210 cm,,idi-spitiou,,piece,34.5,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-colorado-210-cm
+187620,Χριστουγεννιάτικο Ελαφάκι Καλαντούλης Με Ελληνικά Κάλαντα 30 cm,,epochika,,piece,14.5,,https://xalkiadakis.gr/product/xristoyghenniatiko-elafaki-kalantoulis-me-ellinika-kalanta-30-cm
+187648,Χριστουγεννιάτικο Δέντρο Colorado 210 cm,,epochika,,piece,34.5,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-colorado-210-cm
 187649,Zita Toys Κούκλα Bonnie Που Τραγουδάει Με Κρεβατάκι & Αξεσουάρ,ZITA TOYS,idi-spitiou,,piece,26.5,,https://xalkiadakis.gr/product/zita-toys-koukla-bonnie-poy-traghoydaei-me-krevataki-aksesoyar
 187664,Άροσις Φακές Ψιλές Γρεβενών 500 gr,ΑΡΟΣΙΣ,siskeuasmena-trofima,,kg,3.3,,https://xalkiadakis.gr/product/arosis-fakes-psiles-grevenwn-500-gr
 187665,Ultrex Men Σαμπουάν Active Cool 3 Σε 1 360 ml,ULTREX,igia-omorfia,,l,9.36,,https://xalkiadakis.gr/product/ultrex-men-sampoyan-active-cool-3-se-1-360-ml
@@ -4755,7 +4755,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 192567,3αλφα Κουκιά Εισαγωγής 500 gr,3ΑΛΦΑ,siskeuasmena-trofima,,kg,5.44,,https://xalkiadakis.gr/product/3alfa-koykia-eisaghoghis-500-gr
 192568,Septona Pet Me Επιδαπέδιες Πάνες Για Κατοικίδια 60 x 60 cm 15 Τεμάχια,SEPTONA,katikidia,,piece,0.27,,https://xalkiadakis.gr/product/septona-pet-me-epidapedies-panes-gia-katoikidia-60-x-60-cm-15-temakhia
 192569,Septona Pet Me Υγρα Μαντηλάκια Για Κατοικίδια Χωρίς Άρωμα 60 Τεμάχια,SEPTONA,katikidia,,piece,0.03,,https://xalkiadakis.gr/product/septona-pet-me-yghra-mantilakia-gia-katoikidia-xoris-aroma-60-temakhia
-19261,Μελιτζάνες Φλάσκες Βιολογικές Ελληνικές,,frouta-lachanika,,kg,2.95,,
+19261,Μελιτζάνες Φλάσκες Βιολογικές Ελληνικές,,frouta-lachanika,,kg,2.95,,https://xalkiadakis.gr/product/melitzanes-flaskes-biologhikes-ellinikes
 192617,Ερωφίλη Αυγενάκης Παξιμάδι Σικάλεως 400 gr,ΕΡΩΦΙΛΗ ΑΥΓΕΝΑΚΗΣ,artozacharoplastio,,kg,7.45,,https://xalkiadakis.gr/product/erofili-aughenakis-paksimadi-sikaleos-400-gr
 192619,Lay's Πατατάκια Με Αλάτι 350 gr,LAY'S,proino-rofimata-snaks,,kg,9.86,,https://xalkiadakis.gr/product/lays-patatakia-me-alati-350-gr
 19262,Πιπεριές Πράσινες Βιολογικές Ελληνικές,,frouta-lachanika,,kg,4.45,,https://xalkiadakis.gr/product/piperies-prasines-biologhikes-ellinikes-1
@@ -4892,8 +4892,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 193910,Always Ultra Day Σερβιέτες Normal 20 Τεμάχια,ALWAYS,igia-omorfia,,piece,0.13,,https://xalkiadakis.gr/product/always-ultra-day-servietes-normal-20-temakhia
 193917,Smarties Σοκολατάκια Festive Friends 65 gr,SMARTIES,epochika,,kg,30.46,,https://xalkiadakis.gr/product/smarties-sokolatakia-festive-friends-65-gr
 193967,Healthy Habits Μαρμελάδα Μήλο Χωρίς Ζάχαρη Vegan 280 gr,HEALTHY HABITS,vegan-corner,,kg,14.93,,https://xalkiadakis.gr/product/healthy-habits-marmelada-milo-xoris-zakhari-vegan-280-gr
-193974,Eurolamp Φακός Μπαταρίας Led Αδιάβροχος Μπλε,EUROLAMP,idi-spitiou,,piece,6.5,,https://xalkiadakis.gr/product/eurolamp-fakos-mpatarias-led-adiavrokhos-mple
-193975,Eurolamp Φακός Μπαταρίας Led Αδιάβροχος Κόκκινος,EUROLAMP,idi-spitiou,,piece,6.5,,https://xalkiadakis.gr/product/eurolamp-fakos-mpatarias-led-adiavrokhos-kokkinos
+193974,Eurolamp Φακός Μπαταρίας Led Αδιάβροχος Μπλε,EUROLAMP,idi-spitiou,,piece,5.2,,https://xalkiadakis.gr/product/eurolamp-fakos-mpatarias-led-adiavrokhos-mple
+193975,Eurolamp Φακός Μπαταρίας Led Αδιάβροχος Κόκκινος,EUROLAMP,idi-spitiou,,piece,5.2,,https://xalkiadakis.gr/product/eurolamp-fakos-mpatarias-led-adiavrokhos-kokkinos
 193976,Eurolamp Φακός Μπαταρίας Τσέπης Led Αδιάβροχος Μαύρος,EUROLAMP,idi-spitiou,,piece,6.5,,https://xalkiadakis.gr/product/eurolamp-fakos-mpatarias-tsepis-led-adiavrokhos-mauros
 194029,Primo Σόμπα Χαλαζία 2400W,PRIMO,spiti-kouzina,,piece,35.9,,
 194055,Becel Pro Activ Light Vegan 250 gr,BECEL,vegan-corner,,kg,15.92,,https://xalkiadakis.gr/product/becel-pro-activ-light-vegan-250-gr-1
@@ -4970,7 +4970,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 194573,Desyllas Games Επιτραπέζιο Tangram Για Παιδιά Για 5+ Ετών,DESYLLAS GAMES,idi-spitiou,,piece,7.0,,https://xalkiadakis.gr/product/desyllas-games-epitrapezio-tangram-gia-paidia-gia-5-etwn
 194579,Vileda Κοντάρι Σκούπας Κόκκινο Με Λεπτή Βίδα,VILEDA,idi-spitiou,,piece,2.62,,https://xalkiadakis.gr/product/vileda-kontari-skoupas-kokkino-me-lepti-bida
 19458,Twinings Earl Grey Τσάι 25 x 2 gr,TWIΝINGS,proino-rofimata-snaks,,piece,0.16,,https://xalkiadakis.gr/product/twinings-earl-grey-tsai-25-x-2-gr
-194596,Daskalakis Μπακαλιάρος Pollock Φιλέτο Χωρίς Δέρμα 595 gr,DASKALAKIS,katepsigmena,,kg,6.3,,https://xalkiadakis.gr/product/daskalakis-mpakaliaros-pollock-fileto-xoris-derma-595-gr
+194596,Daskalakis Μπακαλιάρος Pollock Φιλέτο Χωρίς Δέρμα 595 gr,DASKALAKIS,katepsigmena,,kg,7.56,,https://xalkiadakis.gr/product/daskalakis-mpakaliaros-pollock-fileto-xoris-derma-595-gr
 194605,Omino Bianco Υγρό Πλυντηρίου Ρούχων Black Care 27 Μεζούρες 1485 ml,OMINO BIANCO,ikiaki-frontida,,wash,0.15,,https://xalkiadakis.gr/product/omino-bianco-yghro-plintirioy-roukhon-black-care-27-mezoures-1485-ml
 194617,"Κοπέλι Στιγμιαίο Αφέψημα Τσάι Με Λουίζα & Μέντα 20 x 1,2 gr",ΚΟΠΕΛΙ,proino-rofimata-snaks,,piece,0.12,,https://xalkiadakis.gr/product/kopeli-stighmiaio-afepsima-tsai-me-loyiza-menta-20-x-12-gr
 194623,Sani Sensitive Pants Εσώρουχα Ακράτειας N2 Medium 24 Τεμάχια,SANI,igia-omorfia,,piece,0.54,,https://xalkiadakis.gr/product/sani-sensitive-pants-eswroykha-akrateias-n2-medium-24-temakhia
@@ -5233,8 +5233,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 197235,Noxzema Αφρόλουτρο Talc Ανταλλακτικό 600 ml,NOXZEMA,igia-omorfia,,l,3.17,,https://xalkiadakis.gr/product/noxzema-afroloytro-talc-antallaktiko-600-ml
 197257,Giochi Preziosi Nenuco Μαγικό Μπιμπερό Για 10+ Μηνών,GIOCHI PREZIOSI,idi-spitiou,,piece,20.0,,https://xalkiadakis.gr/product/giochi-preziosi-nenuco-maghiko-mpimpero-gia-10-minwn
 197278,Olive's Secret Pure Εξαιρετικό Παρθένο Ελαιόλαδο Βιολογικο 250 ml,OLIVE'S SECRET,siskeuasmena-trofima,,l,48.8,,
-197279,"Life Tsai Ceylon Ice Tea Ροδάκινο Χωρίς Ζάχαρη 1,5 lt",LIFE TSAI,pota-chimi-anapsiktika,,l,1.99,,https://xalkiadakis.gr/product/life-tsai-ceylon-ice-tea-rodakino-xoris-zakhari-15-lt
-197280,"Life Tsai Earl Gray Ice Tea Λεμόνι Χωρίς Ζάχαρη 1,5 lt",LIFE TSAI,pota-chimi-anapsiktika,,l,1.99,,https://xalkiadakis.gr/product/life-tsai-earl-gray-ice-tea-lemoni-xoris-zakhari-15-lt
+197279,"Life Tsai Ceylon Ice Tea Ροδάκινο Χωρίς Ζάχαρη 1,5 lt",LIFE TSAI,pota-chimi-anapsiktika,,l,2.03,,https://xalkiadakis.gr/product/life-tsai-ceylon-ice-tea-rodakino-xoris-zakhari-15-lt
+197280,"Life Tsai Earl Gray Ice Tea Λεμόνι Χωρίς Ζάχαρη 1,5 lt",LIFE TSAI,pota-chimi-anapsiktika,,l,2.03,,https://xalkiadakis.gr/product/life-tsai-earl-gray-ice-tea-lemoni-xoris-zakhari-15-lt
 197283,Farcom HD Αφρός Μαλλιών Ultra Strong 250 ml,FARCOM HD,igia-omorfia,,l,11.48,,https://xalkiadakis.gr/product/farcom-hd-afros-malliwn-ultra-strong-250-ml
 197285,Farcom HD Λακ Μαλλιών Ultra Strong Hold 300 ml,FARCOM HD,igia-omorfia,,l,10.4,,https://xalkiadakis.gr/product/farcom-hd-lak-malliwn-ultra-strong-hold-300-ml
 197287,Farcom HD Λακ Μαλλιών Extra Strong Hold 300 ml,FARCOM HD,igia-omorfia,,l,9.6,,https://xalkiadakis.gr/product/farcom-hd-lak-malliwn-extra-strong-hold-300-ml
@@ -5619,8 +5619,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 199325,Bioten Κρέμα Προσώπου Ημέρας SPF15 Glow Expert 4D 50 ml,BIOTEN,igia-omorfia,,l,199.4,,https://xalkiadakis.gr/product/bioten-krema-proswpoy-hmeras-spf15-glow-expert-4d-50-ml
 199335,Ultrex Men Σαμπουάν Αντιπιτυριδικό Deep Clean Action Κανονικά Μαλλιά 225 ml,ULTREX,igia-omorfia,,l,10.44,,https://xalkiadakis.gr/product/ultrex-men-sampoyan-antipitiridiko-deep-clean-action-kanonika-mallia-225-ml
 199336,Dove Αφρόλουτρο Petal Soft 720 ml,DOVE,igia-omorfia,,l,4.33,,https://xalkiadakis.gr/product/dove-afroloytro-petal-soft-720-ml
-199339,Viakal Express Καθαριστικό Αλάτων Μπάνιο Spray Φρεσκάδα Λουλουδιών 800 ml,VIAKAL,ikiaki-frontida,,l,4.86,,https://xalkiadakis.gr/product/viakal-express-katharistiko-alaton-mpanio-spray-freskada-loyloydiwn-800-ml
-199340,Viakal Express Καθαριστικό Αλάτων Μπάνιο Spray Λευκά Άνθη 800 ml,VIAKAL,ikiaki-frontida,,l,4.86,,https://xalkiadakis.gr/product/viakal-express-katharistiko-alaton-mpanio-spray-lefka-anthi-800-ml
+199339,Viakal Express Καθαριστικό Αλάτων Μπάνιο Spray Φρεσκάδα Λουλουδιών 800 ml,VIAKAL,ikiaki-frontida,,l,3.74,,https://xalkiadakis.gr/product/viakal-express-katharistiko-alaton-mpanio-spray-freskada-loyloydiwn-800-ml
+199340,Viakal Express Καθαριστικό Αλάτων Μπάνιο Spray Λευκά Άνθη 800 ml,VIAKAL,ikiaki-frontida,,l,3.74,,https://xalkiadakis.gr/product/viakal-express-katharistiko-alaton-mpanio-spray-lefka-anthi-800-ml
 199342,Excellence Creme Βαφή Μαλλιών N7.7 Καστανό Μελί 48 ml,EXCELLENCE,igia-omorfia,,piece,6.53,,https://xalkiadakis.gr/product/excellence-creme-bafi-malliwn-n77-kastano-meli-48-ml
 199343,Nature Valley Crunchy Μπάρες Δημητριακών Oats & Chocolate Chips 5 x 42 gr,NATURE VALLEY,proino-rofimata-snaks,,kg,17.81,,https://xalkiadakis.gr/product/nature-valley-crunchy-mpares-dimitriakwn-oats-chocolate-chips-5-x-42-gr
 199344,Corona Μπίρα Cero Χωρίς Αλκοόλ Φιάλη 4 x 330 ml,CORONA,pota-chimi-anapsiktika,,l,6.55,,https://xalkiadakis.gr/product/corona-mpira-cero-xoris-alkool-fiali-4-x-330-ml
@@ -5839,8 +5839,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 201240,Pantene Pro V Active Nutri Plex Κρέμα Μαλλιών Χρώμα & Προστασία 230 ml,PANTENE,igia-omorfia,,l,16.26,,https://xalkiadakis.gr/product/pantene-pro-v-active-nutri-plex-krema-malliwn-xrwma-prostasia-230-ml
 201245,Pantene Pro V 3 Minute Miracle Κρέμα Μαλλιών Απαλά & Μεταξένια 220 ml,PANTENE,igia-omorfia,,l,23.82,,https://xalkiadakis.gr/product/pantene-pro-v-3-minute-miracle-krema-malliwn-apala-metaksenia-220-ml
 201246,Pantene Pro V 3 Minute Miracle Κρέμα Μαλλιών Αναδόμησης 220 ml,PANTENE,igia-omorfia,,l,23.82,,https://xalkiadakis.gr/product/pantene-pro-v-3-minute-miracle-krema-malliwn-anadomisis-220-ml
-201253,Viakal Καθαριστικό Αλάτων Spray Fresh 700 ml,VIAKAL,ikiaki-frontida,,l,5.56,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-spray-fresh-700-ml
-201258,Viakal Καθαριστικό Αλάτων Spray 800 ml,VIAKAL,ikiaki-frontida,,l,4.86,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-spray-800-ml
+201253,Viakal Καθαριστικό Αλάτων Spray Fresh 700 ml,VIAKAL,ikiaki-frontida,,l,4.27,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-spray-fresh-700-ml
+201258,Viakal Καθαριστικό Αλάτων Spray 800 ml,VIAKAL,ikiaki-frontida,,l,3.74,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-spray-800-ml
 201331,Delyas Χαρτοπετσέτες Λευκές 33 x 33 80 Τεμάχια 140 gr,DELYAS,ikiaki-frontida,,kg,5.43,,https://xalkiadakis.gr/product/delyas-xartopetsetes-lefkes-33-x-33-80-temakhia-140-gr
 201351,Ajax Καθαριστικό Spray Επιφανειών Λεβάντα Αντλία 500 ml,AJAX,ikiaki-frontida,,l,4.06,,https://xalkiadakis.gr/product/ajax-katharistiko-spray-epifaneiwn-levanta-antlia-500-ml
 201395,Elite Status Φρυγανιές Σταρένιες 125 gr,ELITE,artozacharoplastio,,kg,17.36,,https://xalkiadakis.gr/product/elite-status-frighanies-starenies-125-gr
@@ -5911,7 +5911,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 201881,Αρκάδι Υγρό Πλυντηρίου Ρούχων Κλασσικό Vegan 52 Μεζούρες 2340 ml,ΑΡΚΑΔΙ,ikiaki-frontida,,wash,0.24,,https://xalkiadakis.gr/product/arkadi-yghro-plintirioy-roukhon-klassiko-vegan-52-mezoures-2340-ml
 201888,Pampers Premium Care Πάνες Βρεφών Ν5 11-16 kg 58 Τεμάχια,PAMPERS,moro,,piece,0.29,,https://xalkiadakis.gr/product/pampers-premium-care-panes-brefwn-n5-11-16-kg-58-temakhia
 201889,Pampers Premium Care Πάνες Βρεφών Ν4 9-14 kg 68 Τεμάχια,PAMPERS,moro,,piece,0.25,,https://xalkiadakis.gr/product/pampers-premium-care-panes-brefwn-n4-9-14-kg-68-temakhia
-201892,Viakal Express Καθαριστικό Αλάτων Ντουζιέρα Spray Λευκά Άνθη 800 ml,VIAKAL,ikiaki-frontida,,l,4.86,,https://xalkiadakis.gr/product/viakal-express-katharistiko-alaton-ntoyziera-spray-lefka-anthi-800-ml
+201892,Viakal Express Καθαριστικό Αλάτων Ντουζιέρα Spray Λευκά Άνθη 800 ml,VIAKAL,ikiaki-frontida,,l,3.74,,https://xalkiadakis.gr/product/viakal-express-katharistiko-alaton-ntoyziera-spray-lefka-anthi-800-ml
 201911,Aim Οδοντόκρεμα Complete 8 Actions Complete Protection 75 ml,AIM,igia-omorfia,,l,21.07,,https://xalkiadakis.gr/product/aim-odontokrema-complete-8-actions-complete-protection-75-ml
 201912,Ultrex Men Σαμπουάν Αντιπιτυριδικό Oil Control Refresh Λιπαρά Μαλλιά 225 ml,ULTREX,igia-omorfia,,l,10.44,,https://xalkiadakis.gr/product/ultrex-men-sampoyan-antipitiridiko-oil-control-refresh-lipara-mallia-225-ml
 201917,Santa Maria Σάλτσα Hot Pepper 85 ml,SANTA MARIA,siskeuasmena-trofima,,l,21.41,,https://xalkiadakis.gr/product/santa-maria-saltsa-hot-pepper-85-ml
@@ -6015,7 +6015,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 202391,Hansaplast Kids Επιδεσμικά Aqua Protect 20 Τεμάχια,HANSAPLAST,igia-omorfia,,piece,0.2,,https://xalkiadakis.gr/product/hansaplast-kids-epidesmika-aqua-protect-20-temakhia
 202400,Tostaki Λουκάνικα Κοκτέιλ Χωρίς Γλουτένη 250 gr,TOSTAKI,allantika-delicatessen,,kg,4.96,,https://xalkiadakis.gr/product/tostaki-loykanika-kokteil-xoris-gloyteni-250-gr
 202401,Creta Farms Εν Ελλάδι Μορταδέλα Ψητή Χωρίς Γλουτένη,CRETA FARMS,allantika-delicatessen,,kg,10.8,,https://xalkiadakis.gr/product/creta-farms-en-elladi-mortadela-psiti-xoris-gloyteni
-202416,Ήρα Αλάτι Κλασικό Θαλασσινό Ιωδιούχο Ψιλό 3 x 500 gr,ΗΡΑ,siskeuasmena-trofima,,kg,1.41,,https://xalkiadakis.gr/product/ira-alati-klasiko-thalassino-iodioukho-psilo-3-x-500-gr
+202416,Ήρα Αλάτι Κλασικό Θαλασσινό Ιωδιούχο Ψιλό 3 x 500 gr,ΗΡΑ,siskeuasmena-trofima,,kg,1.49,,https://xalkiadakis.gr/product/ira-alati-klasiko-thalassino-iodioukho-psilo-3-x-500-gr
 202447,Candia Μπίρα Lager Φιάλη 750 ml,CANDIA,pota-chimi-anapsiktika,,l,2.64,,https://xalkiadakis.gr/product/candia-mpira-lager-fiali-750-ml
 202448,Elite Crackers Μεσογειακά Με Ντομάτα & Βασιλικό 3 x 105 gr,ELITE,proino-rofimata-snaks,,kg,11.27,,https://xalkiadakis.gr/product/elite-crackers-mesogheiaka-me-ntomata-basiliko-3-x-105-gr
 202449,Elite Crackers Μεσογειακά Με Φέτα & Ρίγανη 3 x 105 gr,ELITE,proino-rofimata-snaks,,kg,11.27,,https://xalkiadakis.gr/product/elite-crackers-mesogheiaka-me-feta-righani-3-x-105-gr
@@ -6246,13 +6246,13 @@ code,name,brand,category,size,unit,unit_price,ean,url
 203823,Bio Farma Ζάχαρη Demerara Βιολογική 450 gr,BIO FARMA,siskeuasmena-trofima,,kg,5.51,,https://xalkiadakis.gr/product/bio-farma-zakhari-demerara-biologhiki-450-gr
 203825,Bio Farma Τομάτα Σπιτική Βιολογική 680 gr,BIO FARMA,siskeuasmena-trofima,,kg,4.82,,https://xalkiadakis.gr/product/bio-farma-tomata-spitiki-biologhiki-680-gr
 203827,Milko Σοκολατούχο Γάλα Χωρίς Γλουτένη 500 ml,MILKO,galaktokomika-idi-psigiou,,l,2.5,,https://xalkiadakis.gr/product/milko-sokolatoukho-gala-xoris-gloyteni-500-ml-1
-203828,Sushida Kyoto Mix 9 Τεμάχια 210 gr,SUSHIDA,etima-geumata,,kg,27.52,,https://xalkiadakis.gr/product/sushida-kyoto-mix-9-temakhia-210-gr
-203829,Sushida Tokyo Mix 9 Τεμάχια 190 gr,SUSHIDA,etima-geumata,,kg,30.42,,https://xalkiadakis.gr/product/sushida-tokyo-mix-9-temakhia-190-gr
-203830,Sushida Philadelphia Roll 8 Τεμάχια 205 gr,SUSHIDA,etima-geumata,,kg,28.2,,https://xalkiadakis.gr/product/sushida-philadelphia-roll-8-temakhia-205-gr
-203831,Sushida California Roll 8 Τεμάχια 205 gr,SUSHIDA,etima-geumata,,kg,28.2,,https://xalkiadakis.gr/product/sushida-california-roll-8-temakhia-205-gr
-203832,Sushida Onigiri California 125 gr,SUSHIDA,etima-geumata,,kg,19.36,,https://xalkiadakis.gr/product/sushida-onigiri-california-125-gr
-203833,Sushida Onigiri Rainbow Trout Teryaki 125 gr,SUSHIDA,etima-geumata,,kg,19.36,,https://xalkiadakis.gr/product/sushida-onigiri-rainbow-trout-teryaki-125-gr
-203834,Sushida Onigiri Tuna 125 gr,SUSHIDA,etima-geumata,,kg,19.36,,https://xalkiadakis.gr/product/sushida-onigiri-tuna-125-gr
+203828,Sushida Kyoto Mix 9 Τεμάχια 210 gr,SUSHIDA,etima-geumata,,kg,32.38,,https://xalkiadakis.gr/product/sushida-kyoto-mix-9-temakhia-210-gr
+203829,Sushida Tokyo Mix 9 Τεμάχια 190 gr,SUSHIDA,etima-geumata,,kg,35.79,,https://xalkiadakis.gr/product/sushida-tokyo-mix-9-temakhia-190-gr
+203830,Sushida Philadelphia Roll 8 Τεμάχια 205 gr,SUSHIDA,etima-geumata,,kg,33.17,,https://xalkiadakis.gr/product/sushida-philadelphia-roll-8-temakhia-205-gr
+203831,Sushida California Roll 8 Τεμάχια 205 gr,SUSHIDA,etima-geumata,,kg,33.17,,https://xalkiadakis.gr/product/sushida-california-roll-8-temakhia-205-gr
+203832,Sushida Onigiri California 125 gr,SUSHIDA,etima-geumata,,kg,22.8,,https://xalkiadakis.gr/product/sushida-onigiri-california-125-gr
+203833,Sushida Onigiri Rainbow Trout Teryaki 125 gr,SUSHIDA,etima-geumata,,kg,22.8,,https://xalkiadakis.gr/product/sushida-onigiri-rainbow-trout-teryaki-125-gr
+203834,Sushida Onigiri Tuna 125 gr,SUSHIDA,etima-geumata,,kg,22.8,,https://xalkiadakis.gr/product/sushida-onigiri-tuna-125-gr
 203840,Heinz Κέτσαπ Top Down 250 gr,HEINZ,siskeuasmena-trofima,,kg,7.44,,
 203841,Heinz Μαγιονέζα Top Down 220 ml,HEINZ,siskeuasmena-trofima,,l,8.45,,https://xalkiadakis.gr/product/heinz-maghioneza-top-down-220-ml
 203848,Barilla Σάλτσα Πίτσας Χωρίς Γλουτένη 400 gr,BARILLA,siskeuasmena-trofima,,kg,7.45,,https://xalkiadakis.gr/product/barilla-saltsa-pitsas-xoris-gloyteni-400-gr
@@ -6414,7 +6414,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 204660,Filema Σετ Ελιάς Με Μπαχαρικά Ελαιόλαδο & Μέλια,FILEMA,allantika-delicatessen,,piece,11.9,,
 204694,Adoro Κρέμα Γάλακτος 35% 3 x 200 ml,ADORO,galaktokomika-idi-psigiou,,l,6.85,,https://xalkiadakis.gr/product/adoro-krema-galaktos-35-3-x-200-ml
 204701,Adoro Κρέμα Γάλακτος Per Pasta 15% 3 x 200 ml,ADORO,galaktokomika-idi-psigiou,,l,5.53,,https://xalkiadakis.gr/product/adoro-krema-galaktos-per-pasta-15-3-x-200-ml
-204702,"Νουνού Στραγγιστό Γιάουρτι 1,5% Χωρίς Λακτόζη 900 gr",ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,kg,5.36,,https://xalkiadakis.gr/product/noynou-straghghisto-giaoyrti-15-xoris-laktozi-900-gr
+204702,"Νουνού Στραγγιστό Γιάουρτι 1,5% Χωρίς Λακτόζη 900 gr",ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,kg,4.01,,https://xalkiadakis.gr/product/noynou-straghghisto-giaoyrti-15-xoris-laktozi-900-gr
 204703,Φάγε Total Στραγγιστό Γιαούρτι 0% 3 x 200 gr,ΦΑΓΕ,galaktokomika-idi-psigiou,,kg,7.08,,https://xalkiadakis.gr/product/faghe-total-straghghisto-giaourti-0-3-x-200-gr
 204704,Regina Silk Χαρτί Υγείας Χαμομήλι 3φυλλο 8 Τεμάχια 640 gr,REGINA,ikiaki-frontida,,kg,4.19,,https://xalkiadakis.gr/product/regina-silk-xarti-yghias-xamomili-3fillo-8-temakhia-640-gr
 204705,Golden Olive History Έξτρα Παρθένο Ελαιόλαδο 0.2 250 ml,GOLDEN OLIVE HISTORY,siskeuasmena-trofima,,l,16.4,,
@@ -6929,8 +6929,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 206815,Colgate Στοματικό Διάλυμα Total Active Gum 500 ml,COLGATE,igia-omorfia,,l,7.98,,https://xalkiadakis.gr/product/colgate-stomatiko-dialima-total-active-gum-500-ml
 206818,Κανάκης Φασόλια Γίγαντες 500 gr,ΚΑΝΑΚΗΣ,siskeuasmena-trofima,,kg,8.4,,https://xalkiadakis.gr/product/kanakis-fasolia-gighantes-500-gr
 206822,Όλυμπος Κρέμα Pistachio Φιστίκι Κελυφωτό 200 gr,ΟΛΥΜΠΟΣ,proino-rofimata-snaks,,kg,19.25,,https://xalkiadakis.gr/product/olimpos-krema-pistachio-fistiki-kelifoto-200-gr
-206826,Lucia's Farm Τοματίνια 250 gr,LUCIA'S FARM,frouta-lachanika,,kg,9.2,,
-206827,Lucia's Farm Τομάτες Τσαμπί 500 gr,LUCIA'S FARM,frouta-lachanika,,kg,6.9,,
+206826,Lucia's Farm Τοματίνια 250 gr,LUCIA'S FARM,frouta-lachanika,,kg,9.2,,https://xalkiadakis.gr/product/lucias-farm-tomatinia-250-gr
+206827,Lucia's Farm Τομάτες Τσαμπί 500 gr,LUCIA'S FARM,frouta-lachanika,,kg,6.9,,https://xalkiadakis.gr/product/lucias-farm-tomates-tsampi-500-gr
 206829,Lucia's Farm Πατάτες Μυρτώ 3kg,LUCIA'S FARM,frouta-lachanika,,kg,1.55,,https://xalkiadakis.gr/product/lucias-farm-patates-mirtw-3kg
 206830,Μπλοκ Globus Α4 Ριγέ 50 Φύλλα,,idi-spitiou,,piece,0.95,,https://xalkiadakis.gr/product/mplok-globus-a4-righe-50-fylla
 206832,Mastiqua Ανθρακούχο Νερό Pink Grapefruit Με Μαστιχόνερο 330 ml,MASTIQUA,pota-chimi-anapsiktika,,l,3.82,,https://xalkiadakis.gr/product/mastiqua-anthrakoukho-nero-pink-grapefruit-me-mastikhonero-330-ml
@@ -7019,7 +7019,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 207351,O.B. Pro Extra Protect Ταμπόν Normal 16 Τεμάχια,O.B.,igia-omorfia,,piece,0.24,,https://xalkiadakis.gr/product/ob-pro-extra-protect-tampon-normal-16-temakhia
 207364,Φοντανιέρα Με Καπάκι & Πόδι Γύαλινη 16.5 x 16.5 cm,,idi-spitiou,,piece,6.98,,https://xalkiadakis.gr/product/fontaniera-me-kapaki-podi-gyalini-165-x-165-cm
 20745,Listerine Στοματικό Διάλυμα Cool Mint 250 ml,LISTERINE,igia-omorfia,,l,9.88,,https://xalkiadakis.gr/product/listerine-stomatiko-dialima-cool-mint-250-ml
-207468,Μπάλα Χριστουγεννιάτικη Γκλίτερ Κόκκινη 12.5 cm,,idi-spitiou,,piece,0.12,,https://xalkiadakis.gr/product/mpala-xristoyghenniatiki-gkliter-kokkini-125-cm
+207468,Μπάλα Χριστουγεννιάτικη Γκλίτερ Κόκκινη 12.5 cm,,epochika,,piece,0.12,,https://xalkiadakis.gr/product/mpala-xristoyghenniatiki-gkliter-kokkini-125-cm
 207473,Finish Powerball Quantum All In 1 Κάψουλες Πλυντηρίου Πιάτων Λεμόνι 56 Τεμάχια,FINISH,ikiaki-frontida,,piece,0.18,,https://xalkiadakis.gr/product/finish-powerball-quantum-all-in-1-kapsoyles-plintirioy-piaton-lemoni-56-temakhia
 207476,Dettol Σαπούνι Αντιβακτηριδιακό Για Ευαίσθητες Επιδερμίδες 4 x 85 gr,DETTOL,igia-omorfia,,kg,7.5,,https://xalkiadakis.gr/product/dettol-sapouni-antivaktiridiako-gia-efaisthites-epidermides-4-x-85-gr
 207477,Nan Γάλα Bio N3 2ης Βρεφικής Ηλικίας 10+ Μηνών Σε Σκόνη Βιολογικό 800 gr,NAN,moro,,kg,27.43,,https://xalkiadakis.gr/product/nan-gala-bio-n3-2is-brefikis-hlikias-10-minwn-se-skoni-biologhiko-800-gr
@@ -7096,8 +7096,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 208036,Κουτί Αποθήκευσης 3 Χρωμάτων 49 x 31 x 30 cm,,idi-spitiou,,piece,9.5,,https://xalkiadakis.gr/product/koyti-apothikefsis-3-xromaton-49-x-31-x-30-cm
 208049,Monster Energy Ενεργειακό Ποτό Lando Norris Χωρίς Ζάχαρη 500 ml,MONSTER,pota-chimi-anapsiktika,,l,2.0,,https://xalkiadakis.gr/product/monster-energy-energheiako-poto-lando-norris-xoris-zakhari-500-ml
 208051,Palmolive Skin Radiance Αφρόλουτρο Blueberry & Lily 500 ml,PALMOLIVE,igia-omorfia,,l,4.66,,https://xalkiadakis.gr/product/palmolive-skin-radiance-afroloytro-blueberry-lily-500-ml
-208060,Κερί Κυλινδρικό Φλόγα 3D 7.5 x 12.5 cm,,idi-spitiou,,piece,3.7,,https://xalkiadakis.gr/product/keri-kilindriko-flogha-3d-75-x-125-cm
-208061,Κερί Κυλινδρικό Φλόγα 3D 7.5 x 15 cm,,idi-spitiou,,piece,3.98,,https://xalkiadakis.gr/product/keri-kilindriko-flogha-3d-75-x-15-cm
+208060,Κερί Κυλινδρικό Φλόγα 3D 7.5 x 12.5 cm,,epochika,,piece,3.7,,https://xalkiadakis.gr/product/keri-kilindriko-flogha-3d-75-x-125-cm
+208061,Κερί Κυλινδρικό Φλόγα 3D 7.5 x 15 cm,,epochika,,piece,3.98,,https://xalkiadakis.gr/product/keri-kilindriko-flogha-3d-75-x-15-cm
 208091,Nescafe Cappuccino Unsweetened Taste 7 x 14.2 gr,NESCAFE,proino-rofimata-snaks,,piece,0.36,,https://xalkiadakis.gr/product/nescafe-cappuccino-unsweetened-taste-7-x-142-gr
 208118,Special Foods Ροζ Αλάτι Ιμαλαίων Αλάτι Ψιλό 650 gr,SPECIAL FOODS,siskeuasmena-trofima,,kg,1.95,,https://xalkiadakis.gr/product/special-foods-roz-alati-imalaion-alati-psilo-650-gr
 20812,Diana Σλίπ Easy Mini Small/Medium/Large/XLarge,DIANA NUOVA,igia-omorfia,,piece,3.66,,https://xalkiadakis.gr/product/diana-slip-easy-mini-smallmediumlargexlarge
@@ -8103,7 +8103,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 213023,Χριστουγεννιάτικη Κούπα Πορσελάνης Carousel 480 ml,,idi-spitiou,,piece,3.3,,https://xalkiadakis.gr/product/xristoyghenniatiki-koupa-porselanis-carousel-480-ml
 213024,Χριστουγεννιάτικη Κούπα Πορσελάνης Village 480 ml,,idi-spitiou,,piece,2.8,,https://xalkiadakis.gr/product/xristoyghenniatiki-koupa-porselanis-village-480-ml
 213026,Χριστουγεννιάτικη Κούπα Πορσελάνης Spirit 350 ml,,idi-spitiou,,piece,2.5,,https://xalkiadakis.gr/product/xristoyghenniatiki-koupa-porselanis-spirit-350-ml
-213028,Aroma Di Rogito Perfume Diffuser Αρωματικό Χώρου Red Fruits 100 ml,AROMA DI ROGITO,idi-spitiou,,piece,3.98,,https://xalkiadakis.gr/product/aroma-di-rogito-perfume-diffuser-aromatiko-xwroy-red-fruits-100-ml
+213028,Aroma Di Rogito Perfume Diffuser Αρωματικό Χώρου Red Fruits 100 ml,AROMA DI ROGITO,epochika,,piece,3.98,,https://xalkiadakis.gr/product/aroma-di-rogito-perfume-diffuser-aromatiko-xwroy-red-fruits-100-ml
 213030,Χριστουγεννιάτικο Μπωλ Γυάλινο Gingerbread 21 cm,,idi-spitiou,,piece,2.98,,https://xalkiadakis.gr/product/xristoyghenniatiko-mpol-gialino-gingerbread-21-cm
 213031,Χριστουγεννιάτικη Τουρτιέρα Γυάλινη Gingerbread 25 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/xristoyghenniatiki-toyrtiera-gialini-gingerbread-25-cm
 213032,Χριστουγεννιάτικη Πιατέλα Γυάλινη Gingerbread 30 cm,,idi-spitiou,,piece,4.9,,https://xalkiadakis.gr/product/xristoyghenniatiki-piatela-gialini-gingerbread-30-cm
@@ -8118,17 +8118,17 @@ code,name,brand,category,size,unit,unit_price,ean,url
 213048,Maggi Κύβοι Ζωμού Κότας 18 x 10 gr,MAGGI,siskeuasmena-trofima,,kg,16.0,,https://xalkiadakis.gr/product/maggi-kyvoi-zomou-kotas-18-x-10-gr
 213049,Maggi Κύβοι Ζωμού Κότας 12 x 10 gr,MAGGI,siskeuasmena-trofima,,kg,14.08,,https://xalkiadakis.gr/product/maggi-kyvoi-zomou-kotas-12-x-10-gr
 213050,Maggi Κύβοι Ζωμού Λαχανικών 12 x 10 gr,MAGGI,siskeuasmena-trofima,,kg,14.08,,https://xalkiadakis.gr/product/maggi-kyvoi-zomou-lakhanikwn-12-x-10-gr
-213054,Λούτρινο Χριστουγεννιάτικο Grinch Με Κασκόλ 50 cm,,idi-spitiou,,piece,9.9,,https://xalkiadakis.gr/product/loutrino-xristoyghenniatiko-grinch-me-kaskol-50-cm
-213056,Μαξιλάρι Χριστουγεννιάτικο Grinch 32 cm,,idi-spitiou,,piece,9.9,,https://xalkiadakis.gr/product/maksilari-xristoyghenniatiko-grinch-32-cm
-213058,Λούτρινος Τάρανδος Αφρατούλης Σιέλ/Καφέ 34 cm,,idi-spitiou,,piece,11.9,,https://xalkiadakis.gr/product/loutrinos-tarandos-afratoulis-sielkafe-34-cm
+213054,Λούτρινο Χριστουγεννιάτικο Grinch Με Κασκόλ 50 cm,,epochika,,piece,9.9,,https://xalkiadakis.gr/product/loutrino-xristoyghenniatiko-grinch-me-kaskol-50-cm
+213056,Μαξιλάρι Χριστουγεννιάτικο Grinch 32 cm,,epochika,,piece,9.9,,https://xalkiadakis.gr/product/maksilari-xristoyghenniatiko-grinch-32-cm
+213058,Λούτρινος Τάρανδος Αφρατούλης Σιέλ/Καφέ 34 cm,,epochika,,piece,11.9,,https://xalkiadakis.gr/product/loutrinos-tarandos-afratoulis-sielkafe-34-cm
 2131,Weetabix Δημητριακά Original 215 gr,WEETABIX,proino-rofimata-snaks,,kg,18.51,,https://xalkiadakis.gr/product/weetabix-dimitriaka-original-215-gr
 213104,Maggi Κύβοι Ζωμού Για Ζυμαρικά 12 x 10 gr,MAGGI,siskeuasmena-trofima,,kg,13.58,,https://xalkiadakis.gr/product/maggi-kyvoi-zomou-gia-zimarika-12-x-10-gr
 21311,Studio Line Invisi Fix Ζελέ Μαλλιών Extra Δυνατό Κράτημα 150 ml,STUDIO,igia-omorfia,,l,26.2,,https://xalkiadakis.gr/product/studio-line-invisi-fix-zele-malliwn-extra-dinato-kratima-150-ml
-213121,Νάνος Χριστουγεννιάτικος Διακοσμητικός 55 cm,,idi-spitiou,,piece,14.5,,https://xalkiadakis.gr/product/nanos-xristoyghenniatikos-diakosmitikos-55-cm
-213122,Νάνος Χριστουγεννιάτικος Διακοσμητικός 80 cm,,idi-spitiou,,piece,19.8,,https://xalkiadakis.gr/product/nanos-xristoyghenniatikos-diakosmitikos-80-cm
-213130,Σπιτάκι Χριστουγεννιάτικο Ξύλινο Με Φως 23 x 14 x 32 cm,,idi-spitiou,,piece,10.9,,https://xalkiadakis.gr/product/spitaki-xristoyghenniatiko-ksylino-me-fos-23-x-14-x-32-cm
-213132,Καρουζέλ Με Μουσική 22 cm,,idi-spitiou,,piece,9.9,,https://xalkiadakis.gr/product/karoyzel-me-moysiki-22-cm
-213141,Αερόστατο Διακοσμητικό Με Φως 25 x 20 x 60 cm,,idi-spitiou,,piece,18.9,,https://xalkiadakis.gr/product/aerostato-diakosmitiko-me-fos-25-x-20-x-60-cm
+213121,Νάνος Χριστουγεννιάτικος Διακοσμητικός 55 cm,,epochika,,piece,14.5,,https://xalkiadakis.gr/product/nanos-xristoyghenniatikos-diakosmitikos-55-cm
+213122,Νάνος Χριστουγεννιάτικος Διακοσμητικός 80 cm,,epochika,,piece,19.8,,https://xalkiadakis.gr/product/nanos-xristoyghenniatikos-diakosmitikos-80-cm
+213130,Σπιτάκι Χριστουγεννιάτικο Ξύλινο Με Φως 23 x 14 x 32 cm,,epochika,,piece,10.9,,https://xalkiadakis.gr/product/spitaki-xristoyghenniatiko-ksylino-me-fos-23-x-14-x-32-cm
+213132,Καρουζέλ Με Μουσική 22 cm,,epochika,,piece,9.9,,https://xalkiadakis.gr/product/karoyzel-me-moysiki-22-cm
+213141,Αερόστατο Διακοσμητικό Με Φως 25 x 20 x 60 cm,,epochika,,piece,18.9,,https://xalkiadakis.gr/product/aerostato-diakosmitiko-me-fos-25-x-20-x-60-cm
 213154,Κηροπήγιο Χριστουγεννιάτικο Διακοσμητικό Χρυσό 25 cm,,idi-spitiou,,piece,5.0,,https://xalkiadakis.gr/product/kiropighio-xristoyghenniatiko-diakosmitiko-xriso-25-cm
 21317,Φήμη Σόδα Αναψυκτικό 330 ml,ΦΗΜΗ,pota-chimi-anapsiktika,,l,1.15,,https://xalkiadakis.gr/product/fimi-soda-anapsiktiko-330-ml
 21318,Φήμη Πορτοκαλάδα Αναψυκτικό 330 ml,ΦΗΜΗ,pota-chimi-anapsiktika,,l,1.45,,https://xalkiadakis.gr/product/fimi-portokalada-anapsiktiko-330-ml
@@ -8136,11 +8136,11 @@ code,name,brand,category,size,unit,unit_price,ean,url
 21320,Φήμη Μπυράλ Αναψυκτικό 330 ml,ΦΗΜΗ,pota-chimi-anapsiktika,,l,1.45,,https://xalkiadakis.gr/product/fimi-mpiral-anapsiktiko-330-ml
 213201,Μπισκοτιέρα Κεραμική Κόκκινη Ρόδι 11.5 cm,,idi-spitiou,,piece,4.9,,https://xalkiadakis.gr/product/mpiskotiera-keramiki-kokkini-rodi-115-cm
 213202,Μπισκοτιέρα Κεραμική Κόκκινη Ρόδι 15 cm,,idi-spitiou,,piece,7.7,,https://xalkiadakis.gr/product/mpiskotiera-keramiki-kokkini-rodi-15-cm
-213228,Ξωτικό Κόκκινο/Πράσινο Καρό 50 cm,,idi-spitiou,,piece,17.5,,https://xalkiadakis.gr/product/ksotiko-kokkinoprasino-karo-50-cm
-213229,Ξωτικό Κόκκινο/Πράσινο Καρό 30 cm,,idi-spitiou,,piece,12.8,,https://xalkiadakis.gr/product/ksotiko-kokkinoprasino-karo-30-cm
+213228,Ξωτικό Κόκκινο/Πράσινο Καρό 50 cm,,epochika,,piece,17.5,,https://xalkiadakis.gr/product/ksotiko-kokkinoprasino-karo-50-cm
+213229,Ξωτικό Κόκκινο/Πράσινο Καρό 30 cm,,epochika,,piece,12.8,,https://xalkiadakis.gr/product/ksotiko-kokkinoprasino-karo-30-cm
 213232,Μπισκοτιέρα Στρογγυλή Κεραμική Κόκκινη Joy 13 x 7 cm,,idi-spitiou,,piece,6.2,,https://xalkiadakis.gr/product/mpiskotiera-stroghghili-keramiki-kokkini-joy-13-x-7-cm
-213243,Χριστουγεννιάτικο Δεντράκι Χρυσό Με Glitter 17 χ 50 cm,,idi-spitiou,,piece,9.8,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentraki-xriso-me-glitter-17-kh-50-cm
-213244,Χριστουγεννιάτικο Δεντράκι Χρυσό Με Glitter 20 χ 60 cm,,idi-spitiou,,piece,12.8,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentraki-xriso-me-glitter-20-kh-60-cm
+213243,Χριστουγεννιάτικο Δεντράκι Χρυσό Με Glitter 17 χ 50 cm,,epochika,,piece,9.8,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentraki-xriso-me-glitter-17-kh-50-cm
+213244,Χριστουγεννιάτικο Δεντράκι Χρυσό Με Glitter 20 χ 60 cm,,epochika,,piece,12.8,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentraki-xriso-me-glitter-20-kh-60-cm
 213246,Κηροπήγιο Χριστουγεννιάτικο Γυάλινο Πράσινο 8 x 10 cm,,idi-spitiou,,piece,2.9,,https://xalkiadakis.gr/product/kiropighio-xristoyghenniatiko-gialino-prasino-8-x-10-cm
 213247,Κηροπήγιο Χριστουγεννιάτικο Γυάλινο Κόκκινο 7.3 x 8 cm,,idi-spitiou,,piece,2.2,,https://xalkiadakis.gr/product/kiropighio-xristoyghenniatiko-gialino-kokkino-73-x-8-cm
 213248,Κηροπήγιο Χριστουγεννιάτικο Κόκκινο 10.9 x 17.2 cm,,idi-spitiou,,piece,5.2,,https://xalkiadakis.gr/product/kiropighio-xristoyghenniatiko-kokkino-109-x-172-cm
@@ -8189,7 +8189,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 213546,Σταματογιώργης Παραδοσιακό Γιαούρτι Πρόβειο 950 gr,ΣΤΑΜΑΤΟΓΙΩΡΓΗΣ,galaktokomika-idi-psigiou,,kg,4.47,,https://xalkiadakis.gr/product/stamatoghiwrghis-paradosiako-giaourti-proveio-950-gr
 213563,Μπισκοτιέρα Κεραμκή Αστέρι 22 x 22 x 10 cm,,idi-spitiou,,piece,8.9,,https://xalkiadakis.gr/product/mpiskotiera-keramki-asteri-22-x-22-x-10-cm
 213564,Μπισκοτιέρα Κεραμκή Αστέρι 17 x 17 x 19 cm,,idi-spitiou,,piece,5.9,,https://xalkiadakis.gr/product/mpiskotiera-keramki-asteri-17-x-17-x-19-cm
-213565,Μπισκοτιέρα Κεραμκή 14 x 14 x 17 cm,,idi-spitiou,,piece,5.9,,https://xalkiadakis.gr/product/mpiskotiera-keramki-14-x-14-x-17-cm
+213565,Μπισκοτιέρα Κεραμκή 14 x 14 x 17 cm,,epochika,,piece,5.9,,https://xalkiadakis.gr/product/mpiskotiera-keramki-14-x-14-x-17-cm
 213566,Μπισκοτιέρα Κεραμκή Δέντρο 19 x 17 x 9 cm,,idi-spitiou,,piece,5.9,,https://xalkiadakis.gr/product/mpiskotiera-keramki-dentro-19-x-17-x-9-cm
 213567,Μπισκοτιέρα Κεραμκή Δέντρο 23 x 18 x 10 cm,,idi-spitiou,,piece,8.9,,https://xalkiadakis.gr/product/mpiskotiera-keramki-dentro-23-x-18-x-10-cm
 213569,Αερόθερμο FH11ER Άσπρο 1700W/2000W,,idi-spitiou,,piece,10.5,,https://xalkiadakis.gr/product/aerothermo-fh11er-aspro-1700w2000w
@@ -8208,7 +8208,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 213589,Smarties Κουφετάκια Mini Γεμιστά Με Σοκολάτα Γάλακτος 187 gr,SMARTIES,proino-rofimata-snaks,,kg,17.86,,https://xalkiadakis.gr/product/smarties-koyfetakia-mini-gemista-me-sokolata-galaktos-187-gr
 213591,Ankor Μπρίκι Ηλεκτρικό Μαύρο 1000W 400 ml,,idi-spitiou,,piece,13.9,,https://xalkiadakis.gr/product/ankor-mpriki-hlektriko-mauro-1000w-400-ml
 213596,Oral B iO Kids Οδοντόβουρτσα Ηλεκτρική Disney Stitch 6+ Ετών,ORAL B,igia-omorfia,,piece,43.71,,https://xalkiadakis.gr/product/oral-b-io-kids-odontovoyrtsa-hlektriki-disney-stitch-6-etwn
-213597,Viakal Καθαριστικό Αλάτων Spray Αντιβακτηριδιακό 750 ml,VIAKAL,ikiaki-frontida,,l,4.75,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-spray-antivaktiridiako-750-ml
+213597,Viakal Καθαριστικό Αλάτων Spray Αντιβακτηριδιακό 750 ml,VIAKAL,ikiaki-frontida,,l,3.65,,https://xalkiadakis.gr/product/viakal-katharistiko-alaton-spray-antivaktiridiako-750-ml
 213621,Vitakraft Pure Strips Λωρίδες Κρέατος Για Σκύλους Αρνί 80 gr,VITAKRAFT,katikidia,,kg,32.5,,https://xalkiadakis.gr/product/vitakraft-pure-strips-lorides-kreatos-gia-skyloys-arni-80-gr
 213622,Vitakraft Pure Strips Λωρίδες Κρέατος Για Σκύλους Κουνέλι 80 gr,VITAKRAFT,katikidia,,kg,32.5,,https://xalkiadakis.gr/product/vitakraft-pure-strips-lorides-kreatos-gia-skyloys-koyneli-80-gr
 213633,Varta Μπαταρίες Longlife Αλκαλικές AA 6 Τεμάχια,VARTA,idi-spitiou,,piece,0.52,,https://xalkiadakis.gr/product/varta-mpataries-longlife-alkalikes-aa-6-temakhia
@@ -8294,30 +8294,30 @@ code,name,brand,category,size,unit,unit_price,ean,url
 213957,Μαξιλάρι Γούνινο Διακοσμητικό 45 x 45 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/maksilari-gounino-diakosmitiko-45-x-45-cm
 213963,Gerber Φρουτοπουρές Με Μπανάνα & Μήλο 4+ Μηνών Χωρίς Προσθήκη Ζάχαρης Χωρίς Γλουτένη 90 gr,GERBER,moro,,kg,18.89,,https://xalkiadakis.gr/product/gerber-froytopoyres-me-mpanana-milo-4-minwn-xoris-prosthiki-zakharis-xoris-gloyteni-90-gr
 213964,Gerber Φρουτοπουρές Με Μήλο Μπανάνα & Βρώμη 6+ Μηνών Χωρίς Προσθήκη Ζάχαρης 90 gr,GERBER,moro,,kg,19.22,,https://xalkiadakis.gr/product/gerber-froytopoyres-me-milo-mpanana-brwmi-6-minwn-xoris-prosthiki-zakharis-90-gr
-213970,Κερί Κυλινδρικό Φλόγα 3D 7.5 x 10 cm,,idi-spitiou,,piece,3.5,,https://xalkiadakis.gr/product/keri-kilindriko-flogha-3d-75-x-10-cm
-213981,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 40 cm,,idi-spitiou,,piece,7.8,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-40-cm
-213982,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 50 cm,,idi-spitiou,,piece,9.98,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-50-cm
-213983,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 60 cm,,idi-spitiou,,piece,11.9,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-60-cm
+213970,Κερί Κυλινδρικό Φλόγα 3D 7.5 x 10 cm,,epochika,,piece,3.5,,https://xalkiadakis.gr/product/keri-kilindriko-flogha-3d-75-x-10-cm
+213981,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 40 cm,,epochika,,piece,7.8,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-40-cm
+213982,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 50 cm,,epochika,,piece,9.98,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-50-cm
+213983,Χριστουγεννιάτικο Δέντρο Με Γκι Κόκκινα Χρυσά 60 cm,,epochika,,piece,11.9,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-me-gki-kokkina-xrisa-60-cm
 213995,Ρόδι Χριστουγεννιάτικο Κόκκινο Χρυσό 13.8 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-kokkino-xriso-138-cm
-213996,Ρόδι Χριστουγεννιάτικο Πράσινο Χρυσό 13.8 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-prasino-xriso-138-cm
+213996,Ρόδι Χριστουγεννιάτικο Πράσινο Χρυσό 13.8 cm,,epochika,,piece,6.9,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-prasino-xriso-138-cm
 214035,Κορνίζα Πολυεστερική Χρυσή Λέπια 13 x 18 cm,,idi-spitiou,,piece,7.9,,https://xalkiadakis.gr/product/korniza-poliesteriki-xrisi-lepia-13-x-18-cm
 214036,Κορνίζα Πολυεστερική Χρυσή Λέπια 15 x 20 cm,,idi-spitiou,,piece,9.9,,https://xalkiadakis.gr/product/korniza-poliesteriki-xrisi-lepia-15-x-20-cm
 214037,Κορνίζα Πολυεστερική Χρυσή Μπίλιες Γραμμές 13 x 18 cm,,idi-spitiou,,piece,7.9,,https://xalkiadakis.gr/product/korniza-poliesteriki-xrisi-mpilies-grammes-13-x-18-cm
 214038,Κορνίζα Πολυεστερική Χρυσή Μπίλιες Γραμμές 15 x 20 cm,,idi-spitiou,,piece,9.9,,https://xalkiadakis.gr/product/korniza-poliesteriki-xrisi-mpilies-grammes-15-x-20-cm
-214056,Κερί Κυλινδρικό Κόκκινο Με Μπαταρία 7.5 x 10 cm,,idi-spitiou,,piece,6.2,,https://xalkiadakis.gr/product/keri-kilindriko-kokkino-me-mpataria-75-x-10-cm
-214057,Κερί Κυλινδρικό Κόκκινο Με Μπαταρία 7.5 x 12.5 cm,,idi-spitiou,,piece,6.5,,https://xalkiadakis.gr/product/keri-kilindriko-kokkino-me-mpataria-75-x-125-cm
-214058,Κερί Κυλινδρικό Κόκκινο Με Μπαταρία 7.5 x 15 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/keri-kilindriko-kokkino-me-mpataria-75-x-15-cm
-214059,Κερί Μπάλα Κόκκινο 10 x 10 x 7.8 cm,,idi-spitiou,,piece,6.5,,https://xalkiadakis.gr/product/keri-mpala-kokkino-10-x-10-x-78-cm
-214060,Κερί Μπάλα Κόκκινο 12 x 12 x 11 cm,,idi-spitiou,,piece,8.5,,https://xalkiadakis.gr/product/keri-mpala-kokkino-12-x-12-x-11-cm
+214056,Κερί Κυλινδρικό Κόκκινο Με Μπαταρία 7.5 x 10 cm,,epochika,,piece,6.2,,https://xalkiadakis.gr/product/keri-kilindriko-kokkino-me-mpataria-75-x-10-cm
+214057,Κερί Κυλινδρικό Κόκκινο Με Μπαταρία 7.5 x 12.5 cm,,epochika,,piece,6.5,,https://xalkiadakis.gr/product/keri-kilindriko-kokkino-me-mpataria-75-x-125-cm
+214058,Κερί Κυλινδρικό Κόκκινο Με Μπαταρία 7.5 x 15 cm,,epochika,,piece,6.9,,https://xalkiadakis.gr/product/keri-kilindriko-kokkino-me-mpataria-75-x-15-cm
+214059,Κερί Μπάλα Κόκκινο 10 x 10 x 7.8 cm,,epochika,,piece,6.5,,https://xalkiadakis.gr/product/keri-mpala-kokkino-10-x-10-x-78-cm
+214060,Κερί Μπάλα Κόκκινο 12 x 12 x 11 cm,,epochika,,piece,8.5,,https://xalkiadakis.gr/product/keri-mpala-kokkino-12-x-12-x-11-cm
 214061,Κερί Κυλινδρικό Πράσινο Με Μπαταρία 7.5 x 10 cm,,idi-spitiou,,piece,6.2,,https://xalkiadakis.gr/product/keri-kilindriko-prasino-me-mpataria-75-x-10-cm
 214062,Κερί Κυλινδρικό Πράσινο Με Μπαταρία 7.5 x 12.5 cm,,idi-spitiou,,piece,6.5,,https://xalkiadakis.gr/product/keri-kilindriko-prasino-me-mpataria-75-x-125-cm
 214063,Κερί Κυλινδρικό Πράσινο Με Μπαταρία 7.5 x 15 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/keri-kilindriko-prasino-me-mpataria-75-x-15-cm
-214064,Κερί Μπάλα Πράσινο 10 x 10 x 7.8 cm,,idi-spitiou,,piece,6.5,,https://xalkiadakis.gr/product/keri-mpala-prasino-10-x-10-x-78-cm
-214065,Κερί Μπάλα Πράσινο 12 x 12 x 11 cm,,idi-spitiou,,piece,8.5,,https://xalkiadakis.gr/product/keri-mpala-prasino-12-x-12-x-11-cm
+214064,Κερί Μπάλα Πράσινο 10 x 10 x 7.8 cm,,epochika,,piece,6.5,,https://xalkiadakis.gr/product/keri-mpala-prasino-10-x-10-x-78-cm
+214065,Κερί Μπάλα Πράσινο 12 x 12 x 11 cm,,epochika,,piece,8.5,,https://xalkiadakis.gr/product/keri-mpala-prasino-12-x-12-x-11-cm
 214072,Κούκλα Μωρό Με Ποδήλατο 30.5 cm,,idi-spitiou,,piece,16.8,,https://xalkiadakis.gr/product/koukla-moro-me-podilato-305-cm
 214073,Κουκλόσπιτο Ξύλινο 32.5 x 24.5 x 30 cm 9 Τεμάχια,,idi-spitiou,,piece,37.8,,https://xalkiadakis.gr/product/koyklospito-ksylino-325-x-245-x-30-cm-9-9-temakhia
 214082,Μπωλ Σκύλου Μελαμίνης 16 cm,,katikidia,,piece,2.43,,https://xalkiadakis.gr/product/mpol-skyloy-melaminis-16-cm
-214083,Johnson's Baby Σαμπουάν & Αφρόλουτρο 2 σε 1 Για Ευαίσθητες Επιδερμίδες 500 ml,JOHNSON'S BABY,moro,,l,5.46,,https://xalkiadakis.gr/product/johnsons-baby-sampoyan-afroloytro-2-se-1-gia-efaisthites-epidermides-500-ml
+214083,Johnson's Kids Σαμπουάν & Αφρόλουτρο 2 σε 1 Για Ευαίσθητες Επιδερμίδες 500 ml,JOHNSON'S BABY,moro,,l,5.46,,https://xalkiadakis.gr/product/johnsons-baby-sampoyan-afroloytro-2-se-1-gia-efaisthites-epidermides-500-ml
 214085,Listerine Total Care Στοματικό Διάλυμα Extra Mild Alcohol Free 500 ml,LISTERINE,igia-omorfia,,l,8.4,,https://xalkiadakis.gr/product/listerine-total-care-stomatiko-dialima-extra-mild-alcohol-free-500-ml
 214099,Μακβελ Μακαρόνια Σπαγγετίνη Ν10 Χαμηλού Γλυκαιμικού Δείκτη 400 gr,ΜΑΚΒΕΛ,siskeuasmena-trofima,,kg,2.25,,https://xalkiadakis.gr/product/makvel-makaronia-spaghghetini-n10-xamilou-glikaimikou-dikti-400-gr
 214114,Kokkalis Βακαλάος Φέτα Χωρίς Λέπια Καθαρισμένα 630 gr,KOKKALIS,katepsigmena,,kg,6.83,,https://xalkiadakis.gr/product/kokkalis-bakalaos-feta-xoris-lepia-katharismena-630-gr
@@ -8393,13 +8393,13 @@ code,name,brand,category,size,unit,unit_price,ean,url
 214397,Wasa Delicate Crackers Με Θαλασσινό Αλάτι 150 gr,WASA,proino-rofimata-snaks,,kg,10.0,,https://xalkiadakis.gr/product/wasa-delicate-crackers-me-thalassino-alati-150-gr
 214400,Ρόδι Χριστουγεννιάτικο Χρυσό 7 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-7-cm
 214402,Ρόδι Χριστουγεννιάτικο Χρυσό 10 cm,,idi-spitiou,,piece,8.95,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-10-cm
-214403,Ρόδι Χριστουγεννιάτικο Χρυσό 13 cm,,idi-spitiou,,piece,15.5,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-13-cm
-214407,Ρόδι Χριστουγεννιάτικο Χρυσό 13 cm,,idi-spitiou,,piece,15.5,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-13-cm-1
+214403,Ρόδι Χριστουγεννιάτικο Χρυσό 13 cm,,epochika,,piece,15.5,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-13-cm
+214407,Ρόδι Χριστουγεννιάτικο Χρυσό 13 cm,,epochika,,piece,15.5,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-13-cm-1
 214409,Ρόδι Χριστουγεννιάτικο Χρυσό 7 cm,,idi-spitiou,,piece,6.9,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-7-cm-1
 21441,Γεράνι Γκαζόζα Αναψυκτικό 500 ml,ΓΕΡΑΝΙ,pota-chimi-anapsiktika,,l,2.0,,https://xalkiadakis.gr/product/gerani-gkazoza-anapsiktiko-500-ml
 214410,Ρόδι Χριστουγεννιάτικο Χρυσό 10 cm,,idi-spitiou,,piece,8.95,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-10-cm-1
 214411,Ρόδι Χριστουγεννιάτικο Χρυσό 13 cm,,idi-spitiou,,piece,15.5,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-xriso-13-cm-2
-214414,Ρόδι Χριστουγεννιάτικο Κόκκινο 10 cm,,idi-spitiou,,piece,8.95,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-kokkino-10-cm
+214414,Ρόδι Χριστουγεννιάτικο Κόκκινο 10 cm,,epochika,,piece,8.95,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-kokkino-10-cm
 214415,Ρόδι Χριστουγεννιάτικο Κόκκινο 13 cm,,idi-spitiou,,piece,15.5,,https://xalkiadakis.gr/product/rodi-xristoyghenniatiko-kokkino-13-cm
 21442,Γεράνι Μπυράλ Αναψυκτικό 500 ml,ΓΕΡΑΝΙ,pota-chimi-anapsiktika,,l,2.0,,https://xalkiadakis.gr/product/gerani-mpiral-anapsiktiko-500-ml
 214422,Γούρι Χριστουγεννιάτικο Μάτι Μπλε,,idi-spitiou,,piece,4.5,,https://xalkiadakis.gr/product/gouri-xristoyghenniatiko-mati-mple
@@ -8433,7 +8433,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 214462,Izzy Air Fryer Φριτέζα Αέρος 2100W 9.2 lt,IZZY,idi-spitiou,,piece,79.8,,https://xalkiadakis.gr/product/izzy-air-fryer-friteza-aeros-2100w-92-lt
 214463,Γιώτης Sweet & Balance Μπάρες Δημητριακών Ολικής Άλεσης Με Μαύρη Σοκολάτα Χωρίς Προσθήκη Ζάχαρης 5 x 42 gr,ΓΙΩΤΗΣ,proino-rofimata-snaks,,kg,8.52,,https://xalkiadakis.gr/product/giwtis-sweet-balance-mpares-dimitriakwn-olikis-alesis-me-mauri-sokolata-xoris-prosthiki-zakharis-5-x-42-gr
 214464,Izzy Ισιωτική Πρέσα Μαλλιών Με Αέρα Airglide 1200W,IZZY,idi-spitiou,,piece,49.9,,https://xalkiadakis.gr/product/izzy-isiotiki-presa-malliwn-me-aera-airglide-1200w
-214467,Izzy Multi Styler Airpro 5 σε 1 1300W,IZZY,idi-spitiou,,piece,59.0,,https://xalkiadakis.gr/product/izzy-multi-styler-airpro-5-se-1-1300w
+214467,Izzy Multi Styler Airpro 5 σε 1 1300W,IZZY,spiti-kouzina,,piece,59.0,,https://xalkiadakis.gr/product/izzy-multi-styler-airpro-5-se-1-1300w
 214469,Izzy Αντικολλητικό Τηγανάκι Με Σπάτουλα,IZZY,idi-spitiou,,piece,6.8,,https://xalkiadakis.gr/product/izzy-antikollitiko-tighanaki-me-spatoyla
 214472,Healthy Habits NOOD Μπάρες Δημητριακών Με Blueberry Muffin Χωρίς Προσθήκη Ζάχαρης Χωρίς Γλουτένη 4 x 35 gr,HEALTHY HABITS,proino-rofimata-snaks,,kg,22.71,,https://xalkiadakis.gr/product/healthy-habits-nood-mpares-dimitriakwn-me-blueberry-muffin-xoris-prosthiki-zakharis-xoris-gloyteni-4-x-35-gr
 214478,Μαράτα Κρέμα Γάλακτος 35% 3 x 200 ml,ΜΑΡΑΤΑ,galaktokomika-idi-psigiou,,l,6.0,,https://xalkiadakis.gr/product/marata-krema-galaktos-35-3-x-200-ml
@@ -8455,7 +8455,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 214506,Zita Toys Τηλεκατευθυνόμενο Τζιπ 1:12 Με USB Για 6+ Ετών,ZITA TOYS,idi-spitiou,,piece,28.8,,https://xalkiadakis.gr/product/zita-toys-tilekatefthinomeno-tzip-112-me-usb-gia-6-etwn
 214508,Zita Toys Τηλεκατευθυνόμενο Όχημα Off-road Πράσινο/Μπλε,ZITA TOYS,idi-spitiou,,piece,15.8,,https://xalkiadakis.gr/product/zita-toys-tilekatefthinomeno-okhima-off-road-prasinomple
 214517,Σετ Ηχείο Bluetooth 2 Μικρόφωνα Καραόκε,ZITA TOYS,idi-spitiou,,piece,15.8,,https://xalkiadakis.gr/product/set-hkhio-bluetooth-2-mikrofona-karaoke
-214525,Τοματίνια Proxy Ελληνικά,,frouta-lachanika,,kg,4.95,,
+214525,Τοματίνια Proxy Ελληνικά,,frouta-lachanika,,kg,4.95,,https://xalkiadakis.gr/product/tomatinia-proxy-ellinika
 214527,Lotus Biscoff Μπισκότα Με Γέμιση Σοκολάτα Γάλακτος 154 gr,LOTUS,proino-rofimata-snaks,,kg,6.62,,https://xalkiadakis.gr/product/lotus-biscoff-mpiskota-me-gemisi-sokolata-galaktos-154-gr
 214533,Lego F1 Grid With Vcarb & Sauber Race Cars Για 6+ Ετών,LEGO,idi-spitiou,,piece,30.0,,https://xalkiadakis.gr/product/lego-f1-grid-with-vcarb-sauber-race-cars-gia-6-etwn
 214551,Όλυμπος Γιαούρτι Αγελάδος Βιολογικό 2% 2 x 170 gr,ΟΛΥΜΠΟΣ,galaktokomika-idi-psigiou,,kg,7.06,,https://xalkiadakis.gr/product/olimpos-giaourti-aghelados-biologhiko-2-2-x-170-gr
@@ -8571,9 +8571,9 @@ code,name,brand,category,size,unit,unit_price,ean,url
 214949,Fytro Ρυζογκοφρέτα Με Μαύρη Σοκολάτα Χωρίς Προσθήκη Ζάχαρης Vegan Χωρις Γλουτένη 60 gr,FYTRO,proino-rofimata-snaks,,kg,22.17,,https://xalkiadakis.gr/product/fytro-rizoghkofreta-me-mauri-sokolata-xoris-prosthiki-zakharis-vegan-xoris-gloyteni-60-gr
 214950,Fytro Ρυζογκοφρέτα Με Σοκολάτα Γάλακτος Χωρίς Προσθήκη Ζάχαρης Χωρις Γλουτένη 60 gr,FYTRO,proino-rofimata-snaks,,kg,22.17,,https://xalkiadakis.gr/product/fytro-rizoghkofreta-me-sokolata-galaktos-xoris-prosthiki-zakharis-xoris-gloyteni-60-gr
 214951,Fresh Snack Cheese Burger Brioche 190 gr,FRESH SNACK,etima-geumata,,kg,11.58,,https://xalkiadakis.gr/product/fresh-snack-cheese-burger-brioche-190-gr
-214952,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο 1 lt,CRETA ELEON,siskeuasmena-trofima,,l,5.98,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-1-lt
-214953,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο 3 lt,CRETA ELEON,siskeuasmena-trofima,,l,6.3,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-3-lt
-214954,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο 5 lt,CRETA ELEON,siskeuasmena-trofima,,l,5.75,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-5-lt
+214952,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο Vegan 1 lt,CRETA ELEON,siskeuasmena-trofima,,l,5.98,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-1-lt
+214953,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο Vegan 3 lt,CRETA ELEON,siskeuasmena-trofima,,l,6.3,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-vegan-3-lt
+214954,Creta Eleon Εξαιρετικό Παρθένο Ελαιόλαδο Vegan 5 lt,CRETA ELEON,siskeuasmena-trofima,,l,5.75,,https://xalkiadakis.gr/product/creta-eleon-eksairetiko-partheno-elaiolado-vegan-5-lt
 214955,Κτήμα Αγρότη Φακές Ψιλές Ελληνικές Vegan 500gr,ΚΤΗΜΑ ΑΓΡΟΤΗ,siskeuasmena-trofima,,kg,3.44,,https://xalkiadakis.gr/product/ktima-aghroti-fakes-psiles-ellinikes-vegan-500gr
 214956,Κτήμα Αγρότη Φάβα Από Λαθούρι Ελληνική Vegan 500 gr,ΚΤΗΜΑ ΑΓΡΟΤΗ,siskeuasmena-trofima,,kg,4.46,,https://xalkiadakis.gr/product/ktima-aghroti-fava-apo-lathouri-elliniki-vegan-500-gr
 214957,Κτήμα Αγρότη Φασόλια Μέτρια Ελληνικά Vegan 500 gr,ΚΤΗΜΑ ΑΓΡΟΤΗ,siskeuasmena-trofima,,kg,4.46,,https://xalkiadakis.gr/product/ktima-aghroti-fasolia-metria-ellinika-vegan-500-gr
@@ -8683,7 +8683,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 22514,Dove Κρέμα Σώματος Milk 250 ml,DOVE,igia-omorfia,,l,18.32,,https://xalkiadakis.gr/product/dove-krema-swmatos-milk-250-ml
 22598,Γιώτης Βρεφική Μπισκοτόκρεμα 6+ Μηνών 300 gr,ΓΙΩΤΗΣ,moro,,kg,18.83,,https://xalkiadakis.gr/product/giwtis-brefiki-mpiskotokrema-6-minwn-300-gr
 22607,Bic Cristal Medium Στυλό Μπλε 4 Τεμάχια,BIC,idi-spitiou,,piece,0.29,,https://xalkiadakis.gr/product/bic-cristal-medium-stilo-mple-4-temakhia
-22626,Τομάτες Κομοντόρια Κρήτης,,frouta-lachanika,,kg,2.35,,
+22626,Τομάτες Κομοντόρια Κρήτης,,frouta-lachanika,,kg,2.35,,https://xalkiadakis.gr/product/tomates-komontoria-kritis
 22706,Absolut Βότκα 1 lt,ABSOLUT,pota-chimi-anapsiktika,,l,25.95,,https://xalkiadakis.gr/product/absolut-botka-1-lt
 22743,Palmolive Υγρό Κρεμοσάπουνο Naturals Αντλία Μέλι & Γάλα Vegan 300 ml,PALMOLIVE,igia-omorfia,,l,4.67,,https://xalkiadakis.gr/product/palmolive-yghro-kremosapoyno-naturals-antlia-meli-gala-vegan-300-ml
 22876,UHU Κόλλα Γενικής Χρήσεως 35 ml,UHU,idi-spitiou,,l,60.57,,https://xalkiadakis.gr/product/uhu-kolla-genikis-xriseos-35-ml
@@ -9023,16 +9023,16 @@ code,name,brand,category,size,unit,unit_price,ean,url
 32790,"Coca Cola Αναψυκτικό 2 x 1,5 lt",COCA COLA,pota-chimi-anapsiktika,,l,1.1,,https://xalkiadakis.gr/product/coca-cola-anapsiktiko-2-x-15-lt
 3281,Ponti Aceto Βαλσάμικο Ξίδι 500 ml,PONTI,siskeuasmena-trofima,,l,7.56,,https://xalkiadakis.gr/product/ponti-aceto-balsamiko-ksidi-500-ml
 32891,McVities Μπισκότα Digestive Με Σοκολάτα Γάλακτος 200 gr,McVITIE'S,proino-rofimata-snaks,,kg,11.5,,https://xalkiadakis.gr/product/mcvities-mpiskota-digestive-me-sokolata-galaktos-200-gr
-3292,Ήρα Αλάτι Κλασικό Θαλασσινό Ιωδιούχο Ψιλό 1 kg,ΗΡΑ,siskeuasmena-trofima,,kg,1.99,,https://xalkiadakis.gr/product/ira-alati-klasiko-thalassino-iodioukho-psilo-1-kg
+3292,Ήρα Αλάτι Κλασικό Θαλασσινό Ιωδιούχο Ψιλό 1 kg,ΗΡΑ,siskeuasmena-trofima,,kg,2.1,,https://xalkiadakis.gr/product/ira-alati-klasiko-thalassino-iodioukho-psilo-1-kg
 3293,Ήρα Αλάτι Θαλασσινό Ιωδιούχο Ριζάτο 5 kg,ΗΡΑ,siskeuasmena-trofima,,kg,0.66,,https://xalkiadakis.gr/product/ira-alati-thalassino-iodioukho-rizato-5-kg
 3294,Κάλας Αλάτι Κλασικό Θαλασσινό Ιωδιούχο 400 gr,ΚΑΛΑΣ,siskeuasmena-trofima,,kg,4.65,,https://xalkiadakis.gr/product/kalas-alati-klasiko-thalassino-iodioukho-400-gr
 3295,Ήρα Αλάτι Κλασικό Θαλασσινό Ιωδιούχο Ψιλό 500 gr,ΗΡΑ,siskeuasmena-trofima,,kg,1.64,,https://xalkiadakis.gr/product/ira-alati-klasiko-thalassino-iodioukho-psilo-500-gr
-3307,Κάλας Αλάτι Κλασικό Θαλασσινό Ιωδιούχο 750 gr,ΚΑΛΑΣ,siskeuasmena-trofima,,kg,3.73,,https://xalkiadakis.gr/product/kalas-alati-klasiko-thalassino-iodioukho-750-gr
+3307,Κάλας Αλάτι Κλασικό Θαλασσινό Ιωδιούχο 750 gr,ΚΑΛΑΣ,siskeuasmena-trofima,,kg,3.93,,https://xalkiadakis.gr/product/kalas-alati-klasiko-thalassino-iodioukho-750-gr
 33076,Ανθός Lemon Dressing 360 ml,ΑΝΘΟΣ,siskeuasmena-trofima,,l,1.25,,https://xalkiadakis.gr/product/anthos-lemon-dressing-360-ml
 33106,Cesar Υγρή Τροφή Για Σκύλους Με Συκώτι & Μοσχάρι 150 gr,CESAR,katikidia,,kg,11.47,,https://xalkiadakis.gr/product/cesar-yghri-trofi-gia-skyloys-me-sikwti-moskhari-150-gr
 33190,L'oreal Paris Age Perfect Κρέμα Ημέρας Ενυδατική 50 ml,L'OREAL PARIS,igia-omorfia,,l,249.4,,https://xalkiadakis.gr/product/loreal-paris-age-perfect-krema-hmeras-enidatiki-50-ml
 3320,Ήρα Αλάτι Θαλασσινό Ιωδιούχο Ριζάτο 1 kg,ΗΡΑ,siskeuasmena-trofima,,kg,2.3,,https://xalkiadakis.gr/product/ira-alati-thalassino-iodioukho-rizato-1-kg
-3322,Κάλας Χρυσό Αλάτι Θαλασσινό Ιωδιούχο Αλάτι 500 gr,ΚΑΛΑΣ,siskeuasmena-trofima,,kg,4.56,,https://xalkiadakis.gr/product/kalas-xriso-alati-thalassino-iodioukho-alati-500-gr
+3322,Κάλας Χρυσό Αλάτι Θαλασσινό Ιωδιούχο Αλάτι 500 gr,ΚΑΛΑΣ,siskeuasmena-trofima,,kg,4.76,,https://xalkiadakis.gr/product/kalas-xriso-alati-thalassino-iodioukho-alati-500-gr
 3332,Ήρα Αλάτι Κλασικό Θαλασσινό Ιωδιούχο Ψιλό 5 kg,ΗΡΑ,siskeuasmena-trofima,,kg,0.66,,https://xalkiadakis.gr/product/ira-alati-klasiko-thalassino-iodioukho-psilo-5-kg
 33321,Οικογένεια Τσικνάκη Παξιμάδι Μπουκιές Κριθαρένιες Βιολογικό 400 gr,ΟΙΚΟΓΕΝΕΙΑ ΤΣΙΚΝΑΚΗ,artozacharoplastio,,kg,10.38,,https://xalkiadakis.gr/product/oikogheneia-tsiknaki-paksimadi-mpoykies-kritharenies-biologhiko-400-gr
 3335,Knorr Πουρές Πατάτας Χωρίς Γλουτένη 250 gr,KNORR,siskeuasmena-trofima,,kg,11.2,,https://xalkiadakis.gr/product/knorr-poyres-patatas-xoris-gloyteni-250-gr
@@ -9070,7 +9070,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 34346,Noxzema Αποσμητικό Spray Pilot 150 ml,NOXZEMA,igia-omorfia,,l,16.47,,https://xalkiadakis.gr/product/noxzema-aposmitiko-spray-pilot-150-ml
 34347,Noxzema Αποσμητικό Spray Memories 150 ml,NOXZEMA,igia-omorfia,,l,16.47,,https://xalkiadakis.gr/product/noxzema-aposmitiko-spray-memories-150-ml
 3435,Knorr Σάλτσα 4 Τυριά 44 gr,KNORR,siskeuasmena-trofima,,kg,41.82,,https://xalkiadakis.gr/product/knorr-saltsa-4-tiria-44-gr
-3444,17 Κέτσαπ 540 gr,17,siskeuasmena-trofima,,kg,5.89,,https://xalkiadakis.gr/product/17-ketsap-540-gr
+3444,17 Κέτσαπ 540 gr,17,siskeuasmena-trofima,,kg,6.2,,https://xalkiadakis.gr/product/17-ketsap-540-gr
 34450,Halls Καραμέλες Κεράσι Χωρίς Ζάχαρη 28 gr,HALLS,proino-rofimata-snaks,,kg,42.14,,https://xalkiadakis.gr/product/halls-karameles-kerasi-xoris-zakhari-28-gr
 34462,Oscar Joker Πραλίνες Με Σοκολάτα Γάλακτος & Δημητριακά 200 gr,OSCAR,epochika,,kg,21.25,,https://xalkiadakis.gr/product/oscar-joker-pralines-me-sokolata-galaktos-dimitriaka-200-gr
 34472,Ήλιος Μακαρόνια Σπαγγέτι Ν6 500 gr,ΗΛΙΟΣ,siskeuasmena-trofima,,kg,1.16,,https://xalkiadakis.gr/product/ilios-makaronia-spaghgheti-n6-500-gr
@@ -9443,7 +9443,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 52565,Melko Πάστα Καλογερικό Βιολογικό 400 gr,MELKO,siskeuasmena-trofima,,kg,7.13,,https://xalkiadakis.gr/product/melko-pasta-kalogheriko-biologhiko-400-gr
 52566,Melko Πάστα Σκιουφικτά Βιολογικό 400 gr,MELKO,siskeuasmena-trofima,,kg,7.13,,https://xalkiadakis.gr/product/melko-pasta-skioyfikta-biologhiko-400-gr
 5257,Πορτοκάλια Β Ελληνικά,,frouta-lachanika,,kg,0.95,,https://xalkiadakis.gr/product/portokalia-b-ellinika
-5259,Σπανάκι Ελληνικό,,frouta-lachanika,,kg,2.95,,
+5259,Σπανάκι Ελληνικό,,frouta-lachanika,,kg,2.55,,https://xalkiadakis.gr/product/spanaki-elliniko-1
 5260,Καρότα Φρέσκα Κρήτης,,frouta-lachanika,,kg,2.18,,https://xalkiadakis.gr/product/karota-freska-kritis
 5262,Μελιτζάνες Τσακώνικες Κρήτης,,frouta-lachanika,,kg,2.85,,
 5263,Μανταρίνια Κλιμεντίνια Ελληνικά,,frouta-lachanika,,kg,1.45,,https://xalkiadakis.gr/product/mantarinia-klimentinia-ellinika
@@ -9511,7 +9511,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 5527,"Νουνού Family Γάλα Υψηλής Παστερίωσης Πλήρες 3,6% 1 lt",ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,l,1.98,,https://xalkiadakis.gr/product/noynou-family-gala-ypsilis-pasteriosis-plires-36-1-lt
 5528,"Νουνού Family Γάλα Υψηλής Παστερίωσης Ελαφρύ 1,5% 1 lt",ΝΟΥΝΟΥ,galaktokomika-idi-psigiou,,l,1.98,,https://xalkiadakis.gr/product/noynou-family-gala-ypsilis-pasteriosis-elafry-15-1-lt
 55283,Bombay Sapphire Gin 700 ml,BOMBAY SAPPHIRE,pota-chimi-anapsiktika,,l,29.79,,https://xalkiadakis.gr/product/bombay-sapphire-gin-700-ml
-55340,Κουνουπίδι Ελληνικό,,frouta-lachanika,,kg,1.9,,https://xalkiadakis.gr/product/koynoypidi-elliniko-1
+55340,Κουνουπίδι Ελληνικό,,frouta-lachanika,,kg,2.4,,https://xalkiadakis.gr/product/koynoypidi-elliniko-1
 5537,Φάγε Total Στραγγιστό Γιαούρτι 5% 200 gr,ΦΑΓΕ,galaktokomika-idi-psigiou,,kg,6.75,,https://xalkiadakis.gr/product/faghe-total-straghghisto-giaourti-5-200-gr
 5538,Φάγε Total Στραγγιστό Γιαούρτι 5% 500 gr,ΦΑΓΕ,galaktokomika-idi-psigiou,,kg,6.2,,https://xalkiadakis.gr/product/faghe-total-straghghisto-giaourti-5-500-gr
 55391,Trident Max Splash Τσίχλες Φράουλα Λάιμ Χωρίς Ζάχαρη 10 Τεμάχια 22 gr,TRIDENT,proino-rofimata-snaks,,kg,54.55,,https://xalkiadakis.gr/product/trident-max-splash-tsikhles-fraoyla-laim-xoris-zakhari-10-temakhia-22-gr
@@ -9564,10 +9564,10 @@ code,name,brand,category,size,unit,unit_price,ean,url
 58737,"Όλυμπος Φρέσκο Γάλα Επιλεγμένο Ελαφρύ 1,7% 1 lt",ΟΛΥΜΠΟΣ,galaktokomika-idi-psigiou,,l,1.88,,https://xalkiadakis.gr/product/olimpos-fresko-gala-epileghmeno-elafry-17-1-lt
 58739,"Όλυμπος Ξυνόγαλο Αριάνι 1,7% 500 ml",ΟΛΥΜΠΟΣ,galaktokomika-idi-psigiou,,l,3.0,,https://xalkiadakis.gr/product/olimpos-ksinoghalo-ariani-17-500-ml
 58744,Όλυμπος Στραγγιστό Γιαούρτι 2% 1 kg,ΟΛΥΜΠΟΣ,galaktokomika-idi-psigiou,,kg,5.0,,https://xalkiadakis.gr/product/olimpos-straghghisto-giaourti-2-1-kg
-58767,Ποτήρι Ουίσκι 1 Τεμάχιο 225 ml,,idi-spitiou,,piece,1.2,,https://xalkiadakis.gr/product/potiri-oyiski-1-temakhio-225-ml
+58767,Ποτήρι Ουίσκι 225 ml,,idi-spitiou,,piece,1.2,,https://xalkiadakis.gr/product/potiri-oyiski-1-temakhio-225-ml
 588,Κτήμα Μιχαλάκη Κρασί Κοτσιφάλι Ερυθρό Ξηρό 750 ml,ΚΤΗΜΑ ΜΙΧΑΛΑΚΗ,pota-chimi-anapsiktika,,l,7.84,,https://xalkiadakis.gr/product/ktima-mikhalaki-krasi-kotsifali-erithro-ksiro-750-ml
 589,Κρητικός Vin De Crete Κρασί Ερυθρό Ξηρό 750 ml,ΚΡΗΤΙΚΟΣ,pota-chimi-anapsiktika,,l,5.92,,https://xalkiadakis.gr/product/kritikos-vin-de-crete-krasi-erithro-ksiro-750-ml
-58993,Κάλας Αλάτι Light 375 gr,ΚΑΛΑΣ,siskeuasmena-trofima,,kg,5.44,,https://xalkiadakis.gr/product/kalas-alati-light-375-gr
+58993,Κάλας Αλάτι Light 375 gr,ΚΑΛΑΣ,siskeuasmena-trofima,,kg,5.71,,https://xalkiadakis.gr/product/kalas-alati-light-375-gr
 58994,Sprite Αναψυκτικό Lemon Lime 4 x 500 ml,SPRITE,pota-chimi-anapsiktika,,l,2.22,,https://xalkiadakis.gr/product/sprite-anapsiktiko-lemon-lime-4-x-500-ml
 58995,Fanta Πορτοκαλάδα Αναψυκτικό Με Ανθρακικό 4 x 500 ml,FANTA,pota-chimi-anapsiktika,,l,2.14,,https://xalkiadakis.gr/product/fanta-portokalada-anapsiktiko-me-anthrakiko-4-x-500-ml
 59,Βιοχύμ Συμπυκνωμένος Ζαχαρούχος Χυμός Πορτοκάλι 1850 gr,ΒΙΟΧΥΜ,pota-chimi-anapsiktika,,l,3.42,,https://xalkiadakis.gr/product/biokhym-simpiknomenos-zakharoukhos-ximos-portokali-1850-gr
@@ -9625,7 +9625,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 60944,Παπαδοπούλου Mini Pick Crackers Barbeque 70 gr,ΠΑΠΑΔΟΠΟΥΛΟΥ,proino-rofimata-snaks,,kg,11.0,,https://xalkiadakis.gr/product/papadopouloy-mini-pick-crackers-barbeque-70-gr
 6095,Δανδάλη Ελληνικός Καφές 200 gr,ΔΑΝΔΑΛΗ,proino-rofimata-snaks,,kg,19.75,,https://xalkiadakis.gr/product/dandali-ellinikos-kafes-200-gr
 6096,Nescafe Classic Στιγμιαίος Καφές 100 gr,NESCAFE,proino-rofimata-snaks,,kg,54.3,,https://xalkiadakis.gr/product/nescafe-classic-stighmiaios-kafes-100-gr
-6097,Nescafe Classic Στιγμιαίος Καφές 200 gr,NESCAFE,proino-rofimata-snaks,,kg,28.2,,https://xalkiadakis.gr/product/nescafe-classic-stighmiaios-kafes-200-gr
+6097,Nescafe Classic Στιγμιαίος Καφές 200 gr,NESCAFE,proino-rofimata-snaks,,kg,44.25,,https://xalkiadakis.gr/product/nescafe-classic-stighmiaios-kafes-200-gr
 6098,Nescafe Classic Στιγμιαίος Καφές 50 gr,NESCAFE,proino-rofimata-snaks,,kg,59.0,,https://xalkiadakis.gr/product/nescafe-classic-stighmiaios-kafes-50-gr
 61013,Δίκτη Τυρί Μαλακό Με Όξινη Γεύση,ΔΙΚΤΗ,tirokomika-fitika-anapliromata,,kg,11.35,,https://xalkiadakis.gr/product/dikti-tiri-malako-me-oksini-geusi
 6105,Αρχοντάκη Ελληνικός Καφές,ΑΡΧΟΝΤΑΚΗ,proino-rofimata-snaks,,kg,21.9,,https://xalkiadakis.gr/product/arkhontaki-ellinikos-kafes
@@ -9797,8 +9797,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 6657,Friskies Ξηρά Τροφή Για Σκύλους Balance Με Κοτόπουλο & Πρόσθετα Λαχανικά 1.5 kg,FRISKIES,katikidia,,kg,3.24,,https://xalkiadakis.gr/product/friskies-ksira-trofi-gia-skyloys-balance-me-kotopoylo-prostheta-lakhanika-15-kg
 6660,Friskies Ξηρά Τροφή Για Σκύλους Active Με Βοδινό 1.5 kg,FRISKIES,katikidia,,kg,3.24,,https://xalkiadakis.gr/product/friskies-ksira-trofi-gia-skyloys-active-me-bodino-15-kg
 6661,Friskies Ξηρά Τροφή Για Σκύλους Active Με Βοδινό 4 kg,FRISKIES,katikidia,,kg,3.02,,https://xalkiadakis.gr/product/friskies-ksira-trofi-gia-skyloys-active-me-bodino-4-kg
-66630,Σαλάτα Κατσαρή Κόκκινη Ελληνική Τεμάχιο,,frouta-lachanika,,piece,0.98,,https://xalkiadakis.gr/product/salata-katsari-kokkini-elliniki-temakhio-1
-66631,Σαλάτα Κατσαρή Πράσινη Ελληνική Τεμάχιο,,frouta-lachanika,,piece,0.98,,https://xalkiadakis.gr/product/salata-katsari-prasini-elliniki-temakhio-1
+66630,Σαλάτα Κατσαρή Κόκκινη Ελληνική Τεμάχιο,,frouta-lachanika,,piece,1.14,,https://xalkiadakis.gr/product/salata-katsari-kokkini-elliniki-temakhio-1
+66631,Σαλάτα Κατσαρή Πράσινη Ελληνική Τεμάχιο,,frouta-lachanika,,piece,1.14,,https://xalkiadakis.gr/product/salata-katsari-prasini-elliniki-temakhio-1
 6666,Pedigree Biscrok Μπισκότα Για Σκύλους Original 500 gr,PEDIGREE,katikidia,,kg,7.72,,https://xalkiadakis.gr/product/pedigree-biscrok-mpiskota-gia-skyloys-original-500-gr
 6669,Pedigree Υγρή Τροφή Για Σκύλους Με Μοσχάρι & Συκώτι Πατέ 300 gr,PEDIGREE,katikidia,,kg,8.47,,https://xalkiadakis.gr/product/pedigree-yghri-trofi-gia-skyloys-me-moskhari-sikwti-pate-300-gr
 667,Boutari Μοσχοφίλερο Κρασί Λευκό 750 ml,BOUTARI,pota-chimi-anapsiktika,,l,8.69,,https://xalkiadakis.gr/product/boutari-moskhofilero-krasi-lefko-750-ml
@@ -9848,7 +9848,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 68931,Erdinger Μπίρα Weiss Φιάλη 500 ml,ERDINGER,pota-chimi-anapsiktika,,l,6.3,,https://xalkiadakis.gr/product/erdinger-mpira-weiss-fiali-500-ml
 68932,Murphy's Μπίρα Irish Κουτί 500 ml,MURPHY'S,pota-chimi-anapsiktika,,l,5.76,,https://xalkiadakis.gr/product/murphys-mpira-irish-koyti-500-ml
 6897,Brava Μουστάρδα Απαλή Χωρίς Γλουτένη 250 gr,BRAVA,siskeuasmena-trofima,,kg,5.56,,https://xalkiadakis.gr/product/brava-moystarda-apali-xoris-gloyteni-250-gr
-6898,17 Μουστάρδα 500 gr,17,siskeuasmena-trofima,,kg,6.76,,https://xalkiadakis.gr/product/17-moystarda-500-gr
+6898,17 Μουστάρδα 500 gr,17,siskeuasmena-trofima,,kg,7.1,,https://xalkiadakis.gr/product/17-moystarda-500-gr
 69,"Γεράνι Λεμονάδα Αναψυκτικό 1,5 lt",ΓΕΡΑΝΙ,pota-chimi-anapsiktika,,l,1.13,,https://xalkiadakis.gr/product/gerani-lemonada-anapsiktiko-15-lt
 69039,Cadbury Ρόφημα Σοκολάτας Σε Σκόνη 250 gr,CADBURY,proino-rofimata-snaks,,kg,18.08,,https://xalkiadakis.gr/product/cadbury-rofima-sokolatas-se-skoni-250-gr
 69106,Durex Προφυλακτικά Pleasure Max Με Κουκιδες & Ραβδώσεις 12 Τεμάχια,DUREX,igia-omorfia,,piece,0.96,,https://xalkiadakis.gr/product/durex-profilaktika-pleasure-max-me-koykides-ravdwseis-12-temakhia
@@ -9915,7 +9915,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 71450,Diana T-Shirt 405,DIANA NUOVA,igia-omorfia,,piece,4.74,,https://xalkiadakis.gr/product/diana-t-shirt-405
 71456,Γιώτης Κουβερτούρα 54% Κακάο Χωρίς Γλουτένη 125 gr,ΓΙΩΤΗΣ,siskeuasmena-trofima,,kg,21.6,,https://xalkiadakis.gr/product/giwtis-koyvertoura-54-kakao-xoris-gloyteni-125-gr
 71857,Μύλοι Αγίου Γεωργίου Σιμιγδάλι Χονδρό Ν4 500 gr,ΜΥΛΟΙ ΑΓΙΟΥ ΓΕΩΡΓΙΟΥ,siskeuasmena-trofima,,kg,2.4,,https://xalkiadakis.gr/product/myloi-aghioy-georghioy-simighdali-xondro-n4-500-gr
-71902,Πιπεριές Φλωρίνης Βιολογικές Ελληνικές,,frouta-lachanika,,kg,4.95,,
+71902,Πιπεριές Φλωρίνης Βιολογικές Ελληνικές,,frouta-lachanika,,kg,4.95,,https://xalkiadakis.gr/product/piperies-florinis-biologhikes-ellinikes
 71989,Νουνού Τυρί Gouda Σε Φέτες 200 gr,ΝΟΥΝΟΥ,tirokomika-fitika-anapliromata,,kg,14.35,,https://xalkiadakis.gr/product/noynou-tiri-gouda-se-fetes-200-gr
 72,"Γεράνι Γκαζόζα Αναψυκτικό 1,5 lt",ΓΕΡΑΝΙ,pota-chimi-anapsiktika,,l,1.13,,https://xalkiadakis.gr/product/gerani-gkazoza-anapsiktiko-15-lt
 72077,Chupa Chups Γλειφιτζούρι Μύλος Διάφορα Φρούτα 12 gr,CHUPA CHUPS,proino-rofimata-snaks,,kg,33.33,,https://xalkiadakis.gr/product/chupa-chups-gleifitzouri-mylos-diafora-frouta-12-gr
@@ -10218,7 +10218,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 84903,"Zaro's Φυσικό Μεταλλικό Νερό 6 x 1,5 lt",ZARO'S,pota-chimi-anapsiktika,,l,0.22,,https://xalkiadakis.gr/product/zaros-fisiko-metalliko-nero-6-x-15-lt
 84968,Ifantis Φιλετάκια Κοτόπουλου Ψητά 390 gr,IFANTIS,katepsigmena,,kg,17.44,,https://xalkiadakis.gr/product/ifantis-filetakia-kotopoyloy-psita-390-gr
 84987,Ajax Καθαριστικό Spray Kloron Με Χλωρίνη Αντλία 750 ml,AJAX,ikiaki-frontida,,l,3.03,,https://xalkiadakis.gr/product/ajax-katharistiko-spray-kloron-me-xlorini-antlia-750-ml
-85012,Χριστουγεννιάτικο Δέντρο Cashmere 185 cm,,idi-spitiou,,piece,84.0,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-cashmere-185-cm
+85012,Χριστουγεννιάτικο Δέντρο Cashmere 185 cm,,epochika,,piece,84.0,,https://xalkiadakis.gr/product/xristoyghenniatiko-dentro-cashmere-185-cm
 85086,Purina One Sterilcat Ξηρά Τροφή Για Στειρωμένες Γάτες Με Βοδινό & Σιτάρι 800 gr,PURINA,katikidia,,kg,8.73,,https://xalkiadakis.gr/product/purina-one-sterilcat-ksira-trofi-gia-steiromenes-gates-me-bodino-sitari-800-gr
 85104,Hellmann's Real Μαγιονέζα 225 ml,HELLMANN'S,siskeuasmena-trofima,,l,6.67,,https://xalkiadakis.gr/product/hellmanns-real-maghioneza-225-ml
 85185,Lipton Αφέψημα Μήλο Κανέλα 20 x 2.2 gr,LIPTON,proino-rofimata-snaks,,piece,0.1,,https://xalkiadakis.gr/product/lipton-afepsima-milo-kanela-20-x-22-gr
@@ -10240,7 +10240,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 85971,Οικογένεια Τσικνάκη Παξιμάδι Μιγάδι Ολικής Άλεσης 700 gr,ΟΙΚΟΓΕΝΕΙΑ ΤΣΙΚΝΑΚΗ,artozacharoplastio,,kg,5.6,,https://xalkiadakis.gr/product/oikogheneia-tsiknaki-paksimadi-mighadi-olikis-alesis-700-gr
 85982,Tipiak Κους Κους 500 gr,TIPIAK,siskeuasmena-trofima,,kg,5.8,,https://xalkiadakis.gr/product/tipiak-koys-koys-500-gr
 86356,Βιομές Πιάτο Με Ρόδες Ν271,ΒΙΟΜΕΣ,idi-spitiou,,piece,3.3,,https://xalkiadakis.gr/product/biomes-piato-me-rodes-n271
-86360,Τοματίνια Βελανίδια Κρήτης 500 gr,,frouta-lachanika,,kg,3.9,,https://xalkiadakis.gr/product/tomatinia-belanidia-kritis-500-gr
+86360,Τοματίνια Βελανίδια Κρήτης 500 gr,,frouta-lachanika,,kg,4.4,,https://xalkiadakis.gr/product/tomatinia-belanidia-kritis-500-gr
 86401,Γιωτης Sweet & Balance Μίγμα Για Κρέμα Καραμελέ Χωρίς Ζάχαρη 114 gr,ΓΙΩΤΗΣ,siskeuasmena-trofima,,kg,16.67,,https://xalkiadakis.gr/product/giotis-sweet-balance-mighma-gia-krema-karamele-xoris-zakhari-114-gr
 86411,Dettol Υγρό Κρεμοσάπουνο Αντιβακτηριδιακό Αντλία Αλόη 250 ml,DETTOL,igia-omorfia,,l,7.0,,https://xalkiadakis.gr/product/dettol-yghro-kremosapoyno-antivaktiridiako-antlia-aloi-250-ml
 86456,"Σεληνάρι Φυσικό Επιτραπέζιο Νερό 6 x 1,5 lt",ΣΕΛΗΝΑΡΙ,pota-chimi-anapsiktika,,l,0.15,,https://xalkiadakis.gr/product/selinari-fisiko-epitrapezio-nero-6-x-15-lt
@@ -10559,7 +10559,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 97362,Τυρί Cheddar Cathedral Mature 200 gr,CATHEDRAL,tirokomika-fitika-anapliromata,,kg,22.4,,https://xalkiadakis.gr/product/tiri-cheddar-cathedral-mature-200-gr
 97379,Ocean Spray Χυμός Cranberry 1 lt,OCEAN SPRAY,pota-chimi-anapsiktika,,l,3.58,,https://xalkiadakis.gr/product/ocean-spray-ximos-cranberry-1-lt
 97381,Kretaraki Ρακόμελο 200 ml,KRETARAKI,pota-chimi-anapsiktika,,l,42.5,,https://xalkiadakis.gr/product/kretaraki-rakomelo-200-ml
-97412,Αποστολάκης Τσίπουρο Χωρίς Γλυκάνισο 200 ml,ΑΠΟΣΤΟΛΑΚΗΣ,pota-chimi-anapsiktika,,l,24.0,,https://xalkiadakis.gr/product/apostolakis-tsipoyro-xoris-glikaniso-200-ml
+97412,Αποστολάκης Τσίπουρο Χωρίς Γλυκάνισο 200 ml,ΑΠΟΣΤΟΛΑΚΗΣ,pota-chimi-anapsiktika,,l,25.0,,https://xalkiadakis.gr/product/apostolakis-tsipoyro-xoris-glikaniso-200-ml
 97413,Αποστολάκης Τσίπουρο Χωρίς Γλυκάνισο 700 ml,ΑΠΟΣΤΟΛΑΚΗΣ,pota-chimi-anapsiktika,,l,19.57,,https://xalkiadakis.gr/product/apostolakis-tsipoyro-xoris-glikaniso-700-ml
 9749,Zewa Deluxe Επιτραπέζια Χαρτομάντηλα 90 Τεμάχια 162 gr,ZEWA,ikiaki-frontida,,kg,15.12,,https://xalkiadakis.gr/product/zewa-deluxe-epitrapezia-xartomantila-90-temakhia-162-gr
 97542,Kinder Bueno White Γκοφρέτα 39 gr,KINDER,proino-rofimata-snaks,,kg,28.21,,https://xalkiadakis.gr/product/kinder-bueno-white-gkofreta-39-gr
