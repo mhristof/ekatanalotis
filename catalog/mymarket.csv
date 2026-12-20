@@ -513,7 +513,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 113213,ΝΟΥΝΟΥ Family Γάλα 0% Λιπαρά 1lt,NOYNOY,Υψηλής Παστερίωσης,,l,1.98,,https://www.mymarket.gr/nounou-family-gala-0-lipara-1lt
 113214,"Όλυμπος Γάλα Αγελάδος Χωρίς Λακτόζη Freelact 1,5%1lt",Ολυμπος,Υψηλής Παστερίωσης,,l,2.78,,https://www.mymarket.gr/olympos-gala-agelados-choris-laktozi-freelact-151lt
 113228,Arla Protein Ρόφημα Γάλακτος Σοκολάτα 50% Λιγότερη Ζάχαρη 479ml,Arla,Σοκολατούχο,,l,5.47,,https://www.mymarket.gr/arla-protein-rofima-galaktos-sokolata-50-ligoteri-zachari-479ml
-113264,My Fresco Αγελαδινό Γάλα Πλήρες 1lt,My Fresco,Φρέσκο,,l,1.05,,https://www.mymarket.gr/my-fresco-ageladino-gala-plires-1lt
+113264,My Fresco Αγελαδινό Γάλα Πλήρες 1lt,My Fresco,Γαλακτοκομικά & Είδη Ψυγείου,,l,1.05,,https://www.mymarket.gr/my-fresco-ageladino-gala-plires-1lt
 113265,My Fresco Αγελαδινό Γάλα Ελαφρύ 1lt,My Fresco,Γαλακτοκομικά & Είδη Ψυγείου,,l,1.05,,https://www.mymarket.gr/my-fresco-ageladino-gala-elafry-1lt
 113266,My Gusto Γιαούρτι Πρόβειο Παραδοσιακό 240gr,My Gusto,Πρόβειο,,kg,6.33,,https://www.mymarket.gr/my-gusto-giaourti-proveio-paradosiako-240gr
 113267,My Gusto Γιαούρτι Κατσικίσιο Παραδοσιακό 240gr,My Gusto,Κατσικίσιο,,kg,5.88,,https://www.mymarket.gr/my-gusto-giaourti-katsikisio-paradosiako-240gr
@@ -585,7 +585,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 113639,"ΝΟΥΝΟΥ Γάλα Family 1,5% Λιπαρά 1,5lt",NOYNOY,Υψηλής Παστερίωσης,,l,1.47,,https://www.mymarket.gr/nounou-gala-family-15-lipara-15lt
 113647,Alpro Ρόφημα Αμυγδάλου 1lt,Alpro,Φυτικά Ροφήματα,,βασικη,2.74,,https://www.mymarket.gr/alpro-rofima-amygdalou-1lt
 113654,"Deli Choices Φρέσκο Γάλα 3,7% Λιπαρά 1lt",DELI CHOICES,Φρέσκο,,l,1.26,,https://www.mymarket.gr/deli-choices-fresko-gala-37-lipara-1lt
-113656,Alpro Ρόφημα Αμυγδάλου Χωρίς Ζάχαρη 1lt,Alpro,Γαλακτοκομικά & Είδη Ψυγείου,,βασικη,2.74,,https://www.mymarket.gr/alpro-rofima-amygdalou-choris-zachari-1lt
+113656,Alpro Ρόφημα Αμυγδάλου Χωρίς Ζάχαρη 1lt,Alpro,Φυτικά Ροφήματα,,βασικη,2.74,,https://www.mymarket.gr/alpro-rofima-amygdalou-choris-zachari-1lt
 113657,Alpro Ρόφημα Βρώμης-Αμύγδαλο 1lt,Alpro,Φυτικά Ροφήματα,,βασικη,2.74,,https://www.mymarket.gr/alpro-rofima-vromis-amygdalo-1lt
 113658,Alpro Ρόφημα Βρώμης 1lt,Alpro,Φυτικά Ροφήματα,,βασικη,2.74,,https://www.mymarket.gr/alpro-rofima-vromis-1lt
 113665,Alpro Ρόφημα Βρώμης Χωρίς Ζάχαρη 1 lt,Alpro,Φυτικά Ροφήματα,,βασικη,2.74,,https://www.mymarket.gr/alpro-rofima-vromis-choris-zachari-1-lt
@@ -1063,7 +1063,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 122245,Βιτάμ Soft Light 225gr,Βιτάμ,Μαργαρίνη,,βασικη,1.73,,https://www.mymarket.gr/vitam-soft-light-225gr
 122246,Super Fresco 200gr,Super Fresco,Μαργαρίνη,,βασικη,0.97,,https://www.mymarket.gr/super-fresco-200gr
 122249,Φαστ Soft Με Βούτυρο 225gr,Φαστ,Μαργαρίνη,,βασικη,2.36,,https://www.mymarket.gr/fast-soft-me-voutyro-225gr
-122251,Φαστ Soft 440gr,Φαστ,Γαλακτοκομικά & Είδη Ψυγείου,,βασικη,2.89,,https://www.mymarket.gr/fast-soft-440gr
+122251,Φαστ Soft 440gr,Φαστ,Μαργαρίνη,,βασικη,2.89,,https://www.mymarket.gr/fast-soft-440gr
 122252,Φάστ Soft 850gr,Φαστ Soft,Μαργαρίνη,,βασικη,5.47,,https://www.mymarket.gr/fast-soft-850gr
 122253,Φαστ Classic 225gr,Φαστ Soft,Μαργαρίνη,,βασικη,1.37,,https://www.mymarket.gr/fast-classic-225gr
 122254,Φσστ Soft Light 220gr,Φαστ,Μαργαρίνη,,βασικη,1.62,,https://www.mymarket.gr/fsst-soft-light-220gr
@@ -1187,7 +1187,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 124139,Όλυμπος Κεφαλοτύρι Κεφάλι Τιμή Κιλού,Ολυμπος,"Γραβιέρα, Κεφαλοτύρι",,kg,16.6,,https://www.mymarket.gr/olympos-kefalotyri-kefali-timi-kilou-1
 124141,Ήπειρος Κεφαλοτύρι Τιμή Κιλού,Ηπειρος,"Τυριά, Αλλαντικά & Deli",,βασικη,16.45,,https://www.mymarket.gr/ipeiros-kefalotyri-timi-kilou
 124144,Μακρή Κεφαλοτύρι Πρόβειο Αμφιλοχίας 1/2 Κεφάλι Ελληνικό Τιμή Κιλού,Μακρή,"Γραβιέρα, Κεφαλοτύρι",,kg,19.8,,https://www.mymarket.gr/makri-kefalotyri-proveio-amfilochias-12-kefali-elliniko-timi-kilou
-124153,Kolios Το παραδοσιακό Τυρί Φρατζόλα Τιμή Κιλού,Kolios,"Κασέρι, Κίτρινα Τυριά",,βασικη,14.68,,https://www.mymarket.gr/kolios-to-paradosiako-tyri-fratzola-timi-kilou
+124153,Kolios Το παραδοσιακό Τυρί Φρατζόλα Τιμή Κιλού,Kolios,"Τυριά, Αλλαντικά & Deli",,βασικη,14.68,,https://www.mymarket.gr/kolios-to-paradosiako-tyri-fratzola-timi-kilou
 124159,Kolios Vegan Νηστίσιμη Φρατζόλα Τιμή Κιλού,Kolios,Υποκατάστατα τυροκομικών,,βασικη,9.89,,https://www.mymarket.gr/kolios-vegan-nistisimi-fratzola-timi-kilou
 124161,Kolios Φαστ Υποκατάστατο Γαλακτοκομικού Δοχείο Τιμή Κιλού,Kolios,Μη Γαλακτοκομικά Προϊόντα,,βασικη,11.98,,https://www.mymarket.gr/kolios-fast-ypokatastato-galaktokomikou-docheio-timi-kilou
 124176,Ήπειρος Γραβιέρα Αγελαδινή Τιμή Κιλού,Ηπειρος,"Γραβιέρα, Κεφαλοτύρι",,βασικη,16.45,,https://www.mymarket.gr/ipeiros-graviera-ageladini-timi-kilou
@@ -2201,7 +2201,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 157895,Ifantis Teriyaki Falafel Κατεψυγμένο 410gr,Υφαντής,Έτοιμα Φαγητά,,kg,11.46,,https://www.mymarket.gr/ifantis-teriyaki-falafel-katepsygmeno-410gr
 157896,Αλιμπινίσης Πίτσα Vegan Friendly 400gr,Αλιμπινίσης,"Πίτες, Πίτσες, Πεϊνιρλί",,kg,8.75,,https://www.mymarket.gr/alimpinisis-pitsa-vegan-friendly-400gr
 157904,Χρυσή Ζύμη Μπουγάτσα Θεσσαλονίκης Πραλίνα 450gr,Χρυσή Ζύμη,Κατεψυγμένα Τρόφιμα,,kg,9.84,,https://www.mymarket.gr/chrysi-zymi-mpougatsa-thessalonikis-pralina-450gr
-157905,Χρυσή Ζύμη Μπουγάτσα Θεσσαλονίκης Φέτα & Μυζήθρα 450gr,Χρυσή Ζύμη,Κατεψυγμένα Τρόφιμα,,kg,7.0,,https://www.mymarket.gr/chrysi-zymi-mpougatsa-thessalonikis-feta-myzithra-450gr
+157905,Χρυσή Ζύμη Μπουγάτσα Θεσσαλονίκης Φέτα & Μυζήθρα 450gr,Χρυσή Ζύμη,"Πίτες, Πίτσες, Πεϊνιρλί",,kg,7.0,,https://www.mymarket.gr/chrysi-zymi-mpougatsa-thessalonikis-feta-myzithra-450gr
 157924,Χρυσή Ζύμη Σπιτική Τυρόπιτα Κατέψυγμένη 850gr,Χρυσή Ζύμη,Κατεψυγμένα Τρόφιμα,,kg,8.82,,https://www.mymarket.gr/chrysi-zymi-spitiki-tyropita-katepsygmeni-850gr
 157925,Χρυσή Ζύμη Σπιτική Κασερόπιτα Κατεψυγμένη 850gr,Χρυσή Ζύμη,Κατεψυγμένα Τρόφιμα,,kg,8.46,,https://www.mymarket.gr/chrysi-zymi-spitiki-kaseropita-katepsygmeni-850gr
 157928,Χρυσή Ζύμη Σπιτική Χορτόπιτα 850gr,Χρυσή Ζύμη,Κατεψυγμένα Τρόφιμα,,kg,8.47,,https://www.mymarket.gr/chrysi-zymi-spitiki-chortopita-850gr
@@ -2744,12 +2744,12 @@ code,name,brand,category,size,unit,unit_price,ean,url
 201413,My Kouzina Αλάτι Σακούλα 500gr,My Kouzina,Αλάτι,,kg,0.5,,https://www.mymarket.gr/my-kouzina-alati-sakoula-500gr
 201414,My Kouzina Αλάτι Σακούλα 1kg,My Kouzina,Αλάτι,,kg,0.39,,https://www.mymarket.gr/my-kouzina-alati-sakoula-1kg
 201415,My Kouzina Αλάτι Πλαστική Φιάλη 400gr,My Kouzina,Αλάτι,,kg,1.17,,https://www.mymarket.gr/my-kouzina-alati-plastiki-fiali-400gr
-201416,My Kouzina Αλάτι Πλαστική Φιάλη 750gr,My Kouzina,Τρόφιμα,,kg,0.95,,https://www.mymarket.gr/my-kouzina-alati-plastiki-fiali-750gr
+201416,My Kouzina Αλάτι Πλαστική Φιάλη 750gr,My Kouzina,Αλάτι,,kg,0.95,,https://www.mymarket.gr/my-kouzina-alati-plastiki-fiali-750gr
 201426,Bene Salt Χωρίς Ιώδιο 250gr,Bene Salt,Τρόφιμα,,kg,8.32,,https://www.mymarket.gr/bene-salt-choris-iodio-250gr
 201510,Special Foods Αλάτι Ιμαλαϊων 400gr,Special Foods,Αλάτι,,kg,4.98,,https://www.mymarket.gr/special-foods-alati-imalaion-400gr
 201513,Special Foods Αλάτι Μεσολογγίου Κλασσικός Μύλος 180gr,Special Foods,Αλάτι,,kg,21.72,,https://www.mymarket.gr/special-foods-alati-mesologgiou-klassikos-mylos-180gr
 201515,Special Foods Αλάτι Ροζ Ιμαλαϊων Μύλος 200gr,Special Foods,Αλάτι,,kg,19.55,,https://www.mymarket.gr/special-foods-alati-roz-imalaion-mylos-200gr
-202000,Το Μετόχι Μηλόξιδο 340ml,ΤΟ ΜΕΤΟΧΙ,Τρόφιμα,,βασικη,1.04,,https://www.mymarket.gr/to-metochi-miloxido-340ml
+202000,Το Μετόχι Μηλόξιδο 340ml,ΤΟ ΜΕΤΟΧΙ,Ξύδι,,βασικη,1.04,,https://www.mymarket.gr/to-metochi-miloxido-340ml
 202003,ΤΟΠ Μηλόξιδο Γυάλινη Φιάλη 500ml,ΤΟΠ,Ξύδι,,l,3.1,,https://www.mymarket.gr/top-miloxido-gyalini-fiali-500ml
 202006,Kalamata Papadimitriou Κρέμα Balsamico Σύκο 250ml,Kalamata Papadimitriou,Ξύδι,,βασικη,3.59,,https://www.mymarket.gr/kalamata-papadimitriou-krema-balsamico-syko-250ml
 202007,ΤΟΠ Ξίδι Φιάλη Pet 6% 350ml,ΤΟΠ,Ξύδι,,βασικη,0.96,,https://www.mymarket.gr/top-xidi-fiali-pet-6-350ml
@@ -3137,7 +3137,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 217920,My Kouzina Κύμινο Τριμμένο 30gr,My Kouzina,Μπαχαρικά,,kg,64.0,,https://www.mymarket.gr/my-kouzina-kymino-trimmeno-30gr
 217925,My Kouzina Σκόρδο Τριμμένο 50gr,My Kouzina,Μπαχαρικά,,kg,26.2,,https://www.mymarket.gr/my-kouzina-skordo-trimmeno-50gr
 217926,My kouzina Πάπρικα Γλυκιά 40g,My Kouzina,Μπαχαρικά,,kg,30.25,,https://www.mymarket.gr/my-kouzina-paprika-glykia-40g
-217927,My kouzina Μοσχοκάρυδο Τριμμένο 40g,My Kouzina,Τρόφιμα,,kg,57.75,,https://www.mymarket.gr/my-kouzina-moschokarydo-trimmeno-40g
+217927,My kouzina Μοσχοκάρυδο Τριμμένο 40g,My Kouzina,Μπαχαρικά,,kg,57.75,,https://www.mymarket.gr/my-kouzina-moschokarydo-trimmeno-40g
 217928,My kouzina Κανέλα Τριμμένη 35g,My Kouzina,Μπαχαρικά,,kg,36.0,,https://www.mymarket.gr/my-kouzina-kanela-trimmeni-35g
 217946,Συνεργασία Ρίγανη Σε Σακουλάκι 100gr,Συνεργασία,Μπαχαρικά,,kg,27.7,,https://www.mymarket.gr/synergasia-rigani-se-sakoulaki-100gr
 217983,ΑΝΑΤΟΛΗ Πιπέρι Μαύρο Τριμμένο σε Μεταλλικό 45gr,ΑΝΑΤΟΛΗ,Πιπέρι,,kg,76.89,,https://www.mymarket.gr/anatoli-piperi-mavro-trimmeno-se-metalliko-45gr
@@ -3520,7 +3520,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 232333,My Kouzina Σίτος 500gr,My Kouzina,"Σιτάρι, Σόγια",,kg,1.66,,https://www.mymarket.gr/my-kouzina-sitos-500gr
 232334,My Kouzina Φασόλια Μέτρια 500gr,My Kouzina,Τρόφιμα,,kg,2.0,,https://www.mymarket.gr/my-kouzina-fasolia-metria-500gr
 232335,My Kouzina Φακές Χονδρές 500gr,My Kouzina,Φακές,,kg,2.36,,https://www.mymarket.gr/my-kouzina-fakes-chondres-500gr
-232336,My Kouzina Ρεβίθια Χονδρά 500gr,My Kouzina,Τρόφιμα,,kg,3.2,,https://www.mymarket.gr/my-kouzina-revithia-chondra-500gr
+232336,My Kouzina Ρεβίθια Χονδρά 500gr,My Kouzina,"Φάβα, Ρεβύθια",,kg,3.2,,https://www.mymarket.gr/my-kouzina-revithia-chondra-500gr
 232337,My Kouzina Φασόλια Γίγαντες 500gr,My Kouzina,Φασόλια,,kg,5.1,,https://www.mymarket.gr/my-kouzina-fasolia-gigantes-500gr
 232401,Agrino Φακές Ψιλές Του Κόσμου 500gr,Agrino,Φακές,,kg,4.5,,https://www.mymarket.gr/agrino-fakes-psiles-tou-kosmou-500gr
 232402,Agrino Φακές Χονδρές 500gr,Agrino,Φακές,,kg,4.46,,https://www.mymarket.gr/agrino-fakes-chondres-500gr
@@ -3974,7 +3974,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 236602,Μάννα Αλεύρι Χρυσό για Τσουρέκι 1kg,Μάννα,Αλεύρι,,kg,1.83,,https://www.mymarket.gr/manna-alevri-chryso-gia-tsoureki-1kg
 236751,Akis Trofino Καλαμποκάλευρο 500gr,Akis,Αλεύρι,,kg,2.2,,https://www.mymarket.gr/akis-trofino-kalampokalevro-500gr
 236752,Akis Πολέντα 500gr,Akis,Αλεύρι,,kg,3.84,,https://www.mymarket.gr/akis-polenta-500gr
-236816,My Kouzina Αλεύρι Για Όλες Τις Χρήσεις 1kg,My Kouzina,Τρόφιμα,,kg,0.76,,https://www.mymarket.gr/my-kouzina-alevri-gia-oles-tis-chriseis-1kg
+236816,My Kouzina Αλεύρι Για Όλες Τις Χρήσεις 1kg,My Kouzina,Αλεύρι,,kg,0.76,,https://www.mymarket.gr/my-kouzina-alevri-gia-oles-tis-chriseis-1kg
 236817,My Kouzina Φαρίνα 500gr,My Kouzina,Αλεύρι,,kg,0.98,,https://www.mymarket.gr/my-kouzina-farina-500gr
 236820,Κούλα Μύλοι Καρανίκα Αλεύρι Για Όλες Τις Χρήσεις 3kg,Κούλα,Αλεύρι,,kg,1.12,,https://www.mymarket.gr/koula-myloi-karanika-alevri-gia-oles-tis-chriseis-3kg
 236911,Melissa Σιμιγδάλι Ψιλό 500gr,Melissa,Σιμιγδάλι,,βασικη,1.15,,https://www.mymarket.gr/melissa-simigdali-psilo-500gr
@@ -4150,7 +4150,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 260044,Brazita Ελληνικός Καφές 94gr,Brazita,Ελληνικός,,kg,22.34,,https://www.mymarket.gr/brazita-ellinikos-kafes-94gr
 260046,Coffee Island Καφές Ελληνικό Παραδοσιακός 84gr,Coffee Island,Ελληνικός,,βασικη,1.6,,https://www.mymarket.gr/coffee-island-kafes-elliniko-paradosiakos-84gr
 260101,Λουμίδης Παπαγάλος Καφές Ελληνικός Παραδοσιακός 96gr,Λουμίδης,"Πρωινό, Ροφήματα & Καφές",,kg,26.46,,https://www.mymarket.gr/loumidis-papagalos-kafes-ellinikos-paradosiakos-96gr
-260103,Λουμίδης Παπαγάλος Καφές Ελληνικός Παραδοσιακός 194gr,Λουμίδης,Ελληνικός,,kg,24.54,,https://www.mymarket.gr/loumidis-papagalos-kafes-ellinikos-paradosiakos-194gr
+260103,Λουμίδης Παπαγάλος Καφές Ελληνικός Παραδοσιακός 194gr,Λουμίδης,"Πρωινό, Ροφήματα & Καφές",,kg,24.54,,https://www.mymarket.gr/loumidis-papagalos-kafes-ellinikos-paradosiakos-194gr
 260104,ΛΟΥΜΙΔΗΣ ΠΑΠΑΓΑΛΟΣ Ελληνικός Καφές Παραδοσιακός 490gr,Λουμίδης,Ελληνικός,,kg,21.43,,https://www.mymarket.gr/loumidis-papagalos-ellinikos-kafes-paradosiakos-490gr
 260107,Λουμίδης Παπαγάλος Καφές Ελληνικός Κουπάτος 290gr,Λουμίδης,"Πρωινό, Ροφήματα & Καφές",,kg,23.07,,https://www.mymarket.gr/loumidis-papagalos-kafes-ellinikos-koupatos-290gr
 260112,ΛΟΥΜΙΔΗΣ ΠΑΠΑΓΑΛΟΣ Ελληνικός Καφές Σκούρος 194gr,Λουμίδης,"Πρωινό, Ροφήματα & Καφές",,kg,24.59,,https://www.mymarket.gr/loumidis-papagalos-ellinikos-kafes-skouros-194gr
@@ -4197,7 +4197,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 261096,Nescaf? Dolce Gusto Κάψουλες Καφέ Espresso Decaf 16 Κάψουλες 88gr,Nescafe,"Πρωινό, Ροφήματα & Καφές",,kg,69.09,,https://www.mymarket.gr/nescaf-dolce-gusto-kapsoules-kafe-espresso-decaf-16-kapsoules-88gr
 261102,Nescafe Classic Στιγμιαίος Καφές 50gr,Nescafe,"Πρωινό, Ροφήματα & Καφές",,kg,59.0,,https://www.mymarket.gr/nescafe-classic-stigmiaios-kafes-50gr
 261103,Nescafe Classic Στιγμιαίος Καφές 100gr,Nescafe,"Πρωινό, Ροφήματα & Καφές",,kg,54.4,,https://www.mymarket.gr/nescafe-classic-stigmiaios-kafes-100gr
-261104,Nescafe Classic Στιγμιαίος Καφές 200gr,Nescafe,Στιγμιαίος Καφές,,kg,28.2,,https://www.mymarket.gr/nescafe-classic-stigmiaios-kafes-200gr
+261104,Nescafe Classic Στιγμιαίος Καφές 200gr,Nescafe,"Πρωινό, Ροφήματα & Καφές",,kg,28.2,,https://www.mymarket.gr/nescafe-classic-stigmiaios-kafes-200gr
 261112,Nescafe Classic Στιγμιαίος Καφές Decaf 50gr,Nescafe,Στιγμιαίος Καφές,,kg,67.6,,https://www.mymarket.gr/nescafe-classic-stigmiaios-kafes-decaf-50gr
 261113,Nescafe Classic Στιγμιαίος Καφές Decaf 100gr,Nescafe,Στιγμιαίος Καφές,,kg,58.4,,https://www.mymarket.gr/nescafe-classic-stigmiaios-kafes-decaf-100gr
 261114,Nescafe Classic Στιγμιαίος Καφές Decaf 200gr,Nescafe,"Πρωινό, Ροφήματα & Καφές",,kg,49.9,,https://www.mymarket.gr/nescafe-classic-stigmiaios-kafes-decaf-200gr
@@ -4326,7 +4326,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 262138,Lavazza Espresso Rossa Σπυρί 250gr,Lavazza,Espresso,,kg,35.24,,
 262140,Lavazza Κάψουλες Espresso Rossa 30τεμ 171gr,Lavazza,Κάψουλες,,βασικη,15.87,,https://www.mymarket.gr/lavazza-kapsoules-espresso-rossa-30tem-171gr
 262142,Nescafe Azera Στιγμιαίος Καφές για Freddo Espresso σε Sticks 12x3.5gr,Nescafe,Στιγμιαίος Καφές,,kg,108.0,,https://www.mymarket.gr/nescafe-azera-stigmiaios-kafes-gia-freddo-espresso-se-sticks-12x35gr
-262148,Starbucks Κάψουλες Καφέ Espresso Smooth Caramel 51gr 10 κάψουλες,Starbucks,"Πρωινό, Ροφήματα & Καφές",,kg,97.65,,https://www.mymarket.gr/starbucks-kapsoules-kafe-espresso-smooth-caramel-51gr-10-kapsoules
+262148,Starbucks Κάψουλες Καφέ Espresso Smooth Caramel 51gr 10 κάψουλες,Starbucks,Κάψουλες,,kg,97.65,,https://www.mymarket.gr/starbucks-kapsoules-kafe-espresso-smooth-caramel-51gr-10-kapsoules
 262149,Starbucks Κάψουλες Καφέ Espresso Creamy Vanilla 51gr 10 κάψουλες,Starbucks,"Πρωινό, Ροφήματα & Καφές",,kg,97.65,,https://www.mymarket.gr/starbucks-kapsoules-kafe-espresso-creamy-vanilla-51gr-10-kapsoules
 262160,Melitta Φίλτρα Καφέ 1x4 80τεμ,Melitta,Συνοδευτικά,,βασικη,2.99,,https://www.mymarket.gr/melitta-filtra-kafe-1x4-80tem
 262167,Starbucks Κάψουλες Καφέ Espresso Blonde Roast 94gr 18 κάψουλες,Starbucks,Κάψουλες,,kg,84.89,,https://www.mymarket.gr/starbucks-kapsoules-kafe-espresso-blonde-roast-94gr-18-kapsoules
@@ -4764,7 +4764,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 272542,My Gusto My Line Exotic Fruit 375gr,My Gusto,"Muesli, Βρώμη",,kg,6.69,,https://www.mymarket.gr/my-gusto-my-line-exotic-fruit-375gr
 272543,My Gusto My Line Dark Chocolate Δημητριακά 375gr,My Gusto,Δημητριακά Ενηλίκων,,kg,7.25,,https://www.mymarket.gr/my-gusto-my-line-dark-chocolate-dimitriaka-375gr
 272544,Kelloggs Special Κ High Protein 21% 320gr,Kelloggs,Δημητριακά Ενηλίκων,,kg,17.47,,https://www.mymarket.gr/kelloggs-special-k-high-protein-21-320gr
-272549,Nutri Valley Δημητριακά Pj Masks Alpha Bites 375gr,Nutri Valley,"Παιδικά, Εφηβικά Δημητριακά",,βασικη,4.47,,https://www.mymarket.gr/nutri-valley-dimitriaka-pj-masks-alpha-bites-375gr
+272549,Nutri Valley Δημητριακά Pj Masks Alpha Bites 375gr,Nutri Valley,"Πρωινό, Ροφήματα & Καφές",,βασικη,4.47,,https://www.mymarket.gr/nutri-valley-dimitriaka-pj-masks-alpha-bites-375gr
 272550,Cheerios Δημητριακά Ολικής Άλεσης Με Μέλι 330gr,Nestle,"Παιδικά, Εφηβικά Δημητριακά",,kg,12.06,,https://www.mymarket.gr/cheerios-dimitriaka-olikis-alesis-me-meli-330gr
 272551,Χαίτογλου Cocoa Bites Δημητριακά Κακάο 375gr,Χαίτογλου,Δημητριακά Ενηλίκων,,βασικη,3.98,,https://www.mymarket.gr/chaitoglou-cocoa-bites-dimitriaka-kakao-375gr
 272556,Nesquik Δημητριακά Ολικής Άλεσης με Γεύση Σοκολάτας 330gr,NESQUIK,"Παιδικά, Εφηβικά Δημητριακά",,kg,12.06,,https://www.mymarket.gr/nesquik-dimitriaka-olikis-alesis-me-gefsi-sokolatas-330gr
@@ -5312,7 +5312,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 292007,"Friskies Ξηρά Τροφή Στειρωμένες Γάτες Γαλοπούλα Λαχανικά 1,5kg",Friskies,Ξηρή Τροφή,,kg,5.6,,https://www.mymarket.gr/friskies-xira-trofi-steiromenes-gates-galopoula-lachanika-15kg
 292017,Friskies Ξηρά Τροφή Για Γάτες Hairball Βοδινό Κοτόπουλο & Λαχανικά 2kg,Friskies,Φροντίδα για το Κατοικίδιο σας,,kg,4.9,,https://www.mymarket.gr/friskies-xira-trofi-gia-gates-hairball-vodino-kotopoulo-lachanika-2kg
 292018,Friskies Ξηρά Τροφή Για Γάτες Adult Κοτόπουλο Γαλοπούλα & Ελιές 2kg,Friskies,Ξηρή Τροφή,,kg,4.9,,https://www.mymarket.gr/friskies-xira-trofi-gia-gates-adult-kotopoulo-galopoula-elies-2kg
-292022,My Friends Δισκάκι Γάτας Πατέ Με Κοτόπουλο & Κουνέλι 100gr,My Friends,Φροντίδα για το Κατοικίδιο σας,,kg,4.5,,https://www.mymarket.gr/my-friends-diskaki-gatas-pate-me-kotopoulo-kouneli-100gr
+292022,My Friends Δισκάκι Γάτας Πατέ Με Κοτόπουλο & Κουνέλι 100gr,My Friends,Υγρή Τροφή,,kg,4.5,,https://www.mymarket.gr/my-friends-diskaki-gatas-pate-me-kotopoulo-kouneli-100gr
 292023,My Friends Δισκάκι Γάτας Πατέ Με Σολωμό 100gr,My Friends,Υγρή Τροφή,,kg,4.5,,https://www.mymarket.gr/my-friends-diskaki-gatas-pate-me-solomo-100gr
 292024,My Friends Πατέ Γάτας Βοδινό & Καρδιά 100gr,My Friends,Υγρή Τροφή,,kg,4.5,,https://www.mymarket.gr/my-friends-pate-gatas-vodino-kardia-100gr
 292025,My Friends Πατέ Γάτας Κοτόπουλο & Γαλοπούλα 100gr,My Friends,Υγρή Τροφή,,kg,4.5,,https://www.mymarket.gr/my-friends-pate-gatas-kotopoulo-galopoula-100gr
@@ -6357,7 +6357,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 320338,Melira Μέλι Θυμαρίσιο 450gr,Melira,Μέλι,,βασικη,7.62,,https://www.mymarket.gr/melira-meli-thymarisio-450gr
 320352,Melira Μέλι Ερείκης 450gr,Melira,Μέλι,,βασικη,8.95,,https://www.mymarket.gr/melira-meli-ereikis-450gr
 320383,Μελίγυρις Πευκοθυμαρόμελο ΠΟΠ Κρήτης 400gr,Μελίγυρις,Μέλι,,kg,16.3,,
-320557,Εργαστήρι Μελιού Θυμαρίσιο Μέλι 750gr,Εργαστήρι Μελιού,Μέλι,,kg,15.97,,https://www.mymarket.gr/ergastiri-meliou-thymarisio-meli-750gr
+320557,Εργαστήρι Μελιού Θυμαρίσιο Μέλι 750gr,Εργαστήρι Μελιού,"Πρωινό, Ροφήματα & Καφές",,kg,15.97,,https://www.mymarket.gr/ergastiri-meliou-thymarisio-meli-750gr
 320558,Εργαστήρι Μελιού Μέλι Ελάτης 750gr,Εργαστήρι Μελιού,Μέλι,,kg,14.43,,https://www.mymarket.gr/ergastiri-meliou-meli-elatis-750gr
 320765,Χρυσή Επιλογή Μέλι Θυμαρίσιο 720gr,Attiki,Μέλι,,βασικη,9.79,,https://www.mymarket.gr/chrysi-epilogi-meli-thymarisio-720gr
 320768,Θεάρεστον Μέλι 700gr,Θεάρεστον,Μέλι,,kg,8.37,,https://www.mymarket.gr/theareston-meli-700gr
@@ -7510,7 +7510,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 339000,Halls Καραμέλα Citrus Mix 32gr,Halls,Καραμέλες,,kg,37.19,,https://www.mymarket.gr/halls-karamela-citrus-mix-32gr
 339007,Zero Καραμέλες Ευκάλυπτος Μέλι 32gr,Zero,Καραμέλες,,kg,35.31,,https://www.mymarket.gr/zero-karameles-efkalyptos-meli-32gr
 339008,Yum Earth Ζελεδάκια Ροδιού Βιολογικά 50gr,Yum Yum,Καραμέλες,,kg,35.2,,https://www.mymarket.gr/yum-earth-zeledakia-rodiou-viologika-50gr
-339037,Zero Καραμέλες Βουτύρου 32gr,Zero,Αρτοζαχαροπλαστείο & Snacks,,kg,35.31,,https://www.mymarket.gr/zero-karameles-voutyrou-32gr
+339037,Zero Καραμέλες Βουτύρου 32gr,Zero,Καραμέλες,,kg,35.31,,https://www.mymarket.gr/zero-karameles-voutyrou-32gr
 339038,Zero Καραμέλες Ευκάλυπτος 32gr,Zero,Καραμέλες,,kg,35.31,,https://www.mymarket.gr/zero-karameles-efkalyptos-32gr
 339039,Zero Καραμέλες Κανέλα 32gr,Zero,Καραμέλες,,kg,35.31,,https://www.mymarket.gr/zero-karameles-kanela-32gr
 339040,Zero Καραμέλες Λεμόνι 32gr,Zero,Καραμέλες,,kg,35.31,,https://www.mymarket.gr/zero-karameles-lemoni-32gr
@@ -7781,7 +7781,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 401151,Coca-Cola 500ml 1τεμ,Coca Cola,Cola,,l,2.48,,https://www.mymarket.gr/coca-cola-500ml-1tem
 401153,Monster Absolutely Zero 500ml 1τεμ,Monster,Energy Drinks,,βασικη,1.52,,https://www.mymarket.gr/monster-absolutely-zero-500ml-1tem
 401154,Coca-Cola Light 6x330ml,Coca Cola,Cola,,l,2.91,,https://www.mymarket.gr/coca-cola-light-6x330ml
-401155,Coca-Cola 4x500ml,Coca Cola,Cola,,l,2.46,,https://www.mymarket.gr/coca-cola-4x500ml
+401155,Coca-Cola 4x500ml,Coca Cola,"Μπύρες, Αναψυκτικά, Κρασιά & Ποτά",,l,2.46,,https://www.mymarket.gr/coca-cola-4x500ml
 401169,Fanta Πορτοκαλάδα 4x500ml,Fanta,Πορτοκαλάδα,,l,2.32,,https://www.mymarket.gr/fanta-portokalada-4x500ml
 401178,"Fanta Πορτοκαλάδα 1,5lt",Fanta,Πορτοκαλάδα,,l,1.37,,https://www.mymarket.gr/fanta-portokalada-15lt
 401186,Fanta Πορτοκαλάδα 6x330ml,Fanta,Πορτοκαλάδα,,l,2.67,,https://www.mymarket.gr/fanta-portokalada-6x330ml
@@ -8128,7 +8128,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 411046,Ocean Spray Χυμός Cranberry 1lt,Ocean Spray,Χυμοί,,l,3.5,,https://www.mymarket.gr/ocean-spray-chymos-cranberry-1lt
 411056,Ocean Spray Χυμός Cranberry Light 1lt,Ocean Spray,Χυμοί,,l,3.5,,https://www.mymarket.gr/ocean-spray-chymos-cranberry-light-1lt
 411104,Amita Φυσικός Χυμός Motion 330ml 4τεμ,Amita,Χυμοί,,l,3.57,,https://www.mymarket.gr/amita-fysikos-chymos-motion-330ml-4tem
-411110,"Amita Φρουτοποτό Πορτοκάλι, Βερύκοκο & Μήλο 1,5lt 1τεμ",Amita,Χυμοί,,βασικη,1.94,,https://www.mymarket.gr/amita-froutopoto-portokali-verykoko-milo-15lt-1tem
+411110,"Amita Φρουτοποτό Πορτοκάλι, Βερύκοκο & Μήλο 1,5lt 1τεμ",Amita,"Μπύρες, Αναψυκτικά, Κρασιά & Ποτά",,βασικη,1.94,,https://www.mymarket.gr/amita-froutopoto-portokali-verykoko-milo-15lt-1tem
 411112,"Amita Φρουτοποτό Πορτοκάλι, Βερύκοκο & Μήλο 250ml",Amita,"Μπύρες, Αναψυκτικά, Κρασιά & Ποτά",,l,3.0,,https://www.mymarket.gr/amita-froutopoto-portokali-verykoko-milo-250ml
 411114,"Amita Φρουτοποτό Πορτοκάλι, Βερύκοκο & Μήλο 1lt 1τεμ",Amita,"Μπύρες, Αναψυκτικά, Κρασιά & Ποτά",,l,1.35,,https://www.mymarket.gr/amita-froutopoto-portokali-verykoko-milo-1lt-1tem
 411119,Amita Φρουτοποτό Ροδάκινο 250ml,Amita,Χυμοί,,l,3.56,,https://www.mymarket.gr/amita-froutopoto-rodakino-250ml
@@ -8169,7 +8169,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 411352,Amita Φυσικός Χυμός Motion 330ml 1τεμ,Amita,Χυμοί,,l,3.55,,https://www.mymarket.gr/amita-fysikos-chymos-motion-330ml-1tem
 411364,HBH Go! Red Φρουτοποτό 250ml 6τεμ.,Ηβη,Χυμοί,,l,2.72,,
 411366,Amita Φρουτοποτό Πράσινο Μήλο 1lt,Amita,Χυμοί,,l,2.78,,https://www.mymarket.gr/amita-froutopoto-prasino-milo-1lt
-411382,My Gusto Χυμός Πορτοκάλι 1lt,My Gusto,Χυμοί,,l,1.39,,https://www.mymarket.gr/my-gusto-chymos-portokali-1lt
+411382,My Gusto Χυμός Πορτοκάλι 1lt,My Gusto,"Μπύρες, Αναψυκτικά, Κρασιά & Ποτά",,l,1.39,,https://www.mymarket.gr/my-gusto-chymos-portokali-1lt
 411383,My Gusto Χυμός Multivitamin 1lt,My Gusto,Χυμοί,,l,1.2,,https://www.mymarket.gr/my-gusto-chymos-multivitamin-1lt
 411384,My Gusto Χυμός Μήλο 1lt,My Gusto,Χυμοί,,l,1.08,,https://www.mymarket.gr/my-gusto-chymos-milo-1lt
 411385,My Gusto Χυμός Τροπικά Φρούτα 1lt,My Gusto,Χυμοί,,l,1.13,,https://www.mymarket.gr/my-gusto-chymos-tropika-frouta-1lt
@@ -8287,14 +8287,14 @@ code,name,brand,category,size,unit,unit_price,ean,url
 413013,Hippocrates Garden Χυμός Ιπποφαές Βιολογικός 300ml,Hippocrates,Χυμοί,,l,9.8,,https://www.mymarket.gr/hippocrates-garden-chymos-ippofaes-viologikos-300ml
 420003,ΑΜΣΤΕΛ Μπίρα Lager Φιάλη 500ml,ΑΜΣΤΕΛ,Lager,,l,3.52,,https://www.mymarket.gr/amstel-mpira-lager-fiali-500ml
 420011,ΑΜΣΤΕΛ Μπίρα Lager Κουτί 330ml,ΑΜΣΤΕΛ,Lager,,l,2.36,,
-420012,ΑΜΣΤΕΛ Μπίρα Lager Κουτί 500ml,ΑΜΣΤΕΛ,Lager,,l,3.1,,https://www.mymarket.gr/amstel-mpira-lager-kouti-500ml
+420012,ΑΜΣΤΕΛ Μπίρα Lager Κουτί 500ml,ΑΜΣΤΕΛ,Lager,,l,2.32,,https://www.mymarket.gr/amstel-mpira-lager-kouti-500ml
 420015,ΑΜΣΤΕΛ Μπίρα Lager Κουτί 6x330ml,ΑΜΣΤΕΛ,Lager,,l,2.32,,https://www.mymarket.gr/amstel-mpira-lager-kouti-6x330ml
 420016,ΑΜΣΤΕΛ Μπίρα Κουτί 4x500ml,ΑΜΣΤΕΛ,Lager,,l,2.32,,https://www.mymarket.gr/amstel-mpira-kouti-4x500ml
 420023,Heineken Μπίρα Lager Φιάλη 500ml,Heineken,Lager,,l,4.34,,https://www.mymarket.gr/heineken-mpira-lager-fiali-500ml
 420030,Heineken Μπίρα Lager Κουτί 4x500ml,Heineken,Lager,,l,3.6,,https://www.mymarket.gr/heineken-mpira-lager-kouti-4x500ml
 420031,Heineken Μπίρα Lager Κουτί 330ml,Heineken,Lager,,l,4.09,,https://www.mymarket.gr/heineken-mpira-lager-kouti-330ml
 420032,Heineken Μπίρα Lager Κουτί 500ml,Heineken,Lager,,l,3.6,,https://www.mymarket.gr/heineken-mpira-lager-kouti-500ml
-420035,Heineken Μπύρα Lager Κουτί 6x330ml,Heineken,"Μπύρες, Αναψυκτικά, Κρασιά & Ποτά",,l,4.09,,https://www.mymarket.gr/heineken-mpyra-lager-kouti-6x330ml
+420035,Heineken Μπύρα Lager Κουτί 6x330ml,Heineken,Lager,,l,4.09,,https://www.mymarket.gr/heineken-mpyra-lager-kouti-6x330ml
 420052,Άλφα Μπίρα Lager Φιάλη (500ml),ΑΛΦΑ,Lager,,l,3.54,,https://www.mymarket.gr/alfa-mpira-lager-fiali-500ml
 420053,Άλφα Μπίρα Lager Κουτί 330ml,ΑΛΦΑ,Lager,,l,3.39,,https://www.mymarket.gr/alfa-mpira-lager-kouti-330ml
 420080,Μάμος Μπίρα Pilsner Φιάλη 500ml,ΜΑΜΟΣ,Pils,,l,3.98,,https://www.mymarket.gr/mamos-mpira-pilsner-fiali-500ml
@@ -8711,7 +8711,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 431742,Villagio Moscato D' Asti Αφρώδης Λευκός Οίνος 750ml,Villagio,Αφρώδη,,l,9.81,,https://www.mymarket.gr/villagio-moscato-d-asti-afrodis-lefkos-oinos-750ml
 431743,Casarito Moscato D'Asti Αφρώδης Λευκός Οίνος 750ml,Casarito,Αφρώδη,,βασικη,9.85,,https://www.mymarket.gr/casarito-moscato-dasti-afrodis-lefkos-oinos-750ml
 431744,Brachetto D'Acqui Ροζέ Αφρώδης Οίνος 750ml,Brachetto,Αφρώδη,,βασικη,9.99,,https://www.mymarket.gr/brachetto-dacqui-roze-afrodis-oinos-750ml
-431747,Casarito Moscato D' Asti Λευκός Οίνος 375ml,Casarito,"Μπύρες, Αναψυκτικά, Κρασιά & Ποτά",,l,15.84,,https://www.mymarket.gr/casarito-moscato-d-asti-lefkos-oinos-375ml
+431747,Casarito Moscato D' Asti Λευκός Οίνος 375ml,Casarito,Αφρώδη,,l,15.84,,https://www.mymarket.gr/casarito-moscato-d-asti-lefkos-oinos-375ml
 431748,Torres Viva Esmeralda Λευκό 750ml,Torres,Λευκά,,l,13.32,,https://www.mymarket.gr/torres-viva-esmeralda-lefko-750ml
 431751,Κτήμα Άλφα Λευκός Οίνος 750ml,Κτήμα Άλφα,Λευκά,,l,28.24,,https://www.mymarket.gr/ktima-alfa-lefkos-oinos-750ml
 431752,Κτήμα Άλφα Ερυθρός Οίνος 750ml,Κτήμα Άλφα,Ερυθρά,,l,39.2,,https://www.mymarket.gr/ktima-alfa-erythros-oinos-750ml
@@ -9003,7 +9003,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 502606,Αρκάδι Πλάκες Λευκό Σαπούνι 4x150gr,Αρκάδι,Πλύσιμο Στο Χέρι,,kg,5.55,,https://www.mymarket.gr/arkadi-plakes-lefko-sapouni-4x150gr
 502663,"Αρκάδι Baby Υγρό Απορρυπαντικό 1,575lt 26μεζ",Αρκάδι,Απορρυπαντικά Βρεφικά,,wash,0.32,,https://www.mymarket.gr/arkadi-baby-ygro-aporrypantiko-1575lt-26mez
 502901,Papoutsanis Σαπούνι Πράσινο Με Ελαιόλαδο 250gr,Παπουτσάνης,"Σαπούνια, Κρεμοσάπουνα",,kg,6.64,,https://www.mymarket.gr/papoutsanis-sapouni-prasino-me-elaiolado-250gr
-502902,Papoutsanis Σαπούνι Πράσινο 125gr,Παπουτσάνης,"Σαπούνια, Κρεμοσάπουνα",,kg,7.92,,https://www.mymarket.gr/papoutsanis-sapouni-prasino-125gr
+502902,Papoutsanis Σαπούνι Πράσινο 125gr,Παπουτσάνης,Προσωπική Φροντίδα,,kg,7.92,,https://www.mymarket.gr/papoutsanis-sapouni-prasino-125gr
 502903,"Εύρηκα Απορρυπαντικό Πληντυρίου Ρούχων Υγρό Oriental White Musk 35Mεζ 1,4lt",Εύρηκα,Υγρό,,βασικη,7.05,,https://www.mymarket.gr/evrika-aporrypantiko-plintyriou-rouchon-ygro-oriental-white-musk-35mez-14lt
 502905,"Εύρηκα Απορρυπαντικό Πληντυρίου Ρούχων Oriental Gold Orchid 60Mεζ 2,4lt",Εύρηκα,Οικιακή Φροντίδα & Χαρτικά,,βασικη,11.38,,https://www.mymarket.gr/evrika-aporrypantiko-plintyriou-rouchon-oriental-gold-orchid-60mez-24lt
 502906,"Eύρηκα Απορρυπαντικά Πλυντηρίου Ρούχων Υγρό Oriental Gold Orchid 35Μεζ 1,4lt",Εύρηκα,Υγρό,,βασικη,7.05,,https://www.mymarket.gr/eyrika-aporrypantika-plyntiriou-rouchon-ygro-oriental-gold-orchid-35mez-14lt
@@ -10281,7 +10281,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 529534,Κύκλωψ Κάδος Με Αιωρούμενο Καπάκι Γκρι/Μαύρο 55lt,Κύκλωψ,Κάδοι,,,,,https://www.mymarket.gr/kyklops-kados-me-aioroumeno-kapaki-gkrimavro-55lt
 530012,Vileda Σιδερόπανο Rapid,Vileda,"Σιδέρωμα, Άπλωμα",,,,,https://www.mymarket.gr/vileda-sideropano-rapid
 530802,Waves Πανάκια Γενικού Καθαρισμού 32x38cm 10τεμ,Waves,"Σφουγγάρια, Σπογγοπετσέτες",,piece,0.21,,https://www.mymarket.gr/waves-panakia-genikou-katharismou-32x38cm-10tem
-530892,My Home Πανάκια Καθαρισμού Με Μικροΐνες 32x32cm 6τεμ,My Home,"Σφουγγάρια, Σπογγοπετσέτες",,piece,0.58,,https://www.mymarket.gr/my-home-panakia-katharismou-me-mikroines-32x32cm-6tem
+530892,My Home Πανάκια Καθαρισμού Με Μικροΐνες 32x32cm 6τεμ,My Home,Οικιακή Φροντίδα & Χαρτικά,,piece,0.58,,https://www.mymarket.gr/my-home-panakia-katharismou-me-mikroines-32x32cm-6tem
 531026,Scotch-Brite Σφουγγαρίστρα Colori 2 τμχ,Scotch-Brite,"Σκούπες, Σφουγγαρίστρες, Κουβάδες",,piece,2.95,,https://www.mymarket.gr/scotch-brite-sfouggaristra-colori-2-tmch
 531032,Scotch-Brite Κοντάρι Colori με Φαρδύ Βίδωμα,Scotch-Brite,"Σκούπες, Σφουγγαρίστρες, Κουβάδες",,,,,https://www.mymarket.gr/scotch-brite-kontari-colori-me-fardy-vidoma
 531038,Scotch-Brite Σκούπα Colori,Scotch-Brite,"Σκούπες, Σφουγγαρίστρες, Κουβάδες",,,,,https://www.mymarket.gr/scotch-brite-skoupa-colori
@@ -10331,7 +10331,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 532302,Tesa Σελοτέιπ Ν. 57381 33x15mm,Tesa,Υλικά Χειροτεχνίας,,,,,https://www.mymarket.gr/tesa-seloteip-n-57381-33x15mm
 532312,Tesa Σελοτέιπ Ν.37345 BL 33x15mm,Tesa,"Ηλεκτρολογικά, Διάφορα Βοηθητικά",,,,,https://www.mymarket.gr/tesa-seloteip-n37345-bl-33x15mm
 533000,Klinex Υγρά Πανάκια Καθαρισμού Λεμόνι 30τεμ,Klinex,Γενικής Χρήσης,,βασικη,2.68,,https://www.mymarket.gr/klinex-ygra-panakia-katharismou-lemoni-30tem
-533006,My Home Υγρά Πανάκια Καθαρισμού Γενικής Χρήσης Λεμόνι 50τεμ,My Home,"Ξεσκόνισμα, Καθάρισμα Επίπλων",,piece,0.03,,https://www.mymarket.gr/my-home-ygra-panakia-katharismou-genikis-chrisis-lemoni-50tem
+533006,My Home Υγρά Πανάκια Καθαρισμού Γενικής Χρήσης Λεμόνι 50τεμ,My Home,Οικιακή Φροντίδα & Χαρτικά,,piece,0.03,,https://www.mymarket.gr/my-home-ygra-panakia-katharismou-genikis-chrisis-lemoni-50tem
 533008,Klinex Υγρά Πανάκια Καθαρισμού 30τεμ,Klinex,Γενικής Χρήσης,,βασικη,2.68,,https://www.mymarket.gr/klinex-ygra-panakia-katharismou-30tem
 533057,Ajax Υγρά Πανάκια Καθαρισμού Για τα Τζάμια 40τεμ,Ajax,Τζάμια,,piece,0.07,,https://www.mymarket.gr/ajax-ygra-panakia-katharismou-gia-ta-tzamia-40tem
 533206,Rol Stains Out Spray Αφαίρεση Λεκέδων 325ml,Rol,"Ενισχυτικά Πλύσης, Σιδέρωμα",,βασικη,4.57,,https://www.mymarket.gr/rol-stains-out-spray-afairesi-lekedon-325ml
@@ -10592,7 +10592,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 605049,Pampers Pants Νο 8 32τεμ,Pampers,Pants,,βασικη,22.78,,https://www.mymarket.gr/pampers-pants-no-8-32tem
 605111,Babylino Sensitive Pants Πάνες Monthly Pack No4 168τεμ (7-13Kg),Babylino,Pants,,piece,0.21,,https://www.mymarket.gr/babylino-sensitive-pants-panes-monthly-pack-no4-168tem-7-13kg
 605112,Babylino Sensitive Pants Πάνες Monthly Pack No5 156τεμ (10-16kg),Babylino,Φροντίδα για το Μωρό σας,,piece,0.22,,https://www.mymarket.gr/babylino-sensitive-pants-panes-monthly-pack-no5-156tem-10-16kg
-605120,Babylino Sensitive Πάνες 50τεμ Νο4 (8-13Kg),Babylino,Φροντίδα για το Μωρό σας,,βασικη,21.1,,https://www.mymarket.gr/babylino-sensitive-panes-50tem-no4-8-13kg
+605120,Babylino Sensitive Πάνες 50τεμ Νο4 (8-13Kg),Babylino,Sensitive,,βασικη,21.1,,https://www.mymarket.gr/babylino-sensitive-panes-50tem-no4-8-13kg
 605121,Babylino Sensitive Πάνες 44τεμ Nο5 Συσκευασία (11-16Kg),Babylino,Φροντίδα για το Μωρό σας,,βασικη,21.1,,https://www.mymarket.gr/babylino-sensitive-panes-44tem-no5-syskevasia-11-16kg
 605124,Babylino Sensitive Πάνες 46τεμ Νο4+ (10-15Kg),Babylino,Φροντίδα για το Μωρό σας,,βασικη,21.1,,https://www.mymarket.gr/babylino-sensitive-panes-46tem-no4-10-15kg
 605146,Babylino Sensitive Πάνες 56τεμ Νο3 (4-9Kg),Babylino,Φροντίδα για το Μωρό σας,,βασικη,21.1,,https://www.mymarket.gr/babylino-sensitive-panes-56tem-no3-4-9kg
@@ -10793,7 +10793,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 608790,"My Soft Χαρτοπετσετες Πολυτελείας Κόκκινες 80 Φύλλων 0,295kg",My Soft,Χαρτοπετσέτες,,kg,7.66,,https://www.mymarket.gr/my-soft-chartopetsetes-polyteleias-kokkines-80-fyllon-0295kg
 608791,"My Soft Χαρτοπετσέτες Πολυτελείας Κίτρινες 80 Φύλλων 0,295kg",My Soft,Χαρτοπετσέτες,,kg,7.66,,https://www.mymarket.gr/my-soft-chartopetsetes-polyteleias-kitrines-80-fyllon-0295kg
 608793,"My Soft Χαρτοπετσέτες 70 Φύλλων 0,120kg",My Soft,Χαρτοπετσέτες,,βασικη,0.78,,https://www.mymarket.gr/my-soft-chartopetsetes-70-fyllon-0120kg
-608794,"My Soft Jumbo Χαρτοπετσέτες 100Φύλλα 0,175kg",My Soft,Χαρτοπετσέτες,,βασικη,1.07,,https://www.mymarket.gr/my-soft-jumbo-chartopetsetes-100fylla-0175kg
+608794,"My Soft Jumbo Χαρτοπετσέτες 100Φύλλα 0,175kg",My Soft,Οικιακή Φροντίδα & Χαρτικά,,βασικη,1.07,,https://www.mymarket.gr/my-soft-jumbo-chartopetsetes-100fylla-0175kg
 608889,"My Soft Lux Χαρτί Υγείας 3φυλλο 10αρι 1,200kg",My Soft,Οικιακή Φροντίδα & Χαρτικά,,βασικη,5.45,,https://www.mymarket.gr/my-soft-lux-charti-ygeias-3fyllo-10ari-1200kg
 609002,"Softex Pro+ Ρολό Κουζίνας 3D 3πλό 0,600kg",Softex,Κουζίνας,,βασικη,5.6,,https://www.mymarket.gr/softex-pro-rolo-kouzinas-3d-3plo-0600kg
 609005,"Regina Green Χαρτί Επιτραπέζιο Λευκό 2Φύλλων 0,105gr 80τεμ",Regina,Χαρτομάντηλα,,kg,8.57,,https://www.mymarket.gr/regina-green-charti-epitrapezio-lefko-2fyllon-0105gr-80tem
@@ -11858,7 +11858,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 706591,Bioten Exosomew Peptides Snail Υφ. Μάσκα Προστασίας 1τεμ,Bioten,Καθαρισμός Προσώπου,,βασικη,3.6,,https://www.mymarket.gr/bioten-exosomew-peptides-snail-yf-maska-prostasias-1tem
 706592,Bioten Exosomes Glutathione Rice Υφ. Μάσκα Προστασίας 20τεμ,Bioten,Καθαρισμός Προσώπου,,βασικη,3.6,,https://www.mymarket.gr/bioten-exosomes-glutathione-rice-yf-maska-prostasias-20tem
 706593,Lip Smacker Sprite Balm 3τεμ,LIP SMACKER,Μακιγιάζ,,,,,https://www.mymarket.gr/lip-smacker-sprite-balm-3tem
-706594,Lip Smacker Coco Cola Cherry Balm 3τεμ,LIP SMACKER,Μακιγιάζ,,,,,https://www.mymarket.gr/lip-smacker-coco-cola-cherry-balm-3tem
+706594,Lip Smacker Coco Cola Cherry Balm,LIP SMACKER,Μακιγιάζ,,,,,https://www.mymarket.gr/lip-smacker-coco-cola-cherry-balm
 706600,Nivea Κρέμα Προσώπου Gel Vitamin C Rad. 100ml,Nivea,Κρέμες Προσώπου,,βασικη,7.69,,https://www.mymarket.gr/nivea-krema-prosopou-gel-vitamin-c-rad-100ml
 706608,Lip Smacker Coca Cola Vanilla Balm 3τεμ,LIP SMACKER,Μακιγιάζ,,,,,https://www.mymarket.gr/lip-smacker-coca-cola-vanilla-balm-3tem
 706609,Lip Smacker Fanta Grape Balm 3τεμ,LIP SMACKER,Μακιγιάζ,,,,,https://www.mymarket.gr/lip-smacker-fanta-grape-balm-3tem
@@ -12403,7 +12403,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 714781,Best Price Κρεμοσάπουνο Αντ/κό Φρεσκάδα Θάλασσας 1lt,Best Price,"Σαπούνια, Κρεμοσάπουνα",,l,1.35,,https://www.mymarket.gr/best-price-kremosapouno-antko-freskada-thalassas-1lt
 714858,Dettol Κρεμοσάπουνο Ανταλλακτικό Χαμομήλι 750ml,Dettol,"Σαπούνια, Κρεμοσάπουνα",,βασικη,4.52,,https://www.mymarket.gr/dettol-kremosapouno-antallaktiko-chamomili-750ml
 714859,EveryDay Fresh Care Υγρό Ευαίσθητης Περιοχής 250ml,EveryDay,Καθαρισμός Ευαίσθητης Περιοχής,,l,11.6,,https://www.mymarket.gr/everyday-fresh-care-ygro-evaisthitis-periochis-250ml
-714902,Sanex Intimate Care Sensitive Υγρό Καθαρισμού για την ευαίσθητη περιοχή 250ml,Sanex,Καθαρισμός Ευαίσθητης Περιοχής,,βασικη,3.34,,https://www.mymarket.gr/sanex-intimate-care-sensitive-ygro-katharismou-gia-tin-evaisthiti-periochi-250ml
+714902,Sanex Intimate Care Sensitive Υγρό Καθαρισμού για την ευαίσθητη περιοχή 250ml,Sanex,Προσωπική Φροντίδα,,βασικη,3.34,,https://www.mymarket.gr/sanex-intimate-care-sensitive-ygro-katharismou-gia-tin-evaisthiti-periochi-250ml
 715000,Palmolive Παιδικό Αφρόλουτρο Αντλία 750ml,Palmolive,Περιποίηση Σώματος Βρέφους,,βασικη,4.38,,https://www.mymarket.gr/palmolive-paidiko-afroloutro-antlia-750ml
 715004,Axe Ντους Black 900ml,Axe,"Αφρόλουτρα, Αφροντούς",,βασικη,8.32,,https://www.mymarket.gr/axe-ntous-black-900ml
 715019,Axe Ντους Black Vanilla 400ml,Axe,"Αφρόλουτρα, Αφροντούς",,βασικη,5.48,,https://www.mymarket.gr/axe-ntous-black-vanilla-400ml
@@ -13588,7 +13588,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 771788,Johnson's Kids Bubble Bath 750ml,Johnson's,Περιποίηση Σώματος Βρέφους,,βασικη,5.14,,https://www.mymarket.gr/johnsons-kids-bubble-bath-750ml
 771805,Frozen Σαμπουάν & Conditioner 250ml,,Περιποίηση Σώματος Βρέφους,,l,17.2,,
 771877,Adelco Kids Κρέμα Μαλλιών 200ml & Sun Spray,Adelco,Φροντίδα για το Μωρό σας,,l,16.65,,https://www.mymarket.gr/adelco-kids-krema-mallion-200ml-sun-spray
-771908,Syoss Shampoo Color 750ml,Syoss,Σαμπουάν,,βασικη,6.53,,https://www.mymarket.gr/syoss-shampoo-color-750ml
+771908,Syoss Shampoo Color 750ml,Syoss,Προσωπική Φροντίδα,,βασικη,6.53,,https://www.mymarket.gr/syoss-shampoo-color-750ml
 771909,Syoss Shampoo Volume 750ml,Syoss,Σαμπουάν,,βασικη,6.53,,https://www.mymarket.gr/syoss-shampoo-volume-750ml
 771910,Syoss Shampoo Repair 750ml,Syoss,Σαμπουάν,,βασικη,6.53,,https://www.mymarket.gr/syoss-shampoo-repair-750ml
 774000,Schwarzkopf Mousse Μαλλιών Ultra HL4 200ml,Schwarzkopf,"Λακ, Gel, Αφροί",,βασικη,8.44,,https://www.mymarket.gr/schwarzkopf-mousse-mallion-ultra-hl4-200ml
@@ -13705,7 +13705,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 775886,Dove Αφρόλουτρο Silk 600ml,Dove,"Αφρόλουτρα, Αφροντούς",,βασικη,6.42,,https://www.mymarket.gr/dove-afroloutro-silk-600ml
 775889,Old Spice Αφρόλουτρο Captain 1000ml,Old Spice,"Αφρόλουτρα, Αφροντούς",,l,6.49,,https://www.mymarket.gr/old-spice-afroloutro-captain-1000ml
 775890,Old Spice Αφρόλουτρο Oasis 400ml,Old Spice,"Αφρόλουτρα, Αφροντούς",,βασικη,4.62,,https://www.mymarket.gr/old-spice-afroloutro-oasis-400ml
-775891,Papoytsanis Aromatics Αφρόλουτρο Με Άρωμα Musk 2x650gr,Aromatics,Προσωπική Φροντίδα,,l,4.51,,https://www.mymarket.gr/papoytsanis-aromatics-afroloutro-me-aroma-musk-2x650gr
+775891,Papoytsanis Aromatics Αφρόλουτρο Με Άρωμα Musk 2x650gr,Aromatics,"Αφρόλουτρα, Αφροντούς",,l,4.51,,https://www.mymarket.gr/papoytsanis-aromatics-afroloutro-me-aroma-musk-2x650gr
 775892,Αromatics Αφρόλουτρο Ylang Ylang 2x650ml,Aromatics,Προσωπική Φροντίδα,,l,4.51,,https://www.mymarket.gr/aromatics-afroloutro-ylang-ylang-2x650ml
 775901,Tesori Αφρόλουτρο Karma 500ml,Tesori,"Αφρόλουτρα, Αφροντούς",,l,13.96,,https://www.mymarket.gr/tesori-afroloutro-karma-500ml
 775902,Tesori Αφρόλουτρο Royal Oud 500ml,Tesori,"Αφρόλουτρα, Αφροντούς",,l,13.96,,https://www.mymarket.gr/tesori-afroloutro-royal-oud-500ml
@@ -13969,6 +13969,12 @@ code,name,brand,category,size,unit,unit_price,ean,url
 833707,"UHU Κόλλα Stick Blister 8,2gr",UHU,Υλικά Χειροτεχνίας,,kg,0.03,,https://www.mymarket.gr/uhu-kolla-stick-blister-82gr
 833801,Logo Κόλλα Instant Glue 2gr,Logo,Υλικά Χειροτεχνίας,,,,,https://www.mymarket.gr/logo-kolla-instant-glue-2gr
 833805,Logo Gel Κόλλα 2gr,Logo,Υλικά Χειροτεχνίας,,l,1.55,,https://www.mymarket.gr/logo-gel-kolla-2gr
+837001,Χιονοκουβέρτες Makalu XS,Makalu,Είδη Αυτοκινήτου,,piece,35.99,,https://www.mymarket.gr/chionokouvertes-makalu-xs
+837002,Χιονοκουβέρτες Makalu S,Makalu,Είδη Αυτοκινήτου,,,,,https://www.mymarket.gr/chionokouvertes-makalu-s
+837003,Χιονοκουβέρτες Makalu Μ,Makalu,Είδη Αυτοκινήτου,,piece,35.99,,https://www.mymarket.gr/chionokouvertes-makalu-m
+837004,Χιονοκουβέρτες Makalu L,Makalu,Είδη Αυτοκινήτου,,piece,35.99,,https://www.mymarket.gr/chionokouvertes-makalu-l
+837010,Χιονοκουβέρτες Makalu XL,,Είδη Αυτοκινήτου,,,,,https://www.mymarket.gr/chionokouvertes-makalu-xl
+837011,Χιονοκουβέρτες Makalu XXL,,Είδη Αυτοκινήτου,,,,,https://www.mymarket.gr/chionokouvertes-makalu-xxl
 837194,Klinex Spray Κατά Της Μούχλας 500ml,Klinex,Για το Μπάνιο,,βασικη,3.97,,https://www.mymarket.gr/klinex-spray-kata-tis-mouchlas-500ml
 837197,Bison Σιλικόνη Γενικής Χρήσης Διάφανο 60ml,Bison,"Ηλεκτρολογικά, Διάφορα Βοηθητικά",,l,61.33,,https://www.mymarket.gr/bison-silikoni-genikis-chrisis-diafano-60ml
 837524,Ucare Αντιψυκτικό Ψυγείου -15C Πράσινo 1lt,Ucare,Είδη Αυτοκινήτου,,l,3.1,,https://www.mymarket.gr/ucare-antipsyktiko-psygeiou-15c-prasino-1lt
