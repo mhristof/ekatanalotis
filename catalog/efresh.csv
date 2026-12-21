@@ -145,7 +145,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100000540,"Carolina rice, Special Omega (500 g)",Ωμέγα,Καρολίνα,0.5 kg,kg,3.88,,ryzi-karolina-special-wmega-500-g,https://www.e-fresh.gr/en/ryzi-karolina-special-wmega-500-g
 4100000541,"Glace rice, Special Omega (500 g)",Ωμέγα,Γλασέ,0.5 kg,kg,3.48,,ryzi-glasse-special-wmega-500-g,https://www.e-fresh.gr/en/ryzi-glasse-special-wmega-500-g
 4100000542,"Nychaki rice, Special Omega (500 g)",Ωμέγα,Νυχάκι,0.5 kg,kg,3.58,,ryzi-nyxaki-special-wmega-500-g,https://www.e-fresh.gr/en/ryzi-nyxaki-special-wmega-500-g
-4100000543,"Bonnet Rice, Special Yellow, Long grain, American type, Omega (500 g)",Ωμέγα,Parboiled,0.5 kg,kg,4.28,,ryzi-mponnet-special-kitrino-makrykokko-typoy-amerikhs-wmega-500-g,
+4100000543,"Bonnet Rice, Special Yellow, Long grain, American type, Omega (500 g)",Ωμέγα,Parboiled,0.5 kg,kg,4.28,,ryzi-mponnet-special-kitrino-makrykokko-typoy-amerikhs-wmega-500-g,https://www.e-fresh.gr/en/ryzi-mponnet-special-kitrino-makrykokko-typoy-amerikhs-wmega-500-g
 4100000544,"Macaroni No. 6, Zografos (500 g)",Ζωγράφος,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,5.66,,makaroni-no-6-zwgrafos-500-g,https://www.e-fresh.gr/en/makaroni-no-6-zwgrafos-500-g
 4100000546,"Rice, Soupe (Glasse), Agrino (500 g)",Agrino,Γλασέ,0.5 kg,kg,3.88,,ryzi-soype-glase-agrino-500-g,https://www.e-fresh.gr/en/ryzi-soype-glase-agrino-500-g
 4100000547,"Rice, Soupe (Glasse), Agrino (1 kg)",Agrino,Γλασέ,1 kg,kg,3.6,,ryzi-soype-glase-agrino-1-kg,https://www.e-fresh.gr/en/ryzi-soype-glase-agrino-1-kg
@@ -241,7 +241,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100000905,"Sheeps Butter, Dodoni (250 g)",DODONI S.A.,Βούτυρο Κλασικό,0.25 kg,kg,19.36,,boytyro-probeio-dwdwnh-250-g,https://www.e-fresh.gr/en/boytyro-probeio-dwdwnh-250-g
 4100000914,"Whipped cream, NOYNOY (250 g)",ΝΟΥΝΟΥ,Έτοιμη σαντιγύ,0.25 kg,kg,10.4,,krema-santigy-noynoy-250-g,https://www.e-fresh.gr/en/krema-santigy-noynoy-250-g
 4100000926,"Strained yoghurt, Total , 2% fat, FAGE (3 x 200 g)",Total,Στραγγιστό,0.6 kg,kg,6.467,,giaoyrti-straggisto-total-2-lipara-fage-3-x-200-g,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-2-lipara-fage-3-x-200-g
-4100000927,"Strained yoghurt, Total , 2% fat, FAGE (1 kg)",Total,Στραγγιστό,1 kg,kg,5.35,,giaoyrti-straggisto-total-2-lipara-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-2-lipara-fage-1-kg
+4100000927,"Strained yoghurt, Total , 2% fat, FAGE (1 kg)",Total,Στραγγιστό,1 kg,kg,4.35,,giaoyrti-straggisto-total-2-lipara-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-2-lipara-fage-1-kg
 4100000941,"Trikalino cheese, FAGE (200 g)",Τρικαλινό,Κασέρι & ημίσκληρα τυριά,0.2 kg,kg,19.25,,tyri-trikalino-fage-200-g,https://www.e-fresh.gr/en/tyri-trikalino-fage-200-g
 4100000942,"Flair Cottage cheese, FAGE (225 g)",Φάγε,Κρεμώδη & Αλειφόμενα,0.225 kg,kg,15.911,,tyri-flair-cottage-fage-225-g,https://www.e-fresh.gr/en/tyri-flair-cottage-fage-225-g
 4100000958,"Pies ""Axiagapites"" Pieces, Karamolegkos (450 g)",Αξιαγάπιτες,Πίτες για σουβλάκι,0.45 kg,kg,3.378,,pites-axiagapites-mpoykies-karamolegkos-450-g,https://www.e-fresh.gr/en/pites-axiagapites-mpoykies-karamolegkos-450-g
@@ -300,7 +300,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100001191,"Large Lentils, 3Alfpa (500 g)",3 Alpha,Φακές,0.5 kg,kg,4.14,,fakes-xondres-3alfa-500-g,https://www.e-fresh.gr/en/fakes-xondres-3alfa-500-g
 4100001196,"Peeled Wheat, 3Alfa (500 g)",3 Alpha,Σίτος,0.5 kg,kg,3.22,,sitos-apofloiwmenos-3alfa-500-g,https://www.e-fresh.gr/en/sitos-apofloiwmenos-3alfa-500-g
 4100001197,Cracked OK 3alfa (500 g),3 Alpha,Πλιγούρι,0.5 kg,kg,3.92,,pligoyri-metrio-3alfa-500-g,https://www.e-fresh.gr/en/pligoyri-metrio-3alfa-500-g
-4100001202,Greek Medium Beans 3Alfa (500 g),3 Alpha,Φασόλια,0.5 kg,kg,6.3,,fasolia-metria-od-3alfa-500-g,https://www.e-fresh.gr/en/fasolia-metria-od-3alfa-500-g
+4100001202,Greek Medium Beans 3Alfa (500 g),3 Alpha,Φασόλια,0.5 kg,kg,6.88,,fasolia-metria-od-3alfa-500-g,https://www.e-fresh.gr/en/fasolia-metria-od-3alfa-500-g
 4100001206,"Mastiha from Chios, Fine, Mastihashop (10 g)",Mastiha Shop,Μαστίχα,0.01 kg,kg,270,,mastixa-xioy-psilh-mastihashop-10-g,
 4100001207,"Mastiha from Chios, Large Size, Mastihashop (20 g)",Mastiha Shop,Μαστίχα,0.02 kg,kg,270,,mastixa-xioy-megalo-megethos-mastihashop-20-g,https://www.e-fresh.gr/en/mastixa-xioy-megalo-megethos-mastihashop-20-g
 4100001211,"Crunchy Corn Flakes, Millhouse (375 g) -0,20€",Millhouse,Corn Flakes,0.375 kg,kg,5.813,,nifades-kalampokioy-millhouse-375-g,https://www.e-fresh.gr/en/nifades-kalampokioy-millhouse-375-g
@@ -399,15 +399,15 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100001523,"UHT Milk, NOYNOY Family Calciplus (1lt)",ΝΟΥΝΟΥ,Ελαφρύ,1 lt,l,2.6,,gala-ypshlhs-thermikhs-epexergasias-calciplus-noynoy-1lt,https://www.e-fresh.gr/en/gala-ypshlhs-thermikhs-epexergasias-calciplus-noynoy-1lt
 4100001531,"Agelatitsa Yoghurt, 2% fat, FAGE (3x200 g)",Αγελαδίτσα,Αγελαδινό,0.6 kg,kg,4.417,,giaoyrti-agelados-ageladitsa-2-lipara-fage-3x200-g,https://www.e-fresh.gr/en/giaoyrti-agelados-ageladitsa-2-lipara-fage-3x200-g
 4100001532,"Agelatitsa Yoghurt, 0% fat, FAGE (3x200 g)",Αγελαδίτσα,Αγελαδινό,0.6 kg,kg,4.417,,giaoyrti-agelados-ageladitsa-0-lipara-fage-3x200-g,https://www.e-fresh.gr/en/giaoyrti-agelados-ageladitsa-0-lipara-fage-3x200-g
-4100001535,"Strained yoghurt, Total , FAGE (1 kg)",Total,Στραγγιστό,1 kg,kg,5.35,,giaoyrti-straggisto-total-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-fage-1-kg
+4100001535,"Strained yoghurt, Total , FAGE (1 kg)",Total,Στραγγιστό,1 kg,kg,4.35,,giaoyrti-straggisto-total-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-fage-1-kg
 4100001537,"Agelatitsa Yoghurt, 4% fat, FAGE (3x200 g)",Αγελαδίτσα,Αγελαδινό,0.6 kg,kg,4.417,,giaoyrti-agelados-ageladitsa-4-lipara-fage-3x200-g,https://www.e-fresh.gr/en/giaoyrti-agelados-ageladitsa-4-lipara-fage-3x200-g
 4100001539,"Strained yoghurt, Total, FAGE (3 x 200 g)",Total,Στραγγιστό,0.6 kg,kg,6.467,,giaoyrti-straggisto-total-fage-3-x-200-g,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-fage-3-x-200-g
 4100001541,"Pies ""Axiagapites"" Authentic Karamolegkos (820 g)",Αξιαγάπιτες,Πίτες για σουβλάκι,0.82 kg,kg,2.622,,pites-axiagapites-aythentikes-karamolegkos-820-g,https://www.e-fresh.gr/en/pites-axiagapites-aythentikes-karamolegkos-820-g
 4100001548,"Cereal snack, whole grain, Pepper, Lays (95 g)",Lay's,Πατατάκια,0.095 kg,kg,20.947,,snack-dhmhtriakwn-olikhs-aleshs-piperi-lays-95-g,https://www.e-fresh.gr/en/snack-dhmhtriakwn-olikhs-aleshs-piperi-lays-95-g
 4100001549,"Cereal snack, whole grain, Salted, Lays (95 g)",Lay's,Πατατάκια,0.095 kg,kg,20.947,,snack-dhmhtriakwn-olikhs-aleshs-alati-lays-95-g,https://www.e-fresh.gr/en/snack-dhmhtriakwn-olikhs-aleshs-alati-lays-95-g
-4100001576,"Cream cheese, Mevgal (300g)",Μεβγάλ,Ανθότυρο,0.3 kg,kg,8.5,,anthotyro-mebgal-300g,https://www.e-fresh.gr/en/anthotyro-mebgal-300g
+4100001576,"Cream cheese, Mevgal (300g)",Μεβγάλ,Ανθότυρο,0.3 kg,kg,12,,anthotyro-mebgal-300g,https://www.e-fresh.gr/en/anthotyro-mebgal-300g
 4100001578,"Fresh Organic Eggs, Medium, BioDeli, 6 pcs, Vlachaki (53-63g)",Βλαχάκη,Βιολογικά,6 pcs,piece,0.775,,ayga-freska-biologika-medium-biodeli-6-tem-blaxakh-53-63g,https://www.e-fresh.gr/en/ayga-freska-biologika-medium-biodeli-6-tem-blaxakh-53-63g
-4100001585,"Eggs, Fresh, Organic, Large 4 pcs Vlachaki (63-73 g)",Βλαχάκη,Βιολογικά,4 pcs,piece,0.963,,ayga-freska-biologika-large-4-tem-blaxakh-63-73-g,
+4100001585,"Eggs, Fresh, Organic, Large 4 pcs Vlachaki (63-73 g)",Βλαχάκη,Βιολογικά,4 pcs,piece,0.963,,ayga-freska-biologika-large-4-tem-blaxakh-63-73-g,https://www.e-fresh.gr/en/ayga-freska-biologika-large-4-tem-blaxakh-63-73-g
 4100001586,"Eggs, Fresh, Organic, Large 4 pcs Vlachaki (53-63 g)",Βλαχάκη,Βιολογικά,4 pcs,piece,0.838,,ayga-freska-biologika-medium-4-tem-blaxakh-53-63-g,https://www.e-fresh.gr/en/ayga-freska-biologika-medium-4-tem-blaxakh-53-63-g
 4100001587,Fresh eggs Biological various sizes Vlachaki 6 pcs (320 g),Βλαχάκη,Βιολογικά,6 pcs,piece,0.757,,ayga-freska-biologika-diaforwn-megethwn-6-tem-blaxakh-320-g,https://www.e-fresh.gr/en/ayga-freska-biologika-diaforwn-megethwn-6-tem-blaxakh-320-g
 4100001592,"Fresh eggs, Barn, Large 6 pcs Vlachaki (63-73 g)",Βλαχάκη,Φρέσκα,6 pcs,piece,0.508,,ayga-freska-axyrwna-large-6tem-blaxakh-63-73-g,https://www.e-fresh.gr/en/ayga-freska-axyrwna-large-6tem-blaxakh-63-73-g
@@ -562,7 +562,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100002174,"Cayenne Pepper in a Jar, Helios (30 g)",Ήλιος,Πιπέρι,0.03 kg,kg,65.333,,piperi-kagien-se-bazo-hlios-30-g,https://www.e-fresh.gr/en/piperi-kagien-se-bazo-hlios-30-g
 4100002175,"Ginger in a Jar, Helios (30 g)",Ήλιος,Διάφορα μπαχαρικά,0.03 kg,kg,73.333,,tzintzer-se-bazo-hlios-30-g,https://www.e-fresh.gr/en/tzintzer-se-bazo-hlios-30-g
 4100002180,"Spices Mix for Potatoes in a Jar, Carino, Helios (40 g)",Ήλιος,Μείγματα μπαχαρικών,0.04 kg,kg,55,,meigma-mpaxarikwn-gia-patates-se-bazo-carino-hlios-40-g,https://www.e-fresh.gr/en/meigma-mpaxarikwn-gia-patates-se-bazo-carino-hlios-40-g
-4100002181,"Spices Mix for Fish in a Jar, Carino, Helios (40 g)",Ήλιος,Μείγματα μπαχαρικών,0.04 kg,kg,55,,meigma-mpaxarikwn-gia-psari-se-bazo-carino-hlios-40-g,
+4100002181,"Spices Mix for Fish in a Jar, Carino, Helios (40 g)",Ήλιος,Μείγματα μπαχαρικών,0.04 kg,kg,55,,meigma-mpaxarikwn-gia-psari-se-bazo-carino-hlios-40-g,https://www.e-fresh.gr/en/meigma-mpaxarikwn-gia-psari-se-bazo-carino-hlios-40-g
 4100002182,"Baking soda, Helios (20 g)",Ήλιος,Σόδα,0.02 kg,kg,16,,soda-mageirikh-hlios-20-g,https://www.e-fresh.gr/en/soda-mageirikh-hlios-20-g
 4100002185,"Glucose, Hai, Haitoglou Bros (400 g)",Hai,Γλυκόζη,0.4 kg,kg,5.225,,siropi-glykozhs-hai-afoi-xaitogloy-400-g,https://www.e-fresh.gr/en/siropi-glykozhs-hai-afoi-xaitogloy-400-g
 4100002198,Sesame Decorticated Makedoniko (250 g),Μακεδονικό,Σουσάμι,0.25 kg,kg,11.44,,shsami-apofloiwmeno-makedoniko-250-g,
@@ -600,7 +600,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100002328,"Pasta Whole grain Fusilli, Barilla (500 g)",Barilla,Βίδες & φιογκάκια,0.5 kg,kg,3.58,,fusilli-olikhs-aleshs-barilla-500-g,https://www.e-fresh.gr/en/fusilli-olikhs-aleshs-barilla-500-g
 4100002329,"Gluten-free Spaghetti No. 5, Barilla (400 g)",Barilla,Σπαγγέτι & άλλα Μακαρόνια,0.4 kg,kg,8.625,,spaggeti-xwris-gloytenh-no-5-barilla-400-g,https://www.e-fresh.gr/en/spaggeti-xwris-gloytenh-no-5-barilla-400-g
 4100002330,"Cannelloni pasta, Barilla (250 g)",Barilla,Κανελόνια & Λαζάνια,0.25 kg,kg,8.16,,kanelonia-barilla-250-g,https://www.e-fresh.gr/en/kanelonia-barilla-250-g
-4100002331,Spaghetti Mafaldine Barilla (500 g),Barilla,Ταλιατέλες & λιγκουίνι,0.5 kg,kg,4.48,,mafaldine-barilla-500-g,
+4100002331,Spaghetti Mafaldine Barilla (500 g),Barilla,Ταλιατέλες & λιγκουίνι,0.5 kg,kg,3.36,,mafaldine-barilla-500-g,https://www.e-fresh.gr/en/mafaldine-barilla-500-g
 4100002332,Penne Tricolore Barilla (500g),Barilla,Πένες & ριγκατόνι,0.5 kg,kg,3.86,,penes-trikolore-barilla-500g,https://www.e-fresh.gr/en/penes-trikolore-barilla-500g
 4100002333,Lasagne Uovo Barilla (500g),Barilla,Κανελόνια & Λαζάνια,0.5 kg,kg,6.8,,lazania-uovo-barilla-500g,https://www.e-fresh.gr/en/lazania-uovo-barilla-500g
 4100002335,Sauce Pesto Genovese Barilla (190 g),Barilla,Για ζυμαρικά,0.19 kg,kg,17.263,,saltsa-pesto-genovese-barilla-190-g,https://www.e-fresh.gr/en/saltsa-pesto-genovese-barilla-190-g
@@ -815,7 +815,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100003130,"Mayonnaise, Real Top Down, Hellmann's (430 ml)",Hellmann's,Μαγιονέζα,0.43 lt,l,6.209,,magioneza-real-top-down-hellmanns-430-ml,https://www.e-fresh.gr/en/magioneza-real-top-down-hellmanns-430-ml
 4100003131,"Mayonnaise, Light Top Down, Hellmann's (430 ml)",Hellmann's,Μαγιονέζα,0.43 lt,l,9.558,,magioneza-light-top-down-hellmanns-430-ml,https://www.e-fresh.gr/en/magioneza-light-top-down-hellmanns-430-ml
 4100003132,"Mayonnaise, Light Hellmann's (225 ml)",Hellmann's,Μαγιονέζα,0.225 lt,l,5.867,,magioneza-light-hellmanns-225-ml,https://www.e-fresh.gr/en/magioneza-light-hellmanns-225-ml
-4100003133,"Mayonnaise, Light Hellmann's (450 ml)",Hellmann's,Μαγιονέζα,0.45 lt,l,8.667,,magioneza-light-hellmanns-450-ml,https://www.e-fresh.gr/en/magioneza-light-hellmanns-450-ml
+4100003133,"Mayonnaise, Light Hellmann's (450 ml)",Hellmann's,Μαγιονέζα,0.45 lt,l,5.311,,magioneza-light-hellmanns-450-ml,https://www.e-fresh.gr/en/magioneza-light-hellmanns-450-ml
 4100003134,"Mayonnaise with 3% fat, Hellmanns (450 ml)",Hellmann's,Μαγιονέζα,0.45 lt,l,7.689,,magioneza-me-mono-3-lipara-hellmanns-450-ml,https://www.e-fresh.gr/en/magioneza-me-mono-3-lipara-hellmanns-450-ml
 4100003145,"Cool Original Drops, Halls (32g)",Halls,Για το λαιμό,0.0335 kg,kg,35.224,,karameles-cool-original-halls-32-g,https://www.e-fresh.gr/en/karameles-cool-original-halls-32-g
 4100003148,"Cool Cherry Drops, Halls (32g)",Halls,Για το λαιμό,0.032 kg,kg,36.875,,karameles-kerasi-cool-halls-32-g,https://www.e-fresh.gr/en/karameles-kerasi-cool-halls-32-g
@@ -1586,21 +1586,21 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100011562,"Spaghetti, Chrysi Seira, Misko (500g)",Misko,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,3.44,,makaroynia-xrysh-seira-misko-500g,https://www.e-fresh.gr/en/makaroynia-xrysh-seira-misko-500g
 4100011563,"Spaghettini No. 10, Chrysi Seira, Misko (500g)",Misko,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,3.36,,spaggetinh-no-10-xrysh-seira-misko-500g,https://www.e-fresh.gr/en/spaggetinh-no-10-xrysh-seira-misko-500g
 4100011584,"Pasticcio No2 Chrysi Seira, Misko (500g)",Misko,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,3.8,,pastitsada-xrysh-seira-misko-500g,https://www.e-fresh.gr/en/pastitsada-xrysh-seira-misko-500g
-4100011585,"Matata pasta, Chrysi Seira, Misko (500g)",Misko,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,3.68,,matsata-xrysh-seira-misko-500g,
+4100011585,"Matata pasta, Chrysi Seira, Misko (500g)",Misko,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,3.68,,matsata-xrysh-seira-misko-500g,https://www.e-fresh.gr/en/matsata-xrysh-seira-misko-500g
 4100011586,"Plexoudes pasta, Chrysi Seira, Misko (500g)",Misko,Βίδες & φιογκάκια,0.5 kg,kg,3.68,,plexoydes-xrysh-seira-misko-500g,https://www.e-fresh.gr/en/plexoydes-xrysh-seira-misko-500g
 4100011624,"Sesame snack, Jannis (30 g)",Jannis,Παστέλια,0.03 kg,kg,19.667,,pasteli-me-soysami-sesame-snack-jannis-30-g,https://www.e-fresh.gr/en/pasteli-me-soysami-sesame-snack-jannis-30-g
-4100011625,"Sesame snack, Jannis (40 g)",Jannis,Παστέλια,0.04 kg,kg,15.5,,pasteli-me-soysami-sesame-snack-jannis-40-g,
+4100011625,"Sesame snack, Jannis (40 g)",Jannis,Παστέλια,0.04 kg,kg,15.5,,pasteli-me-soysami-sesame-snack-jannis-40-g,https://www.e-fresh.gr/en/pasteli-me-soysami-sesame-snack-jannis-40-g
 4100011626,"Sesame bar, Jannis (70 g)",Jannis,Παστέλια,0.07 kg,kg,14.857,,pasteli-me-soysami-sesame-snack-jannis-70-g,https://www.e-fresh.gr/en/pasteli-me-soysami-sesame-snack-jannis-70-g
 4100011627,"Sesame Bar, Jannis (100 g)",Jannis,Παστέλια,0.1 kg,kg,13.1,,pasteli-me-soysami-sesame-snack-jannis-100-g,https://www.e-fresh.gr/en/pasteli-me-soysami-sesame-snack-jannis-100-g
-4100011629,"Mini Sesame bar, Biscotti (150 g)",Jannis,Παστέλια,0.15 kg,kg,16.733,,mini-pasteli-me-soysami-jannis-150-g,
-4100011633,"Sesame bar with Honey, Jannis (70g)",Jannis,Παστέλια,0.07 kg,kg,18.571,,pasteli-me-soysami-meli-jannis-70g,
+4100011629,"Mini Sesame bar, Biscotti (150 g)",Jannis,Παστέλια,0.15 kg,kg,18.6,,mini-pasteli-me-soysami-jannis-150-g,https://www.e-fresh.gr/en/mini-pasteli-me-soysami-jannis-150-g
+4100011633,"Sesame bar with Honey, Jannis (70g)",Jannis,Παστέλια,0.07 kg,kg,18.571,,pasteli-me-soysami-meli-jannis-70g,https://www.e-fresh.gr/en/pasteli-me-soysami-meli-jannis-70g
 4100011634,"Sesame bar with Dark Chocolate, Jannis (30g)",Jannis,Παστέλια,0.03 kg,kg,25,,pasteli-me-sokolata-ygeias-jannis-30g,https://www.e-fresh.gr/en/pasteli-me-sokolata-ygeias-jannis-30g
 4100011636,"Sesame bar with Pistachios, Jannis (70g)",Jannis,Παστέλια,0.07 kg,kg,13.571,,pasteli-me-fistiki-jannis-70g,https://www.e-fresh.gr/en/pasteli-me-fistiki-jannis-70g
 4100011638,"Sesame bar with Hazelnut, Jannis (40g)",Jannis,Παστέλια,0.04 kg,kg,36.75,,pasteli-me-foyntoyki-jannis-40g,https://www.e-fresh.gr/en/pasteli-me-foyntoyki-jannis-40g
 4100011639,"Sesame bar with Almonds, Jannis (40g)",Jannis,Παστέλια,0.04 kg,kg,34.25,,pasteli-me-amygdalo-jannis-40g,https://www.e-fresh.gr/en/pasteli-me-amygdalo-jannis-40g
 4100011640,"Sesame bar with Cashews, Jannis (40g)",Jannis,Παστέλια,0.04 kg,kg,36.75,,pasteli-me-kasioys-jannis-40g,https://www.e-fresh.gr/en/pasteli-me-kasioys-jannis-40g
 4100011642,"Sesame bar with Roasted Pistachios, Jannis (40g)",Jannis,Παστέλια,0.04 kg,kg,57.5,,pasteli-me-fistiki-kelyfwto-jannis-40g,https://www.e-fresh.gr/en/pasteli-me-fistiki-kelyfwto-jannis-40g
-4100011646,"Sesame Bar with Nut Coctail, Jannis (40 g)",Jannis,Παστέλια,0.04 kg,kg,30.75,,pasteli-koktehl-xhrwn-karpwn-jannis-40g,
+4100011646,"Sesame Bar with Nut Coctail, Jannis (40 g)",Jannis,Παστέλια,0.04 kg,kg,34.25,,pasteli-koktehl-xhrwn-karpwn-jannis-40g,https://www.e-fresh.gr/en/pasteli-koktehl-xhrwn-karpwn-jannis-40g
 4100011689,"White Sugarpaste, Samouri (250g)",Σαμούρη,Ζαχαρόπαστες,0.09 kg,kg,36.667,,zaxaropasta-leykh-samoyrh-250g,https://www.e-fresh.gr/en/zaxaropasta-leykh-samoyrh-250g
 4100011690,"Red Sugarpaste, Samouri (250g)",Σαμούρη,Ζαχαρόπαστες,0.09 kg,kg,36.667,,zaxaropasta-kokkinh-samoyrh-250g,https://www.e-fresh.gr/en/zaxaropasta-kokkinh-samoyrh-250g
 4100011693,"Classic Tea Collection, Twinings (20 x 2 g)",Twinings,Μαύρο,0.05 kg,kg,135.8,,tsai-classic-collection-twinings-20-x-2-g,
@@ -1773,7 +1773,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100016220,Panettone with Chocolate Tre Marie (900 g),Tre Marie,Κέικ,0.9 kg,kg,30.5,,panettone-milanoy-me-sokolata-tre-marie-900-g,https://www.e-fresh.gr/en/panettone-milanoy-me-sokolata-tre-marie-900-g
 4100016221,Panettone Tre Marie (750 g),Tre Marie,"Κέικ, Τσουρέκια & Κρουασάν",0.75 kg,kg,24.467,,panettone-milanoy-tre-marie-750-g,https://www.e-fresh.gr/en/panettone-milanoy-tre-marie-750-g
 4100016370,"Fresh Eggs, Large, 15 pcs, Golden Eggs (63-73g)",Χρυσά αυγά,Φρέσκα,15 pcs,piece,0.399,,ayga-freska-large-15tem-xrysa-ayga-63-73g,https://www.e-fresh.gr/en/ayga-freska-large-15tem-xrysa-ayga-63-73g
-4100016390,"Grated Kefalotiri Cheese, (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,14.722,,kefalotyri-trimmeno-180g,
+4100016390,"Grated Kefalotiri Cheese, (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,14.722,,kefalotyri-trimmeno-180g,https://www.e-fresh.gr/en/kefalotyri-trimmeno-180g
 4100016477,"Pecorino Romano Cheese, Boni (250 g)",Boni,Γραβιέρα & Κεφαλοτύρι,0.25 kg,kg,23.52,,tyri-pekorino-romano-pop-boni-elaxisto-baros-250g,https://www.e-fresh.gr/en/tyri-pekorino-romano-pop-boni-elaxisto-baros-250g
 4100016481,"Grated Regato Cheese, Novo (400 g)",Leader,Τριμμένα,0.4 kg,kg,11.225,,tyri-regato-trimmeno-leader-400-g,https://www.e-fresh.gr/en/tyri-regato-trimmeno-leader-400-g
 4100016487,Grated Parmigiano Reggiano 24 months Curing Virgilio (100 g),Virgilio,Παρμεζάνα & Grana Padano,0.1 kg,kg,38.9,,tyri-trimmeno-parmigiano-reggiano-24-mhnwn-wrimanshs-virgilio-100-g,https://www.e-fresh.gr/en/tyri-trimmeno-parmigiano-reggiano-24-mhnwn-wrimanshs-virgilio-100-g
@@ -1798,7 +1798,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100016918,Milk Chocolate Stick ΙΟΝ (35g),ION,Mini's,0.035 kg,kg,26.571,,stick-sokolatas-galaktos-ion-35g,https://www.e-fresh.gr/en/stick-sokolatas-galaktos-ion-35g
 4100016919,Almond Chocolate Stick ΙΟΝ (35g),ION,Mini's,0.035 kg,kg,26.571,,stick-sokolatas-amygdaloy-ion-35g,https://www.e-fresh.gr/en/stick-sokolatas-amygdaloy-ion-35g
 4100016928,Edible Vanilla Flavour Samouri (28 ml),Σαμούρη,Βανίλιες,0.028 lt,l,90,,brwsimo-arwma-zaxaroplastikhs-banilia-johnsof-28-ml,https://www.e-fresh.gr/en/brwsimo-arwma-zaxaroplastikhs-banilia-johnsof-28-ml
-4100016937,"Wafer with Hazelnut, Manner (75 g)",Manner,Γκοφρέτες,0.075 kg,kg,13.067,,gkofreta-me-pralina-foyntoykioy-manner-75-g,https://www.e-fresh.gr/en/gkofreta-me-pralina-foyntoykioy-manner-75-g
+4100016937,"Wafer with Hazelnut, Manner (75 g)",Manner,Γκοφρέτες,0.075 kg,kg,18.667,,gkofreta-me-pralina-foyntoykioy-manner-75-g,https://www.e-fresh.gr/en/gkofreta-me-pralina-foyntoykioy-manner-75-g
 4100017086,"Dried rusks, Koukouvagia, Nyktari (650 g)",Ντουρουντούς,Κριτσίνια & Κράκερς,0.2 kg,kg,18.9,,sfakiano-kritsini-xaroypioy-ntoyroyntoys-200-g,https://www.e-fresh.gr/en/sfakiano-kritsini-xaroypioy-ntoyroyntoys-200-g
 4100017119,"Chicken Stock Cube, Knorr, 6 pcs (3 lt)",Knorr,Κότας,6 pcs,piece,0.218,,kybos-kotas-knorr-6-tem-3lt,https://www.e-fresh.gr/en/kybos-kotas-knorr-6-tem-3lt
 4100017124,"Fine Salt, Niki (500 g)",Niki,Μαγειρικό,0.5 kg,kg,0.76,,alati-psilo-nikh-500-g,https://www.e-fresh.gr/en/alati-psilo-nikh-500-g
@@ -1879,7 +1879,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100018448,"Greens Pie Piliou Frozen ""Tsalakoti"" Alfa (850 g)",Alfa,Οικογενειακές Πίτες,0.85 kg,kg,8.494,,xortopita-phlioy-katepsygmenh-tsalakwth-alfa-850-g,https://www.e-fresh.gr/en/xortopita-phlioy-katepsygmenh-tsalakwth-alfa-850-g
 4100018449,"Cheese Pie Piliou Frozen ""Tsalakoti"" Alfa (850 g)",Alfa,Οικογενειακές Πίτες,0.85 kg,kg,9.212,,kaseropita-phlioy-katepsygmenh-tsalakwth-alfa-850-g,https://www.e-fresh.gr/en/kaseropita-phlioy-katepsygmenh-tsalakwth-alfa-850-g
 4100018569,"Lobster tail Surimi, Frozen, 7 Thalasses (250 g)",Atlantikos,"Χταπόδια, Καλαμάρια, Σουπιές",0.9 kg,kg,19.089,,xtapodi-metrio-syrriknwsh-katepsygmeno-atlantikos-elaxisto-baros-900-g,https://www.e-fresh.gr/en/xtapodi-metrio-syrriknwsh-katepsygmeno-atlantikos-elaxisto-baros-900-g
-4100018582,"Gouda Cheese, 20 slices (350 g)",Τυποποιητική,Σε Φέτες,0.35 kg,kg,11.571,,tyri-se-fetes-gouda-20-fetes-350-g,
+4100018582,"Gouda Cheese, 20 slices (350 g)",Τυποποιητική,Σε Φέτες,0.35 kg,kg,11.571,,tyri-se-fetes-gouda-20-fetes-350-g,https://www.e-fresh.gr/en/tyri-se-fetes-gouda-20-fetes-350-g
 4100018586,"Edam Cheese, 20 slices (350 g)",Τυποποιητική,Σε Φέτες,0.35 kg,kg,11.571,,tyri-se-fetes-edam-20-fetes-350-g,https://www.e-fresh.gr/en/tyri-se-fetes-edam-20-fetes-350-g
 4100018610,"Ice-Cream , Pavlova flavoured, Kayak (500ml)",Kayak,Κύπελα,0.5 lt,l,16.5,,pagwto-pavlova-kayak-500-ml,https://www.e-fresh.gr/en/pagwto-pavlova-kayak-500-ml
 4100018612,"Ice-Cream ,Vanilla flavoured,with stevia, gluten free,Kayak (500ml)",Kayak,Κύπελα,0.5 lt,l,15.9,,pagwto-banilia-me-stebia-xwris-gloytenh-kayak-500-ml,https://www.e-fresh.gr/en/pagwto-banilia-me-stebia-xwris-gloytenh-kayak-500-ml
@@ -2116,8 +2116,9 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100021686,"Espresso coffee, grounded, Forza, Dimello (250 g)",Dimello,Espresso Αλεσμένος,0.25 kg,kg,31.96,,kafes-espresso-alesmenos-forza-dimello-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-forza-dimello-250-g
 4100021687,"Espresso coffee, grounded, Mezzo, Dimello (250 g)",Dimello,Espresso Αλεσμένος,0.25 kg,kg,34,,kafes-espresso-alesmenos-mezzo-dimello-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-mezzo-dimello-250-g
 4100021689,"Filter coffee, Bold, Dimello (250 g)",Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,28.8,,alesmenos-kafes-filtroy-bold-dimello-250g,https://www.e-fresh.gr/en/alesmenos-kafes-filtroy-bold-dimello-250g
-4100021690,"Filter coffee, Mild, Dimello (250 g)",Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,28.8,,alesmenos-kafes-filtroy-mild-dimello-250g,
-4100021692,"Filter coffee, Ethiopia, Dimello (250 g)",Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,36.08,,alesmenos-kafes-filtroy-ethiopia-dimello-250g,
+4100021690,"Filter coffee, Mild, Dimello (250 g)",Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,28.8,,alesmenos-kafes-filtroy-mild-dimello-250g,https://www.e-fresh.gr/en/alesmenos-kafes-filtroy-mild-dimello-250g
+4100021691,"Filter coffee, Brazil, Dimello (250 g)",Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,36.08,,alesmenos-kafes-filtroy-brazil-dimello-250g,https://www.e-fresh.gr/en/alesmenos-kafes-filtroy-brazil-dimello-250g
+4100021692,"Filter coffee, Ethiopia, Dimello (250 g)",Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,36.08,,alesmenos-kafes-filtroy-ethiopia-dimello-250g,https://www.e-fresh.gr/en/alesmenos-kafes-filtroy-ethiopia-dimello-250g
 4100021696,"Tahini, with Honey, Olympos (300 g)",OLYMPOS,Ταχίνι,0.3 kg,kg,12.9,,taxini-me-meli-olympos-300gr,https://www.e-fresh.gr/en/taxini-me-meli-olympos-300gr
 4100021697,"Tahini Cocoa, Olympos (300 g)",OLYMPOS,Ταχίνι,0.3 kg,kg,11.267,,taxini-me-kakao-olympos-300gr,https://www.e-fresh.gr/en/taxini-me-kakao-olympos-300gr
 4100021698,"Tahini, Whole Grain,Olympos (300 g)",OLYMPOS,Ταχίνι,0.3 kg,kg,10.633,,taxini-olikhs-aleshs-olympos-300gr,https://www.e-fresh.gr/en/taxini-olikhs-aleshs-olympos-300gr
@@ -2455,7 +2456,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100135980,"Mini Cheese pie, Frozen, Zimi Psachnon (750 g)",Ζύμη Ψαχνών,Mini Πιτάκια,0.75 kg,kg,6.027,,tyrotitakia-sfoliatas-katepsygmena-zymh-psaxnwn-750-g,https://www.e-fresh.gr/en/tyrotitakia-sfoliatas-katepsygmena-zymh-psaxnwn-750-g
 4100135982,Frozen Kunefe Zimi Psachnon (380 g),Ζύμη Ψαχνών,Κατεψυγμένα Γλυκά,0.38 kg,kg,14.316,,kioynefe-katepsygmeno-zymh-psaxnwn-380-g,https://www.e-fresh.gr/en/kioynefe-katepsygmeno-zymh-psaxnwn-380-g
 4100135983,Ρύζι 10 λεπτών Καστανό Agrino (4x125g),Agrino,Καστανό Ρύζι,0.5 kg,kg,5.5,,ryzi-10-leptwn-kastano-agrino-4x125g,https://www.e-fresh.gr/en/ryzi-10-leptwn-kastano-agrino-4x125g
-4100135990,Milk Beverage Novo Barista (1lt),Novo,Υποκατάστατα & συνοδευτικά καφέ,1 lt,l,1.35,,rofhma-galaktos-novo-barista-1lt,
+4100135990,Milk Beverage Novo Barista (1lt),Novo,Υποκατάστατα & συνοδευτικά καφέ,1 lt,l,1.35,,rofhma-galaktos-novo-barista-1lt,https://www.e-fresh.gr/en/rofhma-galaktos-novo-barista-1lt
 4100136018,"Kinder ChocoFresh ( 2 x 20,5 g)",Kinder,Γάλακτος,0.041 kg,kg,48.78,,galaktofetes-kinder-chocofresh-2-x-12-tmx,https://www.e-fresh.gr/en/galaktofetes-kinder-chocofresh-2-x-12-tmx
 4100136020,French Cacao Truffles (150g),Nature,Σοκολατάκια,0.15 kg,kg,19.733,,gallikes-troyfes-kakao-150-g,https://www.e-fresh.gr/en/gallikes-troyfes-kakao-150-g
 4100136048,Frozen Risotto Hawai mix Ainos (1 Κg),Αίνος,Διάφορα,1 kg,kg,3.69,,rizoto-laxanikwn-hawai-mix-katepsygmeno-ainos-1-kg,https://www.e-fresh.gr/en/rizoto-laxanikwn-hawai-mix-katepsygmeno-ainos-1-kg
@@ -2471,6 +2472,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100136223,Chocolate with Triplo Hazelneut (50g),Triplo,Σνακς,0.05 kg,kg,19.6,,sokolata-galaktos-me-gemish-triplo-foyntoyki-50-g,https://www.e-fresh.gr/en/sokolata-galaktos-me-gemish-triplo-foyntoyki-50-g
 4100136284,"Smoked Wild Norwegian Salmon, Hyttels (200g)",Hyttels,Ψάρια καπνιστά,0.2 kg,kg,94.95,,kapnistos-agrios-solomos-seawell-200g,https://www.e-fresh.gr/en/kapnistos-agrios-solomos-seawell-200g
 4100136320,Frozen Turkey Doux with Thermometer (minimum weight 3 kg),Doux,Πουλερικά,3 kg,kg,6.65,,galopoyla-katepsygmenh-gallias-me-thermometro-doux-elaxisto-baros-3-kg,https://www.e-fresh.gr/en/galopoyla-katepsygmenh-gallias-me-thermometro-doux-elaxisto-baros-3-kg
+4100136326,Chicken roll with mushrooms & chestnut. Free Plum Spice Evviotopoi (minimum weight 2kg),Ευβιότοποι,"Ρολά, μπιφτέκια & άλλα έτοιμα γεύματα",2 kg,kg,26.2,,rolo-apo-kotopoylo-me-manitaria-kastanodwro-aleimma-damaskhno-eybiotopoi-elaxbaros-2-kg,https://www.e-fresh.gr/en/rolo-apo-kotopoylo-me-manitaria-kastanodwro-aleimma-damaskhno-eybiotopoi-elaxbaros-2-kg
+4100136327,"Organic chicken roll with dried fruits. Free marinade lemon, grape, mustard (minimum weight 2000g)",Ευβιότοποι,"Ρολά, μπιφτέκια & άλλα έτοιμα γεύματα",2 kg,kg,26.2,,rolo-biologiko-kotopoylo-grabiera-me-apoxhramena-froytadwro-marinada-lemonistafylimoystarda-elaxisto-baros-2000g,https://www.e-fresh.gr/en/rolo-biologiko-kotopoylo-grabiera-me-apoxhramena-froytadwro-marinada-lemonistafylimoystarda-elaxisto-baros-2000g
 4100136361,"Ceasars Salad, Freskoulis (260 g)",Φρεσκούλης,Σαλάτες - γευματα,0.26 kg,kg,16.346,,salata-geyma-ceasars-freskoylhs-260g,https://www.e-fresh.gr/en/salata-geyma-ceasars-freskoylhs-260g
 4100136362,"Italian Salad, Freskoulis (220 g)",Φρεσκούλης,Σαλάτες - γευματα,0.22 kg,kg,16.273,,salata-geyma-italian-freskoylhs-220-g,https://www.e-fresh.gr/en/salata-geyma-italian-freskoylhs-220-g
 4100136363,"Caprese Salad, Freskoulis (250 g)",Φρεσκούλης,Σαλάτες - γευματα,0.25 kg,kg,15.92,,salata-geyma-caprese-freskoylhs-350-g,https://www.e-fresh.gr/en/salata-geyma-caprese-freskoylhs-350-g
@@ -2483,8 +2486,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100136436,Semi Hard Cheese in slices Yia Toastaki Belas (9 slices) (180 g),Μπέλας,Σε Φέτες,0.18 kg,kg,17.667,,hmisklhro-tyri-se-fetes-gia-tostaki-mpelas-180-g,https://www.e-fresh.gr/en/hmisklhro-tyri-se-fetes-gia-tostaki-mpelas-180-g
 4100136440,MINIBABYBEL MINI ROLLS (85g),Babybel,Μίνι & Μερίδες,0.085 kg,kg,35.059,,minibabybel-mini-rolls-5tmx-85g,https://www.e-fresh.gr/en/minibabybel-mini-rolls-5tmx-85g
 4100136445,Gruyere Crete PDO Cured Kalogerakis (300g),Kalogerakis,Γραβιέρα & Κεφαλοτύρι,0.3 kg,kg,18.533,,grabiera-krhths-pop-wrimasmenh-kalogerakhs-300g,https://www.e-fresh.gr/en/grabiera-krhths-pop-wrimasmenh-kalogerakhs-300g
-4100136446,"Espresso caps, Ristretto, Dimello (10 τεμ)",Dimello,Κάψουλες,10 pcs,piece,0.485,,espresso-kapsoyles-ristretto-dimello-10-tem,
-4100136447,Espresso caps Intenso Dimello (10 pcs),Dimello,Κάψουλες,10 pcs,piece,0.485,,espresso-kapsoyles-intenso-dimello-10-tem,
+4100136446,"Espresso caps, Ristretto, Dimello (10 τεμ)",Dimello,Κάψουλες,10 pcs,piece,0.485,,espresso-kapsoyles-ristretto-dimello-10-tem,https://www.e-fresh.gr/en/espresso-kapsoyles-ristretto-dimello-10-tem
+4100136447,Espresso caps Intenso Dimello (10 pcs),Dimello,Κάψουλες,10 pcs,piece,0.485,,espresso-kapsoyles-intenso-dimello-10-tem,https://www.e-fresh.gr/en/espresso-kapsoyles-intenso-dimello-10-tem
 4100136448,"Espresso Caps, Forte Lungo, Dimello (10 pcs)",Dimello,Κάψουλες,10 pcs,piece,0.469,,espresso-kapsoyles-forte-lungo-dimello-10-tem,https://www.e-fresh.gr/en/espresso-kapsoyles-forte-lungo-dimello-10-tem
 4100136449,Espresso Κάψουλες Allegro Dimello (10 τεμ),Dimello,Κάψουλες,10 pcs,piece,0.485,,espresso-kapsoyles-allegro-dimello-10-tem,https://www.e-fresh.gr/en/espresso-kapsoyles-allegro-dimello-10-tem
 4100136450,Espresso Κάψουλες Velluto Lungo Dimello (10 τεμ),Dimello,Κάψουλες,10 pcs,piece,0.485,,espresso-kapsoyles-velluto-lungo-dimello-10-tem,https://www.e-fresh.gr/en/espresso-kapsoyles-velluto-lungo-dimello-10-tem
@@ -2508,7 +2511,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100136590,"Espresso Lungo capsules, Illy compatible with Nespresso machines (10 caps)",Illy,Κάψουλες,10 pcs,piece,0.592,,kapsoyles-lungo-gia-espresso-illy-10-tem,https://www.e-fresh.gr/en/kapsoyles-lungo-gia-espresso-illy-10-tem
 4100136591,"Espresso Forte capsules, Illy compatible with Nespresso machines (10 caps)",Illy,Κάψουλες,10 pcs,piece,0.599,,kapsoyles-forte-gia-espresso-illy-10-tem,https://www.e-fresh.gr/en/kapsoyles-forte-gia-espresso-illy-10-tem
 4100136592,"Espresso Intenso capsules, Illy compatible with Nespresso machines (10 caps)",Illy,Κάψουλες,10 pcs,piece,0.599,,kapsoyles-intenso-gia-espresso-illy-10-tem,https://www.e-fresh.gr/en/kapsoyles-intenso-gia-espresso-illy-10-tem
-4100136593,"Espresso Classico capsules, Illy compatible with Nespresso machines (10 caps)",Illy,Κάψουλες,10 pcs,piece,0.592,,kapsoyles-classico-gia-espresso-illy-10-tem,
+4100136593,"Espresso Classico capsules, Illy compatible with Nespresso machines (10 caps)",Illy,Κάψουλες,10 pcs,piece,0.592,,kapsoyles-classico-gia-espresso-illy-10-tem,https://www.e-fresh.gr/en/kapsoyles-classico-gia-espresso-illy-10-tem
 4100136630,Pork Sausages Oregano Moutevelis (360 g),Μουτεβελής,Λουκάνικα,0.36 kg,kg,14.194,,loykanika-riganata-xoirina-kapnista-moytebelhs-360-g,https://www.e-fresh.gr/en/loykanika-riganata-xoirina-kapnista-moytebelhs-360-g
 4100136639,Tomato Sauce Barbastathis (370 g),Μπάρμπα Στάθης,Χυμός τομάτας,0.37 kg,kg,3.514,,saltsa-ntomatas-ladera-mparmpastathhs-370-g,https://www.e-fresh.gr/en/saltsa-ntomatas-ladera-mparmpastathhs-370-g
 4100136690,HUMMUS SALAD LEMON IFANTIS (400GR),Υφαντής,Σαλάτες & Αλοιφές,0.4 kg,kg,8.25,,salata-hummus-lemon-yfanths-400gr,https://www.e-fresh.gr/en/salata-hummus-lemon-yfanths-400gr
@@ -2861,7 +2864,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100138349,"Protein Bars with Whole Roasted Peanuts, Sunflower Seeds & Milk Chocolate, Millhouse (4x35g)",Millhouse,Μπάρες δημητριακών,0.14 kg,kg,19.286,,mpares-prwteinhs-me-oloklhra-kaboyrdismena-fistikia-hliosporoys-sokolata-galaktos-millhouse-4x35g,https://www.e-fresh.gr/en/mpares-prwteinhs-me-oloklhra-kaboyrdismena-fistikia-hliosporoys-sokolata-galaktos-millhouse-4x35g
 4100138350,"Burger Sauce, Hellmann's (250ml)",Hellmann's,Για κρέας,0.25 kg,kg,7.36,,saltsa-gia-mpergker-hellmanns-250ml,https://www.e-fresh.gr/en/saltsa-gia-mpergker-hellmanns-250ml
 4100138351,"Barbecue Original Sauce, Hellmann's (250ml)",Hellmann's,Για κρέας,0.25 kg,kg,7.4,,saltsa-barbecue-original-hellmanns-250ml,https://www.e-fresh.gr/en/saltsa-barbecue-original-hellmanns-250ml
-4100138371,"Nuts Bars with Honey, Dark Chocolate & Sour Cherry, Jannis (3x30g)",Jannis,Μπάρες δημητριακών,0.09 kg,kg,30.889,,mpares-xhrwn-karpwn-me-meli-mayrh-sokolata-byssino-jannis-3x30g,
+4100138371,"Nuts Bars with Honey, Dark Chocolate & Sour Cherry, Jannis (3x30g)",Jannis,Μπάρες δημητριακών,0.09 kg,kg,34.222,,mpares-xhrwn-karpwn-me-meli-mayrh-sokolata-byssino-jannis-3x30g,https://www.e-fresh.gr/en/mpares-xhrwn-karpwn-me-meli-mayrh-sokolata-byssino-jannis-3x30g
 4100138373,"Wafer with Dark Chocolate & Cocoa Cream, Twin Dark, Serenata (30g)",Serenata,Γκοφρέτες,0.03 kg,kg,19.333,,gkofreta-me-sokolata-ygeias-krema-kakao-twin-dark-serenata-30g,https://www.e-fresh.gr/en/gkofreta-me-sokolata-ygeias-krema-kakao-twin-dark-serenata-30g
 4100138374,"Wafer with Dark Chocolate & Cocoa Cream, Twin Dark, Serenata (3x30g) 3pcs ONLY 0.99€",Serenata,Γκοφρέτες,0.09 kg,kg,17,,gkofreta-me-sokolata-ygeias-krema-kakao-twin-dark-serenata-3x30g-ta-3tem-mono-099,https://www.e-fresh.gr/en/gkofreta-me-sokolata-ygeias-krema-kakao-twin-dark-serenata-3x30g-ta-3tem-mono-099
 4100138377,"Chips 0% Added Salt, Tsakiris (130g)",Tsakiris,Πατατάκια,0.13 kg,kg,13.462,,tsips-me-0-prostheto-alati-tsakiris-130g,https://www.e-fresh.gr/en/tsips-me-0-prostheto-alati-tsakiris-130g
@@ -3061,7 +3064,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100140099,"Pasta with Bolognese Sauce, Snack Pot, Knorr (60g)",Knorr,Διάφορα,0.06 kg,kg,31.5,,zymarika-me-saltsa-mpolonez-snack-pot-knorr-60g,https://www.e-fresh.gr/en/zymarika-me-saltsa-mpolonez-snack-pot-knorr-60g
 4100140100,"Pasta Carbonara, Snack Pot XXL, Knorr (92g)",Knorr,Διάφορα,0.092 kg,kg,25.87,,zymarika-karmponara-snack-pot-xxl-knorr-92g,https://www.e-fresh.gr/en/zymarika-karmponara-snack-pot-xxl-knorr-92g
 4100140102,"Noodles, Chicken Flavor, Snack Pot, Knorr (65g)",Knorr,Άπω Ανατολής,0.065 kg,kg,29.077,,noodles-me-geysh-kotopoyloy-snack-pot-knorr-65g,https://www.e-fresh.gr/en/noodles-me-geysh-kotopoyloy-snack-pot-knorr-65g
-4100140105,"Cheddar Sauce, Hellmann's (250g)",Hellmann's,Για κρέας,0.25 lt,l,11.28,,saltsa-me-tsentar-hellmanns-250g,
+4100140105,"Cheddar Sauce, Hellmann's (250g)",Hellmann's,Για κρέας,0.25 lt,l,7.36,,saltsa-me-tsentar-hellmanns-250g,https://www.e-fresh.gr/en/saltsa-me-tsentar-hellmanns-250g
 4100140108,"Ice-cream, Gold Caramel, Magic (440ml)",Magic,Κύπελα,0.44 lt,l,19.773,,pagwto-gold-caramel-magic-440ml,https://www.e-fresh.gr/en/pagwto-gold-caramel-magic-440ml
 4100140111,"Ice-cream, Soft, Cornetto (4x140ml)",Cornetto,Πολυσυσκευασίες,0.56 kg,kg,15.893,,pagwto-soft-cornetto-4x140ml,https://www.e-fresh.gr/en/pagwto-soft-cornetto-4x140ml
 4100140115,"Zero Cookies Orange with Dark Chocolate, Violanta (170g)",Βιολάντα,Cookies,0.17 kg,kg,8.765,,mpiskota-zero-cookies-portokali-me-kommatia-mayrhs-sokolatas-biolanta-170g,https://www.e-fresh.gr/en/mpiskota-zero-cookies-portokali-me-kommatia-mayrhs-sokolatas-biolanta-170g
@@ -3079,7 +3082,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100140182,Frozen Pizza with one pizza Special + 1 pizza Margarita Presto (810 g),Presto,Οικογενειακές Πίτσες,0.81 kg,kg,7.58,,pitsa-katepsygmenh-me-foyrnaki-1-pitsa-spesial-1-pitsa-margarita-presto-810-g-1,https://www.e-fresh.gr/en/pitsa-katepsygmenh-me-foyrnaki-1-pitsa-spesial-1-pitsa-margarita-presto-810-g-1
 4100140207,"Egg Noodles, Oriental Express (300g)",Oriental Express,Άπω Ανατολής,0.3 kg,kg,8.933,,noyntls-aygwn-oriental-express-300g,https://www.e-fresh.gr/en/noyntls-aygwn-oriental-express-300g
 4100140232,"ESL Milk, 3.5% fat,Love Milk, Mevgal (1 lt)",Μεβγάλ,Πλήρες,1 lt,l,1.74,,gala-ypshlhs-thermikhs-epexergasias-35-lipara-love-milk-mebgal-1-lt,https://www.e-fresh.gr/en/gala-ypshlhs-thermikhs-epexergasias-35-lipara-love-milk-mebgal-1-lt
-4100140233,"ESL Milk, 1.5% fat,Love Milk, Mevgal (1 lt)",Μεβγάλ,Ελαφρύ,1 lt,l,1.74,,gala-ypshlhs-thermikhs-epexergasias-15-lipara-love-milk-mebgal-1-lt,https://www.e-fresh.gr/en/gala-ypshlhs-thermikhs-epexergasias-15-lipara-love-milk-mebgal-1-lt
+4100140233,"ESL Milk, 1.5% fat,Love Milk, Mevgal (1 lt)",Μεβγάλ,Ελαφρύ,1 lt,l,2.09,,gala-ypshlhs-thermikhs-epexergasias-15-lipara-love-milk-mebgal-1-lt,https://www.e-fresh.gr/en/gala-ypshlhs-thermikhs-epexergasias-15-lipara-love-milk-mebgal-1-lt
 4100140245,"Classic Olive Oil, Chryselia (1 lt)",Χρυσελιά,Ελαιόλαδο,1 lt,l,7.36,,elaiolado-klasiko-xryselia-1-lt,https://www.e-fresh.gr/en/elaiolado-klasiko-xryselia-1-lt
 4100140246,"Classic Olive Oil, Chryselia (4 lt)",Χρυσελιά,Ελαιόλαδο,4 lt,l,7.025,,elaiolado-klasiko-xryselia-4-lt,https://www.e-fresh.gr/en/elaiolado-klasiko-xryselia-4-lt
 4100140247,"Extra Virgin Olive Oil, Chryselia (1 lt)",Χρυσελιά,Έξτρα παρθένο ελαιόλαδο,1 lt,l,7.29,,elaiolado-extra-partheno-xryselia-1-lt,https://www.e-fresh.gr/en/elaiolado-extra-partheno-xryselia-1-lt
@@ -3184,15 +3187,15 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100141078,"Milk Chocolate Drink with strawberry flavor, 0% sugar, Marchoc (230 g)",Marchoc,Κακάο & σοκολάτες,0.23 kg,kg,21.609,,rofhma-sokolatas-galaktos-me-geysh-fraoyla-0-zaxarh-marchoc-230-g,
 4100141079,"Chocolate Drink, Marchoc (400g)",Marchoc,Κακάο & σοκολάτες,0.4 kg,kg,12.425,,rofhma-sokolatas-marchoc-400-g,https://www.e-fresh.gr/en/rofhma-sokolatas-marchoc-400-g
 4100141085,"Graviera with 5 peppers, Kalogeraki (240g)",Kalogerakis,Γραβιέρα & Κεφαλοτύρι,0.24 kg,kg,18.958,,grabiera-me-5-piperia-kalogerakh-240g,https://www.e-fresh.gr/en/grabiera-me-5-piperia-kalogerakh-240g
-4100141087,"Espresso capsules, Classico, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.455,,kapsoyles-espresso-classico-segafredo-10-tem-1,https://www.e-fresh.gr/en/kapsoyles-espresso-classico-segafredo-10-tem-1
-4100141088,"Espresso capsules, 100% Arabica, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.469,,kapsoyles-espresso-100-arabica-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-100-arabica-segafredo-10-tem
-4100141090,"Espresso capsules, Ristretto, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.454,,kapsoyles-espresso-ristretto-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-ristretto-segafredo-10-tem
+4100141087,"Espresso capsules, Classico, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.341,,kapsoyles-espresso-classico-segafredo-10-tem-1,https://www.e-fresh.gr/en/kapsoyles-espresso-classico-segafredo-10-tem-1
+4100141088,"Espresso capsules, 100% Arabica, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.352,,kapsoyles-espresso-100-arabica-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-100-arabica-segafredo-10-tem
+4100141090,"Espresso capsules, Ristretto, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.341,,kapsoyles-espresso-ristretto-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-ristretto-segafredo-10-tem
 4100141091,"Espresso capsules, Decaffeinato, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.454,,kapsoyles-espresso-decaffeinato-segafredo-10-tem,
-4100141092,"Espresso capsules, Intenso, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.454,,kapsoyles-espresso-intenso-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-intenso-segafredo-10-tem
-4100141093,"Espresso capsules, Brasile, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.469,,kapsoyles-espresso-brasile-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-brasile-segafredo-10-tem
-4100141094,"Espresso capsules, Peru, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.469,,kapsoyles-espresso-peru-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-peru-segafredo-10-tem
-4100141098,"Espresso coffee, grounded, Casa, Segafredo (250 g)",Segafredo,Espresso Αλεσμένος,0.25 kg,kg,27.56,,kafes-espresso-alesmenos-casa-segafredo-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-casa-segafredo-250-g
-4100141099,"Espresso coffee, grounded, Selezione Arabica, Segafredo (250 g)",Segafredo,Espresso Αλεσμένος,0.25 kg,kg,28.76,,kafes-espresso-alesmenos-selezione-arabica-segafredo-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-selezione-arabica-segafredo-250-g
+4100141092,"Espresso capsules, Intenso, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.341,,kapsoyles-espresso-intenso-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-intenso-segafredo-10-tem
+4100141093,"Espresso capsules, Brasile, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.352,,kapsoyles-espresso-brasile-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-brasile-segafredo-10-tem
+4100141094,"Espresso capsules, Peru, Segafredo (10 caps)",Segafredo,Κάψουλες,10 pcs,piece,0.352,,kapsoyles-espresso-peru-segafredo-10-tem,https://www.e-fresh.gr/en/kapsoyles-espresso-peru-segafredo-10-tem
+4100141098,"Espresso coffee, grounded, Casa, Segafredo (250 g)",Segafredo,Espresso Αλεσμένος,0.25 kg,kg,22.04,,kafes-espresso-alesmenos-casa-segafredo-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-casa-segafredo-250-g
+4100141099,"Espresso coffee, grounded, Selezione Arabica, Segafredo (250 g)",Segafredo,Espresso Αλεσμένος,0.25 kg,kg,23,,kafes-espresso-alesmenos-selezione-arabica-segafredo-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-selezione-arabica-segafredo-250-g
 4100141107,Mini Rice Cakes Barbeque Agrino (50g),Agrino,Γκοφρέτες Ρυζιού,0.05 kg,kg,20.6,,ryzogkofretes-mini-barbeque-agrino-50g,https://www.e-fresh.gr/en/ryzogkofretes-mini-barbeque-agrino-50g
 4100141108,Mini Rice Cakes Pizza Agrino (50g),Agrino,Γκοφρέτες Ρυζιού,0.05 kg,kg,20.8,,ryzogkofretes-mini-me-geysh-pizza-agrino-50g,https://www.e-fresh.gr/en/ryzogkofretes-mini-me-geysh-pizza-agrino-50g
 4100141109,Mini Rice Cakes with Oregano Agrino (50g),Agrino,Γκοφρέτες Ρυζιού,0.05 kg,kg,20.8,,ryzogkofretes-mini-me-riganh-agrino-50g,https://www.e-fresh.gr/en/ryzogkofretes-mini-me-riganh-agrino-50g
@@ -3234,7 +3237,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100141277,"Espresso coffe, grounded, Aroma, DImello (250 g)",Dimello,Espresso Αλεσμένος,0.25 kg,kg,37.64,,kafes-espresso-alesmenos-aroma-dimello-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-aroma-dimello-250-g
 4100141279,"Espresso coffee, grounded, Gusto, DImello (250 g)",Dimello,Espresso Αλεσμένος,0.25 kg,kg,31.6,,kafes-espresso-alesmenos-gusto-dimello-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-gusto-dimello-250-g
 4100141280,"Espresso coffee, grounded, Decaf, DImello (250 g)",Dimello,Espresso Αλεσμένος,0.25 kg,kg,41.8,,kafes-espresso-alesmenos-decaf-dimello-250-g,https://www.e-fresh.gr/en/kafes-espresso-alesmenos-decaf-dimello-250-g
-4100141281,"Espresso beans, Forza, Dimello (250 g)",Dimello,Espresso Σε κόκκους,0.25 kg,kg,31.96,,kafes-espresso-se-kokkoys-forza-dimello-250-g,
+4100141281,"Espresso beans, Forza, Dimello (250 g)",Dimello,Espresso Σε κόκκους,0.25 kg,kg,31.96,,kafes-espresso-se-kokkoys-forza-dimello-250-g,https://www.e-fresh.gr/en/kafes-espresso-se-kokkoys-forza-dimello-250-g
 4100141282,"Espresso beans, Aroma, Dimello (250 g)",Dimello,Espresso Σε κόκκους,0.25 kg,kg,39.4,,kafes-espresso-se-kokkoys-aroma-dimello-250-g,https://www.e-fresh.gr/en/kafes-espresso-se-kokkoys-aroma-dimello-250-g
 4100141293,Okra Frozen Barba Stathis (750g),Μπάρμπα Στάθης,Μπάμιες,0.75 kg,kg,10.48,,mpamies-katepsygmenes-mparmpa-stathhs-750g,https://www.e-fresh.gr/en/mpamies-katepsygmenes-mparmpa-stathhs-750g
 4100141308,"Greek coffee, decaf, Papagalos Loumidis (143 g)",Λουμίδης Παπαγάλος,Ελληνικός,0.143 kg,kg,28.811,,kafes-ellhnikos-xwris-kafeinh-loymidhs-papagalos-143-g,https://www.e-fresh.gr/en/kafes-ellhnikos-xwris-kafeinh-loymidhs-papagalos-143-g
@@ -3482,12 +3485,12 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100142540,"Barley Round Rusks, To Manna (600 g)",Το Μάννα,Παξιμάδια,0.6 kg,kg,6.133,,kritharokoyloyra-kommenh-to-manna-600-g-1,https://www.e-fresh.gr/en/kritharokoyloyra-kommenh-to-manna-600-g-1
 4100142542,"Spinach with Rice, Frozen, Alterra (1 kg)",Alterra,Αρακάς,1 kg,kg,4.29,,spanakoryzo-katepsygmeno-alterra-1-kg,https://www.e-fresh.gr/en/spanakoryzo-katepsygmeno-alterra-1-kg
 4100142543,Smoothies Dream Cream Alterra (300 g),Alterra,Κατεψυγμένα,0.3 kg,kg,12.733,,smoothies-dream-cream-alterra-300-g,https://www.e-fresh.gr/en/smoothies-dream-cream-alterra-300-g
-4100142555,"Mozzarella Cheese, grated (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,12.5,,tyri-mozzarella-trimmenh-180g,
-4100142556,"Mozzarella Cheese,sliced (10slices) (180 g)",Τυποποιητική,Σε Φέτες,0.18 kg,kg,12.5,,tyri-mozzarella-se-fetes-10-fetes-180g,
-4100142557,"Mix 4 Cheese, grated (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,15.444,,tyri-trimmeno-mix-4-tyria-180g,
-4100142558,"Gouda Cheese, grated (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,13,,tyri-trimmeno-gouda-180-g,
+4100142555,"Mozzarella Cheese, grated (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,12.5,,tyri-mozzarella-trimmenh-180g,https://www.e-fresh.gr/en/tyri-mozzarella-trimmenh-180g
+4100142556,"Mozzarella Cheese,sliced (10slices) (180 g)",Τυποποιητική,Σε Φέτες,0.18 kg,kg,12.5,,tyri-mozzarella-se-fetes-10-fetes-180g,https://www.e-fresh.gr/en/tyri-mozzarella-se-fetes-10-fetes-180g
+4100142557,"Mix 4 Cheese, grated (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,15.444,,tyri-trimmeno-mix-4-tyria-180g,https://www.e-fresh.gr/en/tyri-trimmeno-mix-4-tyria-180g
+4100142558,"Gouda Cheese, grated (180 g)",Τυποποιητική,Τριμμένα,0.18 kg,kg,13,,tyri-trimmeno-gouda-180-g,https://www.e-fresh.gr/en/tyri-trimmeno-gouda-180-g
 4100142562,"Emmental Cheese, sliced (10 slices) (180 g)",Τυποποιητική,Σε Φέτες,0.18 kg,kg,13,,tyri-emmental-se-fetes-10-fetes-180g,https://www.e-fresh.gr/en/tyri-emmental-se-fetes-10-fetes-180g
-4100142563,"Cheddar Cheese, Grated (160 g)",Τυποποιητική,Mozzarella,0.16 kg,kg,14.688,,tyri-cheddar-trimmeno-160g,
+4100142563,"Cheddar Cheese, Grated (160 g)",Τυποποιητική,Mozzarella,0.16 kg,kg,14.688,,tyri-cheddar-trimmeno-160g,https://www.e-fresh.gr/en/tyri-cheddar-trimmeno-160g
 4100142579,Plant Based Meatballs Frozen Esti (225g),Υφαντής,Κατεψυγμένα Υποκατάστατα Κρέατος,0.25 kg,kg,21,,plant-based-meatballs-katepsygmena-esti-225g,https://www.e-fresh.gr/en/plant-based-meatballs-katepsygmena-esti-225g
 4100142584,Chocolate Bar Protein Caramel ION (50 g),ION,Μπάρες δημητριακών,0.05 kg,kg,28.0,,mpara-sokolatas-protein-caramel-ion-50-g,https://www.e-fresh.gr/en/mpara-sokolatas-protein-caramel-ion-50-g
 4100142590,Crumpled Triangles with PDO cheese from Grevena and PDO feta. Alfa Pastry (700 gr.),Alfa,Mini Πιτάκια,0.7 kg,kg,8.543,,tsalakwta-trigwnaria-me-tyri-pop-anebato-grebenwn-kai-feta-pop-alfa-pastry-700g,https://www.e-fresh.gr/en/tsalakwta-trigwnaria-me-tyri-pop-anebato-grebenwn-kai-feta-pop-alfa-pastry-700g
@@ -3507,7 +3510,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100142701,"Margarine with Olive Oil, Becel Pro-activ (225 g)",Becel Pro-activ,Μαργαρίνη,0.225 kg,kg,18,,margarinh-me-elaiolado-becel-pro-activ-225g,https://www.e-fresh.gr/en/margarinh-me-elaiolado-becel-pro-activ-225g
 4100142705,"Cereal bars Special K Red Berry Kellogg's (6x21,5g)",Special K,Μπάρες δημητριακών,0.129 kg,kg,22.791,,mpares-dhmhtriakwn-special-k-red-berry-kelloggs-6x215g,https://www.e-fresh.gr/en/mpares-dhmhtriakwn-special-k-red-berry-kelloggs-6x215g
 4100142708,"Puff pastry, Spitiki Zymi (700 g)",Σπιτική Ζύμη,Σφολιάτα,0.7 kg,kg,5.914,,fyllo-sfoliatas-spitikh-zymh-700-g-1,https://www.e-fresh.gr/en/fyllo-sfoliatas-spitikh-zymh-700-g-1
-4100142741,"Dessert yoghurt Cookies & Cream with Brownies, Harmony Gourmet, Mevgal (160g)",Harmony,Με Γεύσεις,0.16 kg,kg,10.5,,epidorpio-straggistoy-giaoyrtioy-cookies-cream-me-brownies-harmony-gourmet-mebgal-160g,https://www.e-fresh.gr/en/epidorpio-straggistoy-giaoyrtioy-cookies-cream-me-brownies-harmony-gourmet-mebgal-160g
+4100142741,"Dessert yoghurt Cookies & Cream with Brownies, Harmony Gourmet, Mevgal (160g)",Harmony,Με Γεύσεις,0.16 kg,kg,11.625,,epidorpio-straggistoy-giaoyrtioy-cookies-cream-me-brownies-harmony-gourmet-mebgal-160g,https://www.e-fresh.gr/en/epidorpio-straggistoy-giaoyrtioy-cookies-cream-me-brownies-harmony-gourmet-mebgal-160g
 4100142743,"Vanilla Cocoa Croissant, Molto Double (98 g)",Molto,Κρουασάν,0.98 kg,kg,1.622,,kroyasan-kakao-banilia-molto-double-98g,https://www.e-fresh.gr/en/kroyasan-kakao-banilia-molto-double-98g
 4100142759,"Stevia sweetener in Jar, powder, Canderel (75 g)",Canderel,Υποκατάστατο ζάχαρης,0.075 kg,kg,59.467,,glykantiko-apo-fyto-stevia-se-skonh-canderel-75-g,https://www.e-fresh.gr/en/glykantiko-apo-fyto-stevia-se-skonh-canderel-75-g
 4100142760,Chicken Burger Olive Chicken with Oats Angelakis (500 g) -15%,Αγγελάκης,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.5 kg,kg,16.98,,mpifteki-kotopoylo-elaiopoylaki-me-brwmh-aggelakhs-500-g-15,https://www.e-fresh.gr/en/mpifteki-kotopoylo-elaiopoylaki-me-brwmh-aggelakhs-500-g-15
@@ -3793,7 +3796,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100144082,"Organic Greek Avocado, (almost ripe) (min. weight 500 g)",Bio Plus,"Ανανάς, Αβοκάντο, Εξωτικά φρούτα",0.5 kg,kg,7.9,,abokanto-biologika-sxedon-wrima-ellhnika-elaxisto-baros-500g,
 4100144083,"Organic Greek Avocado, (almost ripe) (min. weight 400 g)",Bio Plus,"Ανανάς, Αβοκάντο, Εξωτικά φρούτα",0.4 kg,kg,7.9,,abokanto-biologika-sxedon-wrima-ellhnika-elaxisto-baros-400g,https://www.e-fresh.gr/en/abokanto-biologika-sxedon-wrima-ellhnika-elaxisto-baros-400g
 4100144089,Margarine Fast Soft (220g),Fast,Μαργαρίνη,0.22 kg,kg,7.045,,margarinh-fast-soft-225g,https://www.e-fresh.gr/en/margarinh-fast-soft-225g
-4100144090,"Margarine, Fast, Soft Light (220 g)",Fast,Μαργαρίνη,0.2 kg,kg,6.55,,margarinh-fast-soft-light-220-g,https://www.e-fresh.gr/en/margarinh-fast-soft-light-220-g
+4100144090,"Margarine, Fast, Soft Light (220 g)",Fast,Μαργαρίνη,0.2 kg,kg,8.2,,margarinh-fast-soft-light-220-g,https://www.e-fresh.gr/en/margarinh-fast-soft-light-220-g
 4100144091,"Margarine, Fast Soft (850 g)",Fast,Μαργαρίνη,0.85 kg,kg,5.8,,margarinh-fast-soft-850-g,https://www.e-fresh.gr/en/margarinh-fast-soft-850-g
 4100144093,"Organic Greek Avocado, (ripe) (min. weight 600 g)",Bio Plus,"Ανανάς, Αβοκάντο, Εξωτικά φρούτα",0.6 kg,kg,7.9,,abokanto-biologika-malaka-ellhnika-elaxisto-baros-600g-2,
 4100144097,"Fresh Pasta, Gnocchi, Rana (400g)",Rana,"Νιόκι, αχιβάδες κ.α.",0.4 kg,kg,6.725,,freska-zymarika-nioki-patatas-rana-400g,https://www.e-fresh.gr/en/freska-zymarika-nioki-patatas-rana-400g
@@ -3848,7 +3851,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100144349,Oat bites with almond and Greek black currant (70g),Lov,Μπάρες δημητριακών,0.07 kg,kg,20.571,,mpoykitses-brwmhs-me-amygdalo-kai-ellhnikh-mayrh-stafida-lov-70g,https://www.e-fresh.gr/en/mpoykitses-brwmhs-me-amygdalo-kai-ellhnikh-mayrh-stafida-lov-70g
 4100144350,Oat bites with almond banana and chocolate (70g),Lov,Μπάρες δημητριακών,0.07 kg,kg,23.714,,mpoykitses-brwmhs-me-mpanana-sokolata-kai-amygdala-lov-70g,https://www.e-fresh.gr/en/mpoykitses-brwmhs-me-mpanana-sokolata-kai-amygdala-lov-70g
 4100144440,Organic Greek Tomatoes (min. weight 1.25Κg),Bio Plus,"Αγγούρια, Τομάτες",1.25 kg,kg,3.6,,tomates-biologikes-ellhnikes-elaxisto-baros-125kg-5,https://www.e-fresh.gr/en/tomates-biologikes-ellhnikes-elaxisto-baros-125kg-5
-4100144443,Organic Imported carrots (min. weight 600g),Bio Plus,"Καρότα, Τζίντζερ, Ραπανάκια",0.6 kg,kg,2.1,,karota-biologika-ellhnika-elaxisto-baros-600g-3,
+4100144443,Organic Imported carrots (min. weight 600g),Bio Plus,"Καρότα, Τζίντζερ, Ραπανάκια",0.6 kg,kg,2.1,,karota-biologika-ellhnika-elaxisto-baros-600g-3,https://www.e-fresh.gr/en/karota-biologika-ellhnika-elaxisto-baros-600g-3
 4100144444,Organic Imported carrots (min. weight 650g),Bio Plus,"Καρότα, Τζίντζερ, Ραπανάκια",0.65 kg,kg,2.108,,karota-biologika-ellhnika-elaxisto-baros-650g-3,https://www.e-fresh.gr/en/karota-biologika-ellhnika-elaxisto-baros-650g-3
 4100144451,Organic Greek Dry Onions (min. weight 1.5kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.5 kg,kg,2.6,,kremmydia-xera-biologika-ellhnika-elaxisto-baros-15kg-2,
 4100144452,Organic Greek Dry Onions (min. weight 1.55kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.55 kg,kg,2.4,,kremmydia-xera-biologika-ellhnika-elaxisto-baros-155kg-1,https://www.e-fresh.gr/en/kremmydia-xera-biologika-ellhnika-elaxisto-baros-155kg-1
@@ -3929,7 +3932,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100144651,"Bran Crackers with carob, Tsanos (107g)",Tsanos,Κράκερς,0.107 kg,kg,23.178,,krakers-bran-me-xaroypi-tsanos-107g,https://www.e-fresh.gr/en/krakers-bran-me-xaroypi-tsanos-107g
 4100144653,"Bran Crackers classic, Tsanos (107g)",Tsanos,Κράκερς,0.107 kg,kg,23.178,,crackers-bran-klasika-tsanos-107g,https://www.e-fresh.gr/en/crackers-bran-klasika-tsanos-107g
 4100144654,"Bran Crackers with oat, Tsanos (107g)",Tsanos,Κράκερς,0.107 kg,kg,23.178,,crackers-bran-me-brwmh-tsanos-107g,https://www.e-fresh.gr/en/crackers-bran-me-brwmh-tsanos-107g
-4100144656,"Kiwis, Tsechelidis, Organic Greek (min. weight 750g)",Bio Plus,Ακτινίδια,0.75 kg,kg,7.4,,aktinidia-biologika-ellhnika-elaxisto-baros-750g-3,
+4100144656,"Kiwis, Tsechelidis, Organic Greek (min. weight 750g)",Bio Plus,Ακτινίδια,0.75 kg,kg,7.4,,aktinidia-biologika-ellhnika-elaxisto-baros-750g-3,https://www.e-fresh.gr/en/aktinidia-biologika-ellhnika-elaxisto-baros-750g-3
 4100144657,"Kiwis, Tsechelidis, Organic Greek (min. weight 850g)",Bio Plus,Ακτινίδια,0.85 kg,kg,7.4,,aktinidia-biologika-ellhnika-elaxisto-baros-800g-4,
 4100144660,"Kiwis, Tsechelidis, Organic Greek (min. weight 650g)",Bio Plus,Ακτινίδια,0.65 kg,kg,7.4,,aktinidia-biologika-ellhnika-elaxisto-baros-650g-3,https://www.e-fresh.gr/en/aktinidia-biologika-ellhnika-elaxisto-baros-650g-3
 4100144661,Organic Imported carrots (min. weight 950g),Bio Plus,"Καρότα, Τζίντζερ, Ραπανάκια",0.95 kg,kg,2.095,,karota-biologika-ellhnika-elaxisto-baros-950g-3,https://www.e-fresh.gr/en/karota-biologika-ellhnika-elaxisto-baros-950g-3
@@ -3957,7 +3960,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100144729,"Organic Greek Eggplants, Flask-type, (min. weight 600g)",Bio Plus,"Πιπεριές, Μελιτζάνες, Κολοκυθάκια",0.6 kg,kg,3.7,,melitzanes-typoy-flaska-biologikes-ellhnikes-elaxisto-baros-600g,
 4100144731,"Organic Greek Eggplants, Flask-type, (min. weight 550g)",Bio Plus,"Πιπεριές, Μελιτζάνες, Κολοκυθάκια",0.55 kg,kg,3.709,,melitzanes-typoy-flaska-biologikes-ellhnikes-elaxisto-baros-550g,
 4100144737,"Lemons, Organic, Greek (min. weight 1Kg)",Bio Plus,Λεμόνια & Λάιμ,1 kg,kg,2.9,,lemonia-biologika-ellhnika-elaxisto-baros-1000g,https://www.e-fresh.gr/en/lemonia-biologika-ellhnika-elaxisto-baros-1000g
-4100144738,"Lemons, Organic, Greek (min. weight 1.05kg)",Bio Plus,Λεμόνια & Λάιμ,1.05 kg,kg,2.895,,lemonia-biologika-ellhnika-elaxisto-baros-105kg-1,
+4100144738,"Lemons, Organic, Greek (min. weight 1.05kg)",Bio Plus,Λεμόνια & Λάιμ,1.05 kg,kg,2.895,,lemonia-biologika-ellhnika-elaxisto-baros-105kg-1,https://www.e-fresh.gr/en/lemonia-biologika-ellhnika-elaxisto-baros-105kg-1
 4100144748,"Lollipop, mini Chupa Chups (30x6g)",Chupa Chups,Γλειφιτζούρια,0.18 kg,kg,16.056,,gleifitzoyria-mini-chupa-chups-30x6g,https://www.e-fresh.gr/en/gleifitzoyria-mini-chupa-chups-30x6g
 4100144755,Marks & Spencer Minestrone Soup (400g),Marks & Spencer,Σούπες,0.4 kg,kg,6.725,,soypa-minestrone-marks-spencer-400g,https://www.e-fresh.gr/en/soypa-minestrone-marks-spencer-400g
 4100144756,"Lollipops,Party Mix Chupa Chups (400 g)",Chupa Chups,Γλειφιτζούρια,0.4 kg,kg,12.475,,gleifitzoyria-party-mix-chupa-chups-400g,https://www.e-fresh.gr/en/gleifitzoyria-party-mix-chupa-chups-400g
@@ -4020,7 +4023,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100144927,"Organic Greek Starking Apples, (min. weight 1.15kg)",Bio Plus,Μήλα,1.15 kg,kg,5,,mhla-starkin-biologika-ellhnika-elaxisto-baros-115kg-1,https://www.e-fresh.gr/en/mhla-starkin-biologika-ellhnika-elaxisto-baros-115kg-1
 4100144928,"Chocolate biscuits, Soft Kings (160g)",Soft Kings,Cookies,0.18 kg,kg,12.056,,mpiskota-sokolatas-soft-kings-160g,https://www.e-fresh.gr/en/mpiskota-sokolatas-soft-kings-160g
 4100144929,"Triple chocolate biscuits, Soft Kings (160g)",Soft Kings,Cookies,0.16 kg,kg,13.562,,mpiskota-triplh-sokolata-soft-kings-160g,https://www.e-fresh.gr/en/mpiskota-triplh-sokolata-soft-kings-160g
-4100144930,Organic Greek Santa Maria Pears (minimum weight 800g),Bio Plus,Βιολογικά,0.8 kg,kg,4,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-800g,
+4100144930,Organic Greek Santa Maria Pears (minimum weight 800g),Bio Plus,Βιολογικά,0.8 kg,kg,4,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-800g,https://www.e-fresh.gr/en/axladia-santa-maria-ellhnika-biologika-elaxisto-baros-800g
 4100144931,Organic Greek Santa Maria Pears (minimum weight 900g),Bio Plus,Βιολογικά,0.9 kg,kg,4,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-900g,https://www.e-fresh.gr/en/axladia-santa-maria-ellhnika-biologika-elaxisto-baros-900g
 4100144932,"Droserι salad, Barba Stathis (400g)",Μπάρμπα Στάθης,Έτοιμες Σαλάτες,0.4 kg,kg,6.825,,salata-droserh-mparmpa-stathhs-400-g,https://www.e-fresh.gr/en/salata-droserh-mparmpa-stathhs-400-g
 4100144933,Protein bar strawberry Nutri Valley (80g),Nutri Valley,Μπάρες δημητριακών,0.08 kg,kg,20.125,,mpares-prwteinhs-fraoyla-nutri-valley-80g,https://www.e-fresh.gr/en/mpares-prwteinhs-fraoyla-nutri-valley-80g
@@ -4035,7 +4038,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100144943,"Organic Greek Starking Apples, (min. weight 1kg)",Bio Plus,Μήλα,1 kg,kg,5,,mhla-starkin-biologika-ellhnika-elaxisto-baros-1kg-1,https://www.e-fresh.gr/en/mhla-starkin-biologika-ellhnika-elaxisto-baros-1kg-1
 4100144944,"Organic Greek Starking Apples, (min. weight 1.2kg)",Bio Plus,Μήλα,1.2 kg,kg,5,,mhla-starkin-biologika-ellhnika-elaxisto-baros-12kg-1,https://www.e-fresh.gr/en/mhla-starkin-biologika-ellhnika-elaxisto-baros-12kg-1
 4100144945,Organic Greek Santa Maria Pears (minimum weight 950g),Bio Plus,Βιολογικά,0.95 kg,kg,4,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-950g,https://www.e-fresh.gr/en/axladia-santa-maria-ellhnika-biologika-elaxisto-baros-950g
-4100144946,Organic Greek Santa Maria Pears (minimum weight 750g),Bio Plus,Βιολογικά,0.75 kg,kg,5.093,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-750g,
+4100144946,Organic Greek Santa Maria Pears (minimum weight 750g),Bio Plus,Βιολογικά,0.75 kg,kg,4,,axladia-santa-maria-ellhnika-biologika-elaxisto-baros-750g,https://www.e-fresh.gr/en/axladia-santa-maria-ellhnika-biologika-elaxisto-baros-750g
 4100144948,Pasta Dinosaur Helios (500g),Ήλιος,Παιδικά,0.5 kg,kg,3.1,,zymarika-deinosayrakia-hlios-500g,https://www.e-fresh.gr/en/zymarika-deinosayrakia-hlios-500g
 4100144949,Pasta Spaghettini Gold Helios (500g),Ήλιος,Σπαγγέτι & άλλα Μακαρόνια,0.5 kg,kg,2.56,,zymarika-xrysh-spaggetinh-500g,https://www.e-fresh.gr/en/zymarika-xrysh-spaggetinh-500g
 4100144950,Pasta Gold Manestra Helios (500g),Ήλιος,Παιδικά,0.5 kg,kg,2.98,,zymarika-xrysh-manestra-hlios-500g,https://www.e-fresh.gr/en/zymarika-xrysh-manestra-hlios-500g
@@ -4194,7 +4197,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100145639,"Wholegrain Breadsticks, Tsanos (120g)",Tsanos,Κριτσίνια,0.12 kg,kg,16.917,,kritsinia-me-aleyri-olikhs-aleshs-tsanos-120g,https://www.e-fresh.gr/en/kritsinia-me-aleyri-olikhs-aleshs-tsanos-120g
 4100145642,"Coco Pops Cereals, Kellogg's (480g)",Kellogg's,Παιδικά,0.48 kg,kg,12.396,,dhmhtriaka-coco-pops-kelloggs-480g,https://www.e-fresh.gr/en/dhmhtriaka-coco-pops-kelloggs-480g
 4100145654,Fresh Eggs Medium 6pcs American Farming School,Αμερικάνικη Γεωργική Σχολή,Φρέσκα,6 pcs,piece,0.577,,ayga-freska-medium-6tem-amerikanikh-gewrgikh-sxolh,https://www.e-fresh.gr/en/ayga-freska-medium-6tem-amerikanikh-gewrgikh-sxolh
-4100145667,Wheat croutons Elite (75 g),Elite,Κρουτόν,0.075 kg,kg,13.2,,kroyton-starenia-elite-75-g,
+4100145667,Wheat croutons Elite (75 g),Elite,Κρουτόν,0.075 kg,kg,13.2,,kroyton-starenia-elite-75-g,https://www.e-fresh.gr/en/kroyton-starenia-elite-75-g
 4100145668,Elite Whole Mill Croutons (75 g),Elite,Κρουτόν,0.075 kg,kg,13.2,,kroyton-olikhs-aleshs-elite-75-g,https://www.e-fresh.gr/en/kroyton-olikhs-aleshs-elite-75-g
 4100145669,Croutons with herbs Elite (75 g),Elite,Κρουτόν,0.075 kg,kg,13.2,,kroyton-me-myrwdika-elite-75-g,https://www.e-fresh.gr/en/kroyton-me-myrwdika-elite-75-g
 4100145670,Mediterranean breadsticks with sesame Elite (125 g),Elite,Κριτσίνια,0.125 kg,kg,14,,kritsinia-mesogeiaka-me-soysami-elite-125-g,https://www.e-fresh.gr/en/kritsinia-mesogeiaka-me-soysami-elite-125-g
@@ -4254,8 +4257,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100145873,"Broccoli, Organic, Greek (min. weight 450g)",Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.45 kg,kg,7.911,,mprokolo-biologiko-ellhniko-elaxisto-baros-450g-4,https://www.e-fresh.gr/en/mprokolo-biologiko-ellhniko-elaxisto-baros-450g-4
 4100145874,"Broccoli, Organic, Greek (min. weight 500g)",Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.5 kg,kg,7.92,,mprokolo-biologiko-ellhniko-elaxisto-baros-500g-4,
 4100145875,"Broccoli, Organic, Greek (min. weight 400g)",Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.4 kg,kg,7.9,,mprokolo-biologiko-ellhniko-elaxisto-baros-400g-4,https://www.e-fresh.gr/en/mprokolo-biologiko-ellhniko-elaxisto-baros-400g-4
-4100145876,Dimello Ground Hazelnut Filter Coffee (250 g),Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,34.2,,,
-4100145877,Ground Filter Coffee with Caramel flavor Dimello (250 g),Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,34.2,,alesmenos-kafes-filtroy-me-arwma-karamela-dimello-250-g,
+4100145876,Dimello Ground Hazelnut Filter Coffee (250 g),Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,34.2,,alesmenos-kafes-filtroy-me-arwma-foyntoyki-dimello-250-g,https://www.e-fresh.gr/en/alesmenos-kafes-filtroy-me-arwma-foyntoyki-dimello-250-g
+4100145877,Ground Filter Coffee with Caramel flavor Dimello (250 g),Dimello,Κλασσικός Φίλτρου Καφές,0.25 kg,kg,34.2,,alesmenos-kafes-filtroy-me-arwma-karamela-dimello-250-g,https://www.e-fresh.gr/en/alesmenos-kafes-filtroy-me-arwma-karamela-dimello-250-g
 4100145884,Wheat Tortilla Pie Alibinisi (370g),Alimpinisis,Τορτίγες & Τάκος,0.37 kg,kg,5.378,,pita-tortigia-sitoy-alimpinishs-370g,https://www.e-fresh.gr/en/pita-tortigia-sitoy-alimpinishs-370g
 4100145885,Wholemeal Tortilla Pie Alibinis (370g),Alimpinisis,Τορτίγες & Τάκος,0.37 kg,kg,6.081,,pita-tortigia-olikhs-aleshs-alimpinishs-370g,https://www.e-fresh.gr/en/pita-tortigia-olikhs-aleshs-alimpinishs-370g
 4100145889,"Broccoli, Organic, Greek (min. weight 350g)",Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.35 kg,kg,7.914,,mprokolo-biologiko-ellhniko-elaxisto-baros-350g-4,https://www.e-fresh.gr/en/mprokolo-biologiko-ellhniko-elaxisto-baros-350g-4
@@ -4319,7 +4322,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100146122,"Barley Dried Rusks with Olive Oil, To Manna (150g)",Το Μάννα,Παξιμάδια,0.15 kg,kg,11.6,,paximadi-krithino-me-elaiolado-to-manna-150g,https://www.e-fresh.gr/en/paximadi-krithino-me-elaiolado-to-manna-150g
 4100146126,"Pastelli with sesame, honey, carob & ginger Jannis (40g)",Jannis,Παστέλια,0.04 kg,kg,23.25,,pasteli-me-soysami-meli-xaroypi-tzinter-jannis-40g,https://www.e-fresh.gr/en/pasteli-me-soysami-meli-xaroypi-tzinter-jannis-40g
 4100146127,Sesame bar 0% sugar Jannis (40g),Jannis,Παστέλια,0.04 kg,kg,22.75,,mpara-me-soysami-0-zaxarh-jannis-40g,https://www.e-fresh.gr/en/mpara-me-soysami-0-zaxarh-jannis-40g
-4100146128,Mandolato with almonds Jannis (50g),Jannis,Παστέλια,0.05 kg,kg,20.8,,mantolato-me-amygdala-jannis-50g,
+4100146128,Mandolato with almonds Jannis (50g),Jannis,Παστέλια,0.05 kg,kg,20.8,,mantolato-me-amygdala-jannis-50g,https://www.e-fresh.gr/en/mantolato-me-amygdala-jannis-50g
 4100146134,Smooth Caramel Espresso Capsules Starbucks By Nespresso (10 caps),Starbucks,Κάψουλες,10 pcs,piece,0.498,,kafes-espresso-smooth-caramel-starbucks-by-nespresso-10-kapsoyles,https://www.e-fresh.gr/en/kafes-espresso-smooth-caramel-starbucks-by-nespresso-10-kapsoyles
 4100146135,Creamy Vanilla Espresso Capsules Starbucks By Nespresso (10 caps),Starbucks,Κάψουλες,10 pcs,piece,0.498,,kafes-espresso-creamy-vanilla-starbucks-by-nespresso-10-kapsoyles,https://www.e-fresh.gr/en/kafes-espresso-creamy-vanilla-starbucks-by-nespresso-10-kapsoyles
 4100146138,Organic Greek Tomatoes (min. weight 1.65Κg),Bio Plus,"Αγγούρια, Τομάτες",1.65 kg,kg,3.6,,tomates-biologikes-ellhnikes-elaxisto-baros-165kg-2,
@@ -4403,7 +4406,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100146307,"20 lemongrass, ginger and lemon teabags Marks & Spencer (40g)",Marks & Spencer,Τσάι,0.04 kg,kg,74.75,,20-fakelakia-tsagioy-me-lemonoxorto-tzintzer-kai-lemoni-marks-spencer-40g,
 4100146310,Finn Crisp multi-seed toasts (175 g.),Finn Crisp,Φρυγανιές,0.175 kg,kg,20.571,,fryganies-polyspores-finn-crisp-175g,https://www.e-fresh.gr/en/fryganies-polyspores-finn-crisp-175g
 4100146311,Κριτσίνια Τorinesi Grissin bon (125g),Τorinesi,Κριτσίνια,0.125 kg,kg,17.2,,kritsinia-torinesi-grissin-bon-125g,https://www.e-fresh.gr/en/kritsinia-torinesi-grissin-bon-125g
-4100146320,"White Cabbage, Organic, Greek (min. weight 750g)",Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.75 kg,kg,3.707,,laxano-aspro-biologiko-ellhniko-elaxisto-baros-750g-1,
+4100146320,"White Cabbage, Organic, Greek (min. weight 750g)",Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.75 kg,kg,3.707,,laxano-aspro-biologiko-ellhniko-elaxisto-baros-750g-1,https://www.e-fresh.gr/en/laxano-aspro-biologiko-ellhniko-elaxisto-baros-750g-1
 4100146321,Christmas brioche (Tsoureki) Stergiou (450 g),Stergiou Family,Τσουρέκια,0.45 kg,kg,7.711,,tsoyreki-xristoygenniatiko-me-pralina-foyntoykioy-stergioy-450g,https://www.e-fresh.gr/en/tsoyreki-xristoygenniatiko-me-pralina-foyntoykioy-stergioy-450g
 4100146322,"Christmas brioche with Masticha, Stergiou Family (380g)",Stergiou Family,Τσουρέκια,0.38 kg,kg,6.868,,tsoyreki-xristoygenniatiko-me-mastixa-xioy-oikogeneia-stergioy-380g,https://www.e-fresh.gr/en/tsoyreki-xristoygenniatiko-me-mastixa-xioy-oikogeneia-stergioy-380g
 4100146326,20 peppermint teabags Marks & Spencer (40g),Marks & Spencer,Τσάι,0.04 kg,kg,74.75,,,
@@ -4439,7 +4442,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100146423,Roasted and Salted Pellito Cashews (120g),Pellito,Κάσιους,0.12 kg,kg,25.25,,kasioys-pshmena-kai-alatismena-pellito-120g,https://www.e-fresh.gr/en/kasioys-pshmena-kai-alatismena-pellito-120g
 4100146424,Pellito roasted and salted almonds (100g),Pellito,Αμύγδαλα,0.1 kg,kg,21,,amygdala-pshmena-kai-alatismena-pellito-100g,https://www.e-fresh.gr/en/amygdala-pshmena-kai-alatismena-pellito-100g
 4100146426,Smoked Pork Steak With Bone Simposion (minimum weight 400g),Simposion,Χοιρινό Κρέας,0.4 kg,kg,4.35,,mprizola-xoirinh-kapnisth-mo-symposion-elaxisto-baros-400g,
-4100146429,"Ketchup, Squeezy Bottle, Hellmann's (540 ml)",Hellmann's,Κέτσαπ,0.54 lt,l,5.167,,ketsap-squeezy-mpoykali-hellmanns-540-ml,https://www.e-fresh.gr/en/ketsap-squeezy-mpoykali-hellmanns-540-ml
+4100146429,"Ketchup, Squeezy Bottle, Hellmann's (540 ml)",Hellmann's,Κέτσαπ,0.54 lt,l,3.611,,ketsap-squeezy-mpoykali-hellmanns-540-ml,https://www.e-fresh.gr/en/ketsap-squeezy-mpoykali-hellmanns-540-ml
 4100146434,Cassiata T. Zagorio with Minced Alfa (650 g),Alfa,Οικογενειακές Πίτες,0.65 kg,kg,6.908,,kassiata-tzagorioy-me-kima-alfa-650-g,https://www.e-fresh.gr/en/kassiata-tzagorioy-me-kima-alfa-650-g
 4100146435,Cassiata T. Zagori with Pumpkin and Myzithra Alfa (650 g),Alfa,Οικογενειακές Πίτες,0.65 kg,kg,6.369,,kassiata-tzagorioy-me-kolokythi-kai-myzhthra-alfa-650-g,https://www.e-fresh.gr/en/kassiata-tzagorioy-me-kolokythi-kai-myzhthra-alfa-650-g
 4100146441,Octopus Whole Indo-Pacific Frozen Pescanova (750gr - 600gr),Pescanova,"Χταπόδια, Καλαμάρια, Σουπιές",0.6 kg,kg,31.133,,xtapodi-oloklhro-indo-eirhnikoy-katepsygmeno-pescanova-750gr-kb600gr,https://www.e-fresh.gr/en/xtapodi-oloklhro-indo-eirhnikoy-katepsygmeno-pescanova-750gr-kb600gr
@@ -4472,6 +4475,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100146491,Grated Greek Tomato (400g),Greka,Χυμός τομάτας,0.4 kg,kg,2.625,,trifth-tomata-gkreka-400g,https://www.e-fresh.gr/en/trifth-tomata-gkreka-400g
 4100146492,Chopped Greek Tomatoes (400g),Greka,Ψιλοκομμένες τομάτες,0.4 kg,kg,2.775,,psilokommenes-tomates-gkreka-400g,https://www.e-fresh.gr/en/psilokommenes-tomates-gkreka-400g
 4100146495,Smoked Wild Boar Roll With Plums & Vegetables Fotiadis Farm (minimum weight 1.7kg),Fotiadis Farm,Χοιρινό Κρέας,1.7 kg,kg,23.4,,rolo-kapnisto-agrioxoiroy-me-damaskhna-laxanika-farma-fwtiadh-elaxisto-baros-17kg,https://www.e-fresh.gr/en/rolo-kapnisto-agrioxoiroy-me-damaskhna-laxanika-farma-fwtiadh-elaxisto-baros-17kg
+4100146531,Roll from Organic Pork with dried fruits. Free plum marinade (minimum weight 1.8kg),Ευβιότοποι,"Ρολά, μπιφτέκια & άλλα έτοιμα γεύματα",1.8 kg,kg,24.7,,rolo-apo-biologiko-xoirino-me-apoxhramena-froytadwro-marinada-damaskhno-eb-18kg,https://www.e-fresh.gr/en/rolo-apo-biologiko-xoirino-me-apoxhramena-froytadwro-marinada-damaskhno-eb-18kg
 4100146534,"Crackers with paprika, Wasa (150g)",Wasa,Κράκερς,0.15 kg,kg,15.067,,krakers-me-paprika-wasa-150g,https://www.e-fresh.gr/en/krakers-me-paprika-wasa-150g
 4100146542,"Bio Bun with Cinnamon, Orange Juice and Sesame Bread Oven, o Fournos tou Psoma (170g)",Φούρνος του Ψωμά,Κουλούρια & Βουτήματα,0.17 kg,kg,18.059,,koyloyraki-me-kanela-xymo-portokalioy-soysami-foyrnos-toy-pswma-170g,https://www.e-fresh.gr/en/koyloyraki-me-kanela-xymo-portokalioy-soysami-foyrnos-toy-pswma-170g
 4100146543,"Bio Kritsini with Kalamon Olives, Thyme & Oregano, o Fournos tou Psoma (140g)",Φούρνος του Ψωμά,Κριτσίνια,0.14 kg,kg,27.286,,kritsinia-me-elia-kalamwn-thymari-riganh-140g,https://www.e-fresh.gr/en/kritsinia-me-elia-kalamwn-thymari-riganh-140g
@@ -4498,23 +4502,24 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100146599,Organic Greek Potatoes (min. weight 1.55kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.55 kg,kg,2.297,,patates-biologikes-ellhnikes-elaxisto-baros-155kg-3,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-155kg-3
 4100146600,Organic Greek Potatoes (min. weight 1.6kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",2 kg,kg,2.3,,patates-biologikes-ellhnikes-elaxisto-baros-16kg-4,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-16kg-4
 4100146601,Organic Greek Thin Potatoes (min. weight 1.6kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.6 kg,kg,2.3,,patates-biologikes-ellhnikes-elaxisto-baros-16kg-5,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-16kg-5
-4100146602,Organic Greek Thin Potatoes (min. weight 1.65kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.65 kg,kg,2.297,,patates-biologikes-ellhnikes-elaxisto-baros-165kg-3,
+4100146602,Organic Greek Thin Potatoes (min. weight 1.65kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.65 kg,kg,2.297,,patates-biologikes-ellhnikes-elaxisto-baros-165kg-3,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-165kg-3
 4100146603,Organic Greek Potatoes (min. weight 1.45kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.45 kg,kg,2.297,,patates-biologikes-ellhnikes-elaxisto-baros-145kg-3,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-145kg-3
 4100146610,"Navelines oranges, Organic, Greek (min. weight 1.5kg)",Bio Plus,"Πορτοκάλια, Μανταρίνια, Γκρέιπ Φρούτ",1.5 kg,kg,2.6,,portokalia-nabelines-biologika-ellhnika-elaxisto-baros-15kg-2,https://www.e-fresh.gr/en/portokalia-nabelines-biologika-ellhnika-elaxisto-baros-15kg-2
 4100146611,"Navelines oranges, Organic, Greek (min. weight 1.55kg)",Bio Plus,"Πορτοκάλια, Μανταρίνια, Γκρέιπ Φρούτ",1.55 kg,kg,2.6,,portokalia-nabelines-biologika-ellhnika-elaxisto-baros-155kg-2,https://www.e-fresh.gr/en/portokalia-nabelines-biologika-ellhnika-elaxisto-baros-155kg-2
 4100146612,"Navelines oranges, Organic, Greek (min. weight 1.6kg)",Bio Plus,"Πορτοκάλια, Μανταρίνια, Γκρέιπ Φρούτ",1.6 kg,kg,2.6,,portokalia-nabelines-biologika-ellhnika-elaxisto-baros-16kg-2,https://www.e-fresh.gr/en/portokalia-nabelines-biologika-ellhnika-elaxisto-baros-16kg-2
 4100146613,"Navelines oranges, Organic, Greek (min. weight 1.65kg)",Bio Plus,"Πορτοκάλια, Μανταρίνια, Γκρέιπ Φρούτ",1.65 kg,kg,2.6,,portokalia-nabelines-biologika-ellhnika-elaxisto-baros-165kg-2,https://www.e-fresh.gr/en/portokalia-nabelines-biologika-ellhnika-elaxisto-baros-165kg-2
-4100146614,"Navelines oranges, Organic, Greek (min. weight 1.7kg)",Bio Plus,"Πορτοκάλια, Μανταρίνια, Γκρέιπ Φρούτ",1.7 kg,kg,2.6,,portokalia-nabelines-biologika-ellhnika-elaxisto-baros-17kg-2,
+4100146614,"Navelines oranges, Organic, Greek (min. weight 1.7kg)",Bio Plus,"Πορτοκάλια, Μανταρίνια, Γκρέιπ Φρούτ",1.7 kg,kg,2.6,,portokalia-nabelines-biologika-ellhnika-elaxisto-baros-17kg-2,https://www.e-fresh.gr/en/portokalia-nabelines-biologika-ellhnika-elaxisto-baros-17kg-2
 4100146617,Organic Greek Dry Onions (min. weight 1.7kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.7 kg,kg,2.6,,kremmydia-xera-biologika-ellhnika-elaxisto-baros-17kg-2,https://www.e-fresh.gr/en/kremmydia-xera-biologika-ellhnika-elaxisto-baros-17kg-2
 4100146621,"Organic Greek Eggplants, Flask-type, (min. weight 650g)",Bio Plus,"Πιπεριές, Μελιτζάνες, Κολοκυθάκια",0.65 kg,kg,3.708,,melitzanes-typoy-flaska-biologikes-ellhnikes-elaxisto-baros-650g-1,
 4100146623,Organic Greek Granny Smith Apples (min. weight 1150g),Bio Plus,Μήλα,1.15 kg,kg,5,,mhla-gkran-smith-biologika-ellhnika-elaxisto-baros-1150g,https://www.e-fresh.gr/en/mhla-gkran-smith-biologika-ellhnika-elaxisto-baros-1150g
-4100146626,Organic Greek Thin Potatoes (min. weight 1.7kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.7 kg,kg,2.3,,patates-biologikes-ellhnikes-elaxisto-baros-17kg-4,
+4100146626,Organic Greek Thin Potatoes (min. weight 1.7kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.7 kg,kg,2.3,,patates-biologikes-ellhnikes-elaxisto-baros-17kg-4,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-17kg-4
 4100146627,Organic Greek Thin Potatoes (min. weight 1.75kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.75 kg,kg,2.297,,patates-biologikes-ellhnikes-elaxisto-baros-175kg-3,
 4100146650,"Cereals, Miel Pops Loops, Kellogg's (330g)",Kellogg's,Παιδικά,0.33 kg,kg,14.939,,dhmhtriaka-miel-pops-loops-kelloggs-330g-1,https://www.e-fresh.gr/en/dhmhtriaka-miel-pops-loops-kelloggs-330g-1
 4100146656,Crispy Nuggets from Chicken Fillet Mimikos (400 g),Μιμίκος,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.4 kg,kg,15.95,,tragana-nuggets-apo-fileto-kotopoyloy-mimikos-400g,https://www.e-fresh.gr/en/tragana-nuggets-apo-fileto-kotopoyloy-mimikos-400g
 4100146675,"Frozen Special Pizzas for one, Chrysi Zymi (540g)",Χρυσή ζύμη,Mini Πιτσάκια,0.54 kg,kg,13.111,,pitses-katepsygmenes-atomikes-special-xrysh-zymh-8x540g,https://www.e-fresh.gr/en/pitses-katepsygmenes-atomikes-special-xrysh-zymh-8x540g
 4100146685,"Frozen Butter Mini Puff Pastries, Chrysi Zymi (650g)",Χρυσή ζύμη,"Χωριάτικο, παραδοσιακό",0.65 kg,kg,6.215,,xwriatiko-fyllo-katepsygmeno-xrysh-zymh-650g,https://www.e-fresh.gr/en/xwriatiko-fyllo-katepsygmeno-xrysh-zymh-650g
 4100146688,Cheese Trigona Light 16 servings Epirus (280g),Ήπειρος,Μίνι & Μερίδες,0.28 kg,kg,10.429,,tyrakia-trigwna-light-16-merides-hpeiros-280g,https://www.e-fresh.gr/en/tyrakia-trigwna-light-16-merides-hpeiros-280g
+4100146699,Organic Greek Dry Onions (min. weight 1.7kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.7 kg,kg,2.6,,kremmydia-xera-leyka-biologika-ellhnika-elaxisto-baros-17kg,https://www.e-fresh.gr/en/kremmydia-xera-leyka-biologika-ellhnika-elaxisto-baros-17kg
 4100146704,"Cereals with cocoa no added sugar, Nestle Fitness (310g)",Fitness,Ενηλίκων,0.31 kg,kg,16.065,,dhmhtriaka-me-kakao-xwris-prosthhkh-zaxarhs-nestle-fitness-310g,https://www.e-fresh.gr/en/dhmhtriaka-me-kakao-xwris-prosthhkh-zaxarhs-nestle-fitness-310g
 4100146708,"Organic Greek Plum tomatoes, Lobello type (min. weight 250g)",Bio Plus,"Αγγούρια, Τομάτες",0.25 kg,kg,9.52,,tomatinia-belanidi-biologika-ellhnika-elaxisto-baros-250g-2,
 4100146726,"Navelines oranges, Organic, Greek (min. weight 1.75kg)",Bio Plus,"Πορτοκάλια, Μανταρίνια, Γκρέιπ Φρούτ",1.75 kg,kg,2.6,,portokalia-nabelines-biologika-ellhnika-elaxisto-baros-175kg-2,https://www.e-fresh.gr/en/portokalia-nabelines-biologika-ellhnika-elaxisto-baros-175kg-2
@@ -4537,7 +4542,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100146766,Organic Greek Potatoes (min. weight 1.4kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.4 kg,kg,2.3,,patates-biologikes-ellhnikes-elaxisto-baros-14kg-2,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-14kg-2
 4100146768,Organic Greek Granny Smith Apples (min. weight 1.05Κg),Bio Plus,Μήλα,1.05 kg,kg,5,,mhla-gkran-smith-biologika-ellhnika-elaxisto-baros-105kg-1,https://www.e-fresh.gr/en/mhla-gkran-smith-biologika-ellhnika-elaxisto-baros-105kg-1
 4100146769,"Organic Greek Gala Apples, (min. weight 1.25Kg)",Bio Plus,Μήλα,1.25 kg,kg,5,,mhla-gala-biologika-ellhnika-elaxisto-baros-125kg-2,
-4100146770,"Organic Greek Gala Apples, (min. weight 1.2Kg)",Bio Plus,Μήλα,1.2 kg,kg,5,,mhla-gala-biologika-ellhnika-elaxisto-baros-12kg-2,
+4100146770,"Organic Greek Gala Apples, (min. weight 1.2Kg)",Bio Plus,Μήλα,1.2 kg,kg,5,,mhla-gala-biologika-ellhnika-elaxisto-baros-12kg-2,https://www.e-fresh.gr/en/mhla-gala-biologika-ellhnika-elaxisto-baros-12kg-2
 4100146773,Jacobs Fine Filter Coffee (100 g),Jacobs,Κλασσικός Φίλτρου Καφές,0.1 kg,kg,27.8,,kafes-filtroy-eklektos-jacobs-100-g,https://www.e-fresh.gr/en/kafes-filtroy-eklektos-jacobs-100-g
 4100146780,Bacon Chutney Classic handmade Oi Goumenisses (200g),Οι Γουμένισσες,Για κρέας,0.2 kg,kg,23.65,,chutney-mpeikon-classic-xeiropoihto-oi-goymenisses-200g,https://www.e-fresh.gr/en/chutney-mpeikon-classic-xeiropoihto-oi-goymenisses-200g
 4100146781,Oat Drink with Berries and Delta Cocoa (1lt ),Δέλτα,Φυτικά ροφήματα,1 lt,l,3.49,,rofhma-brwmhs-me-berries-kai-kakao-delta-1lt,https://www.e-fresh.gr/en/rofhma-brwmhs-me-berries-kai-kakao-delta-1lt
@@ -4696,7 +4701,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100147177,Seskoula Biological Greek (minimum weight 250gr),Bio Plus,Βιολογικά,0.25 kg,kg,3.52,,seskoyla-biologika-ellhnika-elaxisto-baros-250g-1,
 4100147179,"Lemons, Organic, Greek (min. weight 1.05Κg)",Βιοαγρός,Λεμόνια & Λάιμ,1.05 kg,kg,2.895,,,
 4100147191,Seskoula Biological Greek (minimum weight 450gr),Bio Plus,Βιολογικά,0.45 kg,kg,3.489,,seskoyla-biologika-ellhnika-elaxisto-baros-450g,
-4100147194,"Leek, Organic, Greek (min. weight 850g)",Bio Plus,Βιολογικά,0.85 kg,kg,3.8,,prasa-biologika-ellhnika-elaxisto-baros-850g-2,
+4100147194,"Leek, Organic, Greek (min. weight 850g)",Bio Plus,Βιολογικά,0.85 kg,kg,3.8,,prasa-biologika-ellhnika-elaxisto-baros-850g-2,https://www.e-fresh.gr/en/prasa-biologika-ellhnika-elaxisto-baros-850g-2
 4100147197,Mashed Potatoes with Sweet Potato and Carrot (125g),Γιώτης,Πουρές,0.125 kg,kg,16.64,,poyres-patatas-me-glykopatata-kai-karoto-125g,https://www.e-fresh.gr/en/poyres-patatas-me-glykopatata-kai-karoto-125g
 4100147199,"Ice-cream,Caramel Secrets , Scandal (850 ml)",Scandal,Οικογενειακά,0.85 lt,l,14,,pagwto-oikogeneiako-caramel-secrets-scandal-850-ml,https://www.e-fresh.gr/en/pagwto-oikogeneiako-caramel-secrets-scandal-850-ml
 4100147201,"Ice-cream,Parfait Lovers, Scandal (850 ml)",Scandal,Οικογενειακά,0.85 lt,l,14,,pagwto-oikogeneiako-parfait-lovers-scandal-850-ml,https://www.e-fresh.gr/en/pagwto-oikogeneiako-parfait-lovers-scandal-850-ml
@@ -4730,6 +4735,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100147306,Loaded Choco Chip Nirvana Ice Cream (420 ml),Nirvana,Κύπελα,0.42 lt,l,20.952,,,
 4100147307,Brownies & Salted Caramel Nirvana Ice Cream (420 ml),Nirvana,Κύπελα,0.42 lt,l,19.238,,pagwto-brownies-salted-caramel-nirvana-420-ml,https://www.e-fresh.gr/en/pagwto-brownies-salted-caramel-nirvana-420-ml
 4100147308,Loaded Choco Chip Nirvana Ice Cream (750 ml),Nirvana,Κύπελα,0.75 lt,l,18.187,,pagwto-loaded-choco-chip-nirvana-750-ml,https://www.e-fresh.gr/en/pagwto-loaded-choco-chip-nirvana-750-ml
+4100147311,"Broccoli, Organic, Greek (min. weight 100g)",Bio Plus,"Λάχανο, Μπρόκολο, Κουνουπίδι",0.1 kg,kg,7.9,,mprokolo-biologiko-ellhniko-elaxisto-baros-100g-1,https://www.e-fresh.gr/en/mprokolo-biologiko-ellhniko-elaxisto-baros-100g-1
 4100147322,Cookie Dough Nirvana Ice Cream (420 ml),Nirvana,Κύπελα,0.42 lt,l,20.952,,pagwto-cookie-dough-nirvana-420-ml,https://www.e-fresh.gr/en/pagwto-cookie-dough-nirvana-420-ml
 4100147336,"Base for Pinsa Classic, Pinsami (230g)",Pinsami,Ψωμί & Πίτες,0.23 kg,kg,16.913,,bash-gia-pinsa-klasikh-pinsami-230g,https://www.e-fresh.gr/en/bash-gia-pinsa-klasikh-pinsami-230g
 4100147337,"Snack Cinnamon Rolls, Gifflar (260g)",Gifflar,Κέικ,0.26 kg,kg,13.308,,snak-rolakia-kanelas-gifflar-260g,https://www.e-fresh.gr/en/snak-rolakia-kanelas-gifflar-260g
@@ -4766,7 +4772,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100147420,Vanilla Chocolate Strawberry Ice Cream Aloma (900 ml),Aloma,Οικογενειακά,0.9 lt,l,6.3,,pagwto-banilia-sokolata-fraoyla-aloma-900-ml,https://www.e-fresh.gr/en/pagwto-banilia-sokolata-fraoyla-aloma-900-ml
 4100147422,Chicken with Potatoes Amvrosia (400g),Αμβροσία,Μαγειρευτά,0.4 kg,kg,15,,kotopoylo-me-patates-ellhnkh-koyzina-nikas-400g,https://www.e-fresh.gr/en/kotopoylo-me-patates-ellhnkh-koyzina-nikas-400g
 4100147423,Minced Spaghetti Amvrosia (400g),Αμβροσία,Μαγειρευτά,0.4 kg,kg,11.25,,makaronia-me-kima-ellhnkh-koyzina-nikas-400g,https://www.e-fresh.gr/en/makaronia-me-kima-ellhnkh-koyzina-nikas-400g
-4100147426,Organic Greek Potatoes (min. weight 1.25kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.25 kg,kg,2.304,,patates-biologikes-ellhnikes-elaxisto-baros-125kg-1,
+4100147426,Organic Greek Potatoes (min. weight 1.25kg),Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.25 kg,kg,2.304,,patates-biologikes-ellhnikes-elaxisto-baros-125kg-1,https://www.e-fresh.gr/en/patates-biologikes-ellhnikes-elaxisto-baros-125kg-1
 4100147429,Mixture of spices for chicken Carino 'Helios' (40g),Ήλιος,Μείγματα μπαχαρικών,0.04 kg,kg,55,,meigma-mpaxarikwn-gia-kotopoylo-se-bazo-carino-hlios-40g,https://www.e-fresh.gr/en/meigma-mpaxarikwn-gia-kotopoylo-se-bazo-carino-hlios-40g
 4100147430,Carino Sun Jar Barbecue Spice Mix (40g),Ήλιος,Μείγματα μπαχαρικών,0.04 kg,kg,55,,meigma-mpaxarikwn-gia-mparmpekioy-se-bazo-carino-hlios-40g,https://www.e-fresh.gr/en/meigma-mpaxarikwn-gia-mparmpekioy-se-bazo-carino-hlios-40g
 4100147432,Sun Oregano (80g),Ήλιος,Ρίγανη,0.08 kg,kg,49.5,,riganh-hlios-80g,https://www.e-fresh.gr/en/riganh-hlios-80g
@@ -5104,7 +5110,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100148807,Pita for Souvlaki 8 pcs. Artopoulos (680g),Artopoulos Pies,Ψωμί & Πίτες,0.68 kg,kg,3,,pita-sitoy-gia-soyblaki-8-tem-artopoylos-680g,https://www.e-fresh.gr/en/pita-sitoy-gia-soyblaki-8-tem-artopoylos-680g
 4100148809,Goat Kefir Strawberry Mevgal (200ml),Μεβγάλ,Κεφίρ,0.2 lt,l,6.95,,kefir-katsikisio-me-fraoyla-mebgal-200-ml,
 4100148810,Alfa Pastry triangular chicken patties (450gr),Alfa,Mini Πιτάκια,0.45 kg,kg,11.044,,trigwnaria-kotopitakia-alfa-pastry-450gr,https://www.e-fresh.gr/en/trigwnaria-kotopitakia-alfa-pastry-450gr
-4100148811,Panna Cotta Cream Coffee Mevgal (150g),Μεβγάλ,Κρέμες,0.15 kg,kg,8.267,,krema-panna-cotta-kafe-mebgal-150g,https://www.e-fresh.gr/en/krema-panna-cotta-kafe-mebgal-150g
+4100148811,Panna Cotta Cream Coffee Mevgal (150g),Μεβγάλ,Κρέμες,0.15 kg,kg,7.0,,krema-panna-cotta-kafe-mebgal-150g,https://www.e-fresh.gr/en/krema-panna-cotta-kafe-mebgal-150g
 4100148812,Bougatsa Thessaloniki without Alfa sugar (450 g),Alfa,Οικογενειακές Πίτες,0.45 kg,kg,8.8,,mpoygatsa-thessalonikhs-xwris-zaxarh-alfa-450-g,https://www.e-fresh.gr/en/mpoygatsa-thessalonikhs-xwris-zaxarh-alfa-450-g
 4100148814,Dijon mustard Bornibus (250g),Bornibus,Μουστάρδα,0.25 kg,kg,17.8,,moystarda-dijon-bornibus-250g,https://www.e-fresh.gr/en/moystarda-dijon-bornibus-250g
 4100148815,Bearnaise Bornibus sauce (220g),Bornibus,Για κρέας,0.22 kg,kg,26.591,,sws-bearnaise-bornibus-220g,https://www.e-fresh.gr/en/sws-bearnaise-bornibus-220g
@@ -5123,7 +5129,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100148870,"Lemons, Organic, Greek (min. weight 750g)",Βιοαγρός,Λεμόνια & Λάιμ,1 kg,kg,2.9,,lemonia-biologika-ellhnika-elaxisto-baros-750g-1,https://www.e-fresh.gr/en/lemonia-biologika-ellhnika-elaxisto-baros-750g-1
 4100148875,"Spread nuts and seeds, Olympos (200g)",OLYMPOS,Διάφορα είδη επάλειψης,0.2 kg,kg,15.15,,proion-epaleipshs-anameiktoi-sporoi-kai-xhroi-karpoi-olympos-200g,https://www.e-fresh.gr/en/proion-epaleipshs-anameiktoi-sporoi-kai-xhroi-karpoi-olympos-200g
 4100148878,"b2b Peanut butter portions, Olympos (20g)",OLYMPOS,Διάφορα είδη επάλειψης,0.02 kg,kg,8.5,,b2b-fystikoboytyro-merides-olympos-20gr,https://www.e-fresh.gr/en/b2b-fystikoboytyro-merides-olympos-20gr
-4100148883,Greek Celery (minimum weight 450g),Bio Plus,"Σέλινο, Σέλερυ & Κόλιανδρος",0.45 kg,kg,4,,selery-biologiko-ellhniko-elaxisto-baros-450g-1,
+4100148883,Greek Celery (minimum weight 450g),Bio Plus,"Σέλινο, Σέλερυ & Κόλιανδρος",0.45 kg,kg,4,,selery-biologiko-ellhniko-elaxisto-baros-450g-1,https://www.e-fresh.gr/en/selery-biologiko-ellhniko-elaxisto-baros-450g-1
 4100148886,Chickpeas in Brine Bonduelle (310g),Bonduelle,Μανιτάρια & λαχανικά,0.31 kg,kg,6.065,,rebythia-se-almh-bonduelle-310g,https://www.e-fresh.gr/en/rebythia-se-almh-bonduelle-310g
 4100148888,"Red Cabbage, Organic, Greek (min. weight 1Κg)",Bio Plus,Βιολογικά,1 kg,kg,2.17,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-1kg-1,
 4100148891,Organic Greek Firiki Apples (min. weight 800g),Bio Plus,Βιολογικά,0.8 kg,kg,5,,mhla-firikia-biologika-ellhnika-elaxisto-baros-800g,https://www.e-fresh.gr/en/mhla-firikia-biologika-ellhnika-elaxisto-baros-800g
@@ -5146,14 +5152,14 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100148942,Health Chocolate with Cherry and Almonds Pavlidis (100g),Pavlidis,Υγείας,0.1 kg,kg,23.0,,sokolata-ygeias-me-byssino-amygdala-paylidhs-100g,https://www.e-fresh.gr/en/sokolata-ygeias-me-byssino-amygdala-paylidhs-100g
 4100148943,Wafers BBQ Crisp Corn Elgen (130g),Elgen,Γκοφρέτες καλαμποκιού,0.13 kg,kg,19.231,,kalampogkofretes-me-geysh-bbq-crisp-corn-elgen-130g,https://www.e-fresh.gr/en/kalampogkofretes-me-geysh-bbq-crisp-corn-elgen-130g
 4100148945,Wafers with Honey and Mustard Flavor Crisp Corn Elgen (130g),Elgen,Γκοφρέτες καλαμποκιού,0.13 kg,kg,19.231,,kalampogkofretes-me-geysh-meli-kai-moystarda-crisp-corn-elgen-130g,https://www.e-fresh.gr/en/kalampogkofretes-me-geysh-meli-kai-moystarda-crisp-corn-elgen-130g
-4100148951,Espresso Coffee Beans Selezione Organica Segafredo (500g),Segafredo,Espresso Σε κόκκους,0.5 kg,kg,34.9,,kafes-espresso-se-kokkoys-selezione-organica-segafredo-500-g,https://www.e-fresh.gr/en/kafes-espresso-se-kokkoys-selezione-organica-segafredo-500-g
+4100148951,Espresso Coffee Beans Selezione Organica Segafredo (500g),Segafredo,Espresso Σε κόκκους,0.5 kg,kg,27.92,,kafes-espresso-se-kokkoys-selezione-organica-segafredo-500-g,https://www.e-fresh.gr/en/kafes-espresso-se-kokkoys-selezione-organica-segafredo-500-g
 4100148952,"Red Cabbage, Organic, Greek (min. weight 900g)",Bio Plus,Βιολογικά,0.9 kg,kg,2.167,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-900g-1,
 4100148953,Σοκολάτα Γάλακτος με Αμύγδαλο Lacta (85g),Lacta,Γάλακτος,0.085 kg,kg,24,,sokolata-galaktos-me-amygdalo-lacta-85g,https://www.e-fresh.gr/en/sokolata-galaktos-me-amygdalo-lacta-85g
 4100148954,Crispbread with Olives and Garlic Elgen (130g),Elgen,Φρυγανιές,0.13 kg,kg,16.154,,crisp-bread-elies-skordo-elgen-130g,https://www.e-fresh.gr/en/crisp-bread-elies-skordo-elgen-130g
 4100148955,Barley Nut Mini To Manna (220g),Το Μάννα,Μπουκιές,0.22 kg,kg,10.5,,paximadi-kritharenio-mini-to-manna-200g,https://www.e-fresh.gr/en/paximadi-kritharenio-mini-to-manna-200g
 4100148956,Nuts bites with Hot Pepper The Manna Bites (110g),Το Μάννα,Μπουκιές,0.11 kg,kg,17.091,,paximadakia-mpoykies-me-kayterh-piperia-to-manna-dagkwto-110g,https://www.e-fresh.gr/en/paximadakia-mpoykies-me-kayterh-piperia-to-manna-dagkwto-110g
 4100148958,"Chocolate Milk, Rodopaki Protein, Rodopi (3x250 ml)",RODOPI,Σοκολατούχο Γάλα,0.75 lt,l,4.653,,gala-me-kakao-rodopaki-protein-rodoph-3x250-ml,
-4100148963,"Red Cabbage, Organic, Greek (min. weight 850g)",Bio Plus,Βιολογικά,0.85 kg,kg,2.165,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-850g-1,
+4100148963,"Red Cabbage, Organic, Greek (min. weight 850g)",Bio Plus,Βιολογικά,0.85 kg,kg,2.165,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-850g-1,https://www.e-fresh.gr/en/laxano-kokkino-biologiko-ellhniko-elaxisto-baros-850g-1
 4100148964,"Red Cabbage, Organic, Greek (min. weight 1,1Kg)",Bio Plus,Βιολογικά,1.1 kg,kg,2.173,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-11kg-1,
 4100148967,Jellies Sour Mix Las Vegas Gum On! (80g),Gum On!,Ζελεδάκια,0.08 kg,kg,14.125,,zelinia-sour-mix-las-vegas-gum-on-80g,https://www.e-fresh.gr/en/zelinia-sour-mix-las-vegas-gum-on-80g
 4100148968,Jellies Sour Watermelons Gum On! (80g),Gum On!,Ζελεδάκια,0.08 kg,kg,14.125,,zelinia-sour-karpoyzakia-gum-on-80g,https://www.e-fresh.gr/en/zelinia-sour-karpoyzakia-gum-on-80g
@@ -5191,7 +5197,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100149041,Whole Milled Oat Flakes Nutri Valley (500g),Nutri Valley,Βρώμη,0.5 kg,kg,3.36,,nifades-brwmhs-olikhs-aleshs-nutri-valley-500g,https://www.e-fresh.gr/en/nifades-brwmhs-olikhs-aleshs-nutri-valley-500g
 4100149042,"Mini wafers with milk chocolate, KitKat (140g)",ΚΙΤΚΑΤ,Mini's,0.14 kg,kg,24.786,,gkofretakia-me-sokolata-galaktos-kitkat-140g,https://www.e-fresh.gr/en/gkofretakia-me-sokolata-galaktos-kitkat-140g
 4100149043,Whole Milled Oat Flakes with Dark Chocolate Pieces Nutri Valley (500g),Nutri Valley,Βρώμη,0.5 kg,kg,3.86,,nifades-brwmhs-olikhs-aleshs-me-kommatia-mayrhs-sokolatas-nutri-valley-500g,https://www.e-fresh.gr/en/nifades-brwmhs-olikhs-aleshs-me-kommatia-mayrhs-sokolatas-nutri-valley-500g
-4100149045,"Red Cabbage, Organic, Greek (min. weight 750g)",Bio Plus,Βιολογικά,0.75 kg,kg,2.173,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-750g-1,
+4100149045,"Red Cabbage, Organic, Greek (min. weight 750g)",Bio Plus,Βιολογικά,0.75 kg,kg,2.173,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-750g-1,https://www.e-fresh.gr/en/laxano-kokkino-biologiko-ellhniko-elaxisto-baros-750g-1
 4100149046,"Red Cabbage, Organic, Greek (min. weight 450g)",Bio Plus,Βιολογικά,0.45 kg,kg,2.178,,laxano-kokkino-biologiko-ellhniko-elaxisto-baros-450g-1,
 4100149053,Greek Sausage with Graviera Steiakaki Symposium (300g),Simposion,Λουκάνικα,0.3 kg,kg,20.633,,loykaniko-ellhniko-me-grabiera-steiakakh-symposion-300g,https://www.e-fresh.gr/en/loykaniko-ellhniko-me-grabiera-steiakakh-symposion-300g
 4100149060,"Grated Regato Cheese, Arla (180 g)",Family,Τριμμένα,0.18 kg,kg,14.444,,tyri-regato-trimmeno-family-180-g,https://www.e-fresh.gr/en/tyri-regato-trimmeno-family-180-g
@@ -5283,7 +5289,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100149259,"Barbecue Sauce, Heinz (400 ml)",Heinz,Για κρέας,0.4 lt,l,10.325,,saltsa-barbecue-heinz-400ml,https://www.e-fresh.gr/en/saltsa-barbecue-heinz-400ml
 4100149278,"Breast Fillet Turkey Nitsiakos (minimmun wage1,65 kg)",Νιτσιάκος,Φιλέτο Στήθος,1.65 kg,kg,11.806,,fileto-sththos-nwpo-galopoylas-nitsiakos-elaxisto-baros165-kg,
 4100149288,Grilled Chicken Burger Chicken Chicken Arta (500 g),Arta,Έτοιμες Λύσεις σε Κοτόπουλα & Πουλερικά,0.5 kg,kg,14.9,,mpifteki-kotopoylo-pshmmeno-kotopoyla-artas-500-g-1,https://www.e-fresh.gr/en/mpifteki-kotopoylo-pshmmeno-kotopoyla-artas-500-g-1
-4100149291,"Organic Greek Crystallia Pears (minimum weight 1,25Κg)",Bio Plus,Αχλάδια,1.25 kg,kg,6.2,,axladia-krystalia-ellhnika-biologika-elaxisto-baros-125kg,
+4100149291,"Organic Greek Crystallia Pears (minimum weight 1,25Κg)",Bio Plus,Αχλάδια,1.25 kg,kg,6.2,,axladia-krystalia-ellhnika-biologika-elaxisto-baros-125kg,https://www.e-fresh.gr/en/axladia-krystalia-ellhnika-biologika-elaxisto-baros-125kg
 4100149292,"LOV Peanuts, Caramel & Chocolate Protein Oatmeal Bites (70g)",Lov,Μπάρες δημητριακών,0.07 kg,kg,25.714,,mpoykitses-brwmhs-me-prwteinh-peanuts-karamela-sokolata-lov-70g,https://www.e-fresh.gr/en/mpoykitses-brwmhs-me-prwteinh-peanuts-karamela-sokolata-lov-70g
 4100149293,Strawberry and Chocolate Almonds Oatmeal Bites LOV (70g),Lov,Μπάρες δημητριακών,0.07 kg,kg,23.714,,mpoykitses-brwmhs-me-fraoyla-kai-sokolata-lov-70g,https://www.e-fresh.gr/en/mpoykitses-brwmhs-me-fraoyla-kai-sokolata-lov-70g
 4100149294,Roasted Cashews with Truffle Pellito 120g,Pellito,Κάσιους,0.12 kg,kg,26.25,,kasioys-pshmeno-me-troyfa-pellito-120g,https://www.e-fresh.gr/en/kasioys-pshmeno-me-troyfa-pellito-120g
@@ -5333,14 +5339,14 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100149494,Aged Graviera cheese from Kostarelos Cheese Factory (250gr),Kostarelos,Γραβιέρα & Κεφαλοτύρι,0.25 kg,kg,27.92,,tyri-grabiera-palaiwmenh-tyrokomeio-kwstareloy-250gr,https://www.e-fresh.gr/en/tyri-grabiera-palaiwmenh-tyrokomeio-kwstareloy-250gr
 4100149495,Cheese Pie with Feta and Anthotyro Frozen Cheese Factory Kostarelos (730gr),Kostarelos,Πίτες,0.73 kg,kg,15.342,,tyropita-me-feta-kai-anthotyro-katepsygmenh-tyrokomeio-kwstareloy-730gr,https://www.e-fresh.gr/en/tyropita-me-feta-kai-anthotyro-katepsygmenh-tyrokomeio-kwstareloy-730gr
 4100149496,Spinach Pie with Feta Frozen Cheese Cheese Factory Kostarelos (800gr),Kostarelos,Πίτες,0.8 kg,kg,15.25,,spanakopita-me-feta-katepsygmenh-tyrokomeio-kwstareloy-800gr,https://www.e-fresh.gr/en/spanakopita-me-feta-katepsygmenh-tyrokomeio-kwstareloy-800gr
-4100149498,"Milk Cream, Light 15% fat, FAGE (330 ml)",Φάγε,Κρέμες γάλακτος,0.33 lt,l,7.879,,krema-galaktos-light-15-lipara-fage-330-ml,https://www.e-fresh.gr/en/krema-galaktos-light-15-lipara-fage-330-ml
-4100149500,"Milk Cream, 35% fat, FAGE (330 ml)",Φάγε,Κρέμες γάλακτος,0.33 lt,l,14.727,,krema-galaktos-35-lipara-fage-330-ml,https://www.e-fresh.gr/en/krema-galaktos-35-lipara-fage-330-ml
+4100149498,"Milk Cream, Light 15% fat, FAGE (330 ml)",Φάγε,Κρέμες γάλακτος,0.33 lt,l,5.909,,krema-galaktos-light-15-lipara-fage-330-ml,https://www.e-fresh.gr/en/krema-galaktos-light-15-lipara-fage-330-ml
+4100149500,"Milk Cream, 35% fat, FAGE (330 ml)",Φάγε,Κρέμες γάλακτος,0.33 lt,l,11.061,,krema-galaktos-35-lipara-fage-330-ml,https://www.e-fresh.gr/en/krema-galaktos-35-lipara-fage-330-ml
 4100149502,Organic Greek Florina-type Red Peppers (min. weight 650g),Bio Plus,"Πιπεριές, Μελιτζάνες, Κολοκυθάκια",0.65 kg,kg,5.508,,piperies-kokkines-typoy-flwrinhs-biologikes-ellhnikes-elaxisto-baros-650g-3,https://www.e-fresh.gr/en/piperies-kokkines-typoy-flwrinhs-biologikes-ellhnikes-elaxisto-baros-650g-3
 4100149504,Parboiled Bali Long Grain Rice (500g),Bali,Parboiled,0.5 kg,kg,3.92,,ryzi-makrykokko-parboiled-bali-500g,https://www.e-fresh.gr/en/ryzi-makrykokko-parboiled-bali-500g
 4100149505,Lipton Earl Grey Black Tea (25 sachets x 1.6 g),Lipton,Με γεύσεις,0.04 kg,kg,79.75,,tsai-mayro-earl-grey-lipton-25-fak-x-16-g-1,https://www.e-fresh.gr/en/tsai-mayro-earl-grey-lipton-25-fak-x-16-g-1
 4100149506,Lipton Mint Tea (20 pyramids x 1.1 g),Lipton,Διάφορα,0.022 kg,kg,99.545,,afepshma-mentas-lipton-20-pyramides-x-11-g-1,https://www.e-fresh.gr/en/afepshma-mentas-lipton-20-pyramides-x-11-g-1
-4100149507,Kefir Strawberry Mevgal (330 ml),Μεβγάλ,Κεφίρ,0.33 lt,l,3.515,,kefir-fraoyla-mebgal-330-ml-1,https://www.e-fresh.gr/en/kefir-fraoyla-mebgal-330-ml-1
-4100149508,Kefir Blueberry Mevgal (330 ml),Μεβγάλ,Κεφίρ,0.33 lt,l,3.515,,kefir-myrtilo-mebgal-330-ml-1,https://www.e-fresh.gr/en/kefir-myrtilo-mebgal-330-ml-1
+4100149507,Kefir Strawberry Mevgal (330 ml),Μεβγάλ,Κεφίρ,0.33 lt,l,4.03,,kefir-fraoyla-mebgal-330-ml-1,https://www.e-fresh.gr/en/kefir-fraoyla-mebgal-330-ml-1
+4100149508,Kefir Blueberry Mevgal (330 ml),Μεβγάλ,Κεφίρ,0.33 lt,l,4.03,,kefir-myrtilo-mebgal-330-ml-1,https://www.e-fresh.gr/en/kefir-myrtilo-mebgal-330-ml-1
 4100149509,"Milk drink, kefir culture & peach flavor, Mevgal (330ml)",Μεβγάλ,Κεφίρ,0.33 lt,l,3.515,,kefir-xwris-laktozh-me-geysh-rodakino-mebgal-330ml,https://www.e-fresh.gr/en/kefir-xwris-laktozh-me-geysh-rodakino-mebgal-330ml
 4100149517,Feta cheese P.O.P. Soft Cheese Cheese Factory Kostarelos (minimum wage 300gr),Kostarelos,Φέτα Π.Ο.Π.,0.3 kg,kg,21.7,,tyri-feta-pop-malakh-tyrokomeio-kwstareloy-elaxisto-baros-300gr,
 4100149518,Feta cheese P.O.P. Soft Cheese Cheese Factory Kostarelos (minimum wage 350gr),Kostarelos,Φέτα Π.Ο.Π.,0.35 kg,kg,21.686,,tyri-feta-pop-malakh-tyrokomeio-kwstareloy-elaxisto-baros-350gr,https://www.e-fresh.gr/en/tyri-feta-pop-malakh-tyrokomeio-kwstareloy-elaxisto-baros-350gr
@@ -5434,7 +5440,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100149679,Strained yoghurt 2% fat Koukakis Farm (3x200 g),Koukakis Farm,Στραγγιστό,0.6 kg,kg,5.667,,giaoyrti-straggisto-2-lipara-farma-koykakh-3x200-g,https://www.e-fresh.gr/en/giaoyrti-straggisto-2-lipara-farma-koykakh-3x200-g
 4100149680,Strained yoghurt 10% fatFarm Koukakis (3x200 g),Koukakis Farm,Στραγγιστό,0.6 kg,kg,5.667,,giaoyrti-straggisto-10-liparafarma-koykakh-3x200-g,https://www.e-fresh.gr/en/giaoyrti-straggisto-10-liparafarma-koykakh-3x200-g
 4100149681,Cow's Yoghurt 2% fat Koukakis Farm (3x200 g),Koukakis Farm,Αγελαδινό,0.6 kg,kg,3.8,,giaoyrti-agelados-2-lipara-farma-koykakh-3x200-g,https://www.e-fresh.gr/en/giaoyrti-agelados-2-lipara-farma-koykakh-3x200-g
-4100149683,Pasta Sauce With Peppers & Olives Misko (500 g),Misko,Για ζυμαρικά,0.5 kg,kg,5.98,,saltsa-zymarikwn-me-piperies-elies-misko500-g-1,
+4100149683,Pasta Sauce With Peppers & Olives Misko (500 g),Misko,Για ζυμαρικά,0.5 kg,kg,5.98,,saltsa-zymarikwn-me-piperies-elies-misko500-g-1,https://www.e-fresh.gr/en/saltsa-zymarikwn-me-piperies-elies-misko500-g-1
 4100149688,Turkey Fillet 7 Slices & Edam 7 Slices 0-3% ''Without'' Creta Farms (280g),Creta farms,Σετ αλλαντικών/τυριών,0.28 kg,kg,23.536,,galopoyla-fileto-7-fetes-edam-7-fetes-0-3-xwris-creta-farms-280g,https://www.e-fresh.gr/en/galopoyla-fileto-7-fetes-edam-7-fetes-0-3-xwris-creta-farms-280g
 4100149695,"Milk Cream, 35% fat NOYNOY (3x200 ml)",ΝΟΥΝΟΥ,Κρέμες γάλακτος,0.6 lt,l,9.367,,krema-galaktos-35-lipara-noynoy-3x200-ml,https://www.e-fresh.gr/en/krema-galaktos-35-lipara-noynoy-3x200-ml
 4100149696,"Milk Cream, Telia 3% fat NOYNOY (3x200 ml)",ΝΟΥΝΟΥ,Κρέμες γάλακτος,0.6 lt,l,5.367,,krema-galaktos-telia-3-lipara-noynoy-3x200-ml,https://www.e-fresh.gr/en/krema-galaktos-telia-3-lipara-noynoy-3x200-ml
@@ -5469,7 +5475,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100149741,"Ice-cream, Vanilla & Cocoa, Heartmade Kri Kri, (3L)",Κρι Κρι,Οικογενειακά,3 lt,l,4.433,,pagwto-banilia-kakao-heartmade-kri-kri-3-lt,https://www.e-fresh.gr/en/pagwto-banilia-kakao-heartmade-kri-kri-3-lt
 4100149742,"Ice-cream, Vanilla Cocoa Strawberry, Heartmade Kri Kri, (3L)",Κρι Κρι,Οικογενειακά,3 lt,l,4.433,,pagwto-banilia-kakao-fraoyla-heartmade-kri-kri-3l,https://www.e-fresh.gr/en/pagwto-banilia-kakao-fraoyla-heartmade-kri-kri-3l
 4100149743,"Choco Pudding, Mevgal (150g)",Μεβγάλ,Κρέμες,0.15 kg,kg,6.267,,krema-sokolata-mebgal-150g,https://www.e-fresh.gr/en/krema-sokolata-mebgal-150g
-4100149744,"Yoghurt dessert Only, lactose free, 2% fat,Mevgal (3x200 g)",Only,Λευκά,0.6 kg,kg,3.533,,epidorpio-giaoyrtioy-only-xwris-laktozh-2-lipara-mebgal-3x200-g,https://www.e-fresh.gr/en/epidorpio-giaoyrtioy-only-xwris-laktozh-2-lipara-mebgal-3x200-g
+4100149744,"Yoghurt dessert Only, lactose free, 2% fat,Mevgal (3x200 g)",Only,Λευκά,0.6 kg,kg,4.2,,epidorpio-giaoyrtioy-only-xwris-laktozh-2-lipara-mebgal-3x200-g,https://www.e-fresh.gr/en/epidorpio-giaoyrtioy-only-xwris-laktozh-2-lipara-mebgal-3x200-g
 4100149745,"Ice-cream, Vanilla, Cocoa, Strawberry & Hazelnut, Heartmade Kri Kri 3lt",Κρι Κρι,Οικογενειακά,3 lt,l,4.433,,pagwto-banilia-kakao-fraoyla-fystiki-heartmade-kri-kri-3lt,https://www.e-fresh.gr/en/pagwto-banilia-kakao-fraoyla-fystiki-heartmade-kri-kri-3lt
 4100149746,"Ice-cream, Vanilla , Chocolate, Caramel, Banana, Heartmade Kri Kri 3lt",Κρι Κρι,Οικογενειακά,3 lt,l,4.433,,pagwto-banilia-kakao-karamela-mpanana-heartmade-kri-kri-3l,https://www.e-fresh.gr/en/pagwto-banilia-kakao-karamela-mpanana-heartmade-kri-kri-3l
 4100149747,"Ice-cream, Vanilla, Strawberry, Praline, Biscuit Hazelnut, Heartmade Kri Kri, 3lt",Κρι Κρι,Οικογενειακά,3 lt,l,4.433,,pagwto-banilia-fraoyla-pralina-mpiskoto-heartmade-kri-kri-3l,https://www.e-fresh.gr/en/pagwto-banilia-fraoyla-pralina-mpiskoto-heartmade-kri-kri-3l
@@ -5565,7 +5571,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100149927,Chips with Oregano Lay's (70g),Lay's,Πατατάκια,0.07 kg,kg,14.143,,patatakia-riganh-lays-70g,https://www.e-fresh.gr/en/patatakia-riganh-lays-70g
 4100149928,"Chips Sour Cream & Black Pepper, Lay's (120g)",Lay's,Πατατάκια,0.12 kg,kg,16.25,,patatakia-sour-cream-kai-mayro-piperi-lays-120g,https://www.e-fresh.gr/en/patatakia-sour-cream-kai-mayro-piperi-lays-120g
 4100149932,"Spearmint, Helios (60g)",Ήλιος,Δυόσμος,0.03 kg,kg,105,,dyosmos-hlios-60g,https://www.e-fresh.gr/en/dyosmos-hlios-60g
-4100149933,Bar Cookies and Cream Protein Go On Protein 50% (40g),Go On,Μπάρες δημητριακών,0.04 kg,kg,51.5,,mpara-prwteinhs-me-mpiskoto-kai-krema-go-on-protein-50-40g,
+4100149933,Bar Cookies and Cream Protein Go On Protein 50% (40g),Go On,Μπάρες δημητριακών,0.04 kg,kg,36,,mpara-prwteinhs-me-mpiskoto-kai-krema-go-on-protein-50-40g,https://www.e-fresh.gr/en/mpara-prwteinhs-me-mpiskoto-kai-krema-go-on-protein-50-40g
 4100149934,Instant Protein Drink with Chocolate Go On (450g),GO ON,Διάφορα,0.45 kg,kg,32.667,,stigmiaio-rofhma-prwteinhs-me-sokolata-go-on-450g,https://www.e-fresh.gr/en/stigmiaio-rofhma-prwteinhs-me-sokolata-go-on-450g
 4100149935,Go On Instant Protein Drink with Vanilla (450g),GO ON,Διάφορα,0.45 kg,kg,32.667,,stigmiaio-rofhma-prwteinhs-me-banilia-go-on-450g,https://www.e-fresh.gr/en/stigmiaio-rofhma-prwteinhs-me-banilia-go-on-450g
 4100149936,Bar Chocolate with Peanut and Soft Caramel Choco Fun (216g),Go On,Μπάρες δημητριακών,0.216 kg,kg,13.472,,mpara-sokolatas-me-fystiki-kai-malakh-karamela-choco-fun-216g,
@@ -5630,7 +5636,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100150023,"Coriander, Helios (25g)",Ήλιος,Εστραγκόν,0.025 kg,kg,88.8,,koliandros-hlios-25g,https://www.e-fresh.gr/en/koliandros-hlios-25g
 4100150025,Strained Yogurt Total 0% fat Fage (3X200 g),Total,Στραγγιστό,0.6 kg,kg,7.017,,giaoyrti-straggisto-total-0-lipara-fage-3x200-g,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-0-lipara-fage-3x200-g
 4100150026,Strained Yogurt Total 0% fat Fage (500 g),Total,Στραγγιστό,0.5 kg,kg,6,,giaoyrti-straggisto-total-0-lipara-fage-500-g,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-0-lipara-fage-500-g
-4100150027,Strained Yogurt Total 0% fat Fage (1 Kg),Total,Στραγγιστό,1 kg,kg,5.35,,giaoyrti-straggisto-total-0-lipara-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-0-lipara-fage-1-kg
+4100150027,Strained Yogurt Total 0% fat Fage (1 Kg),Total,Στραγγιστό,1 kg,kg,4.35,,giaoyrti-straggisto-total-0-lipara-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-0-lipara-fage-1-kg
 4100150028,"Aniseed Asteroid, Helios (40g)",Ήλιος,Γλυκάνισος,0.03 kg,kg,128,,glykanisos-asteroeidhs-hlios-30g,https://www.e-fresh.gr/en/glykanisos-asteroeidhs-hlios-30g
 4100150029,Strained Yogurt Total 2% fat Pomegranate Raspberry Fage (2X150 g),Total,Με φρούτα,0.3 kg,kg,7.9,,giaoyrti-straggisto-total-2-lipara-rodi-rasmperi-fage-2x150-g,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-2-lipara-rodi-rasmperi-fage-2x150-g
 4100150031,"Finely chopped onion Frozen, Barba Stathis (300 g)",Μπάρμπα Στάθης,"Κρεμμύδι, Πράσσο, Σκόρδο",0.3 kg,kg,7.2,,kremmydi-psilokommeno-katepsygmeno-mparmpa-stathhs-300-g,https://www.e-fresh.gr/en/kremmydi-psilokommeno-katepsygmeno-mparmpa-stathhs-300-g
@@ -5683,8 +5689,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100150133,"Sweetener from Stevia Plant in Liquid, Canderel (205ml)",Canderel,Υποκατάστατο ζάχαρης,0.205 lt,l,19.415,,glykantiko-apo-to-fyto-stevia-se-ygrh-morfh-canderel-205ml,https://www.e-fresh.gr/en/glykantiko-apo-to-fyto-stevia-se-ygrh-morfh-canderel-205ml
 4100150135,"Sweetener with Brown Sugar Substitute in Liquid, Canderel (55ml)",Canderel,Υποκατάστατο ζάχαρης,0.55 lt,l,6.345,,glykantiko-me-ypokatastato-kastanhs-zaxarhs-se-ygrh-morfh-canderel-55ml,https://www.e-fresh.gr/en/glykantiko-me-ypokatastato-kastanhs-zaxarhs-se-ygrh-morfh-canderel-55ml
 4100150136,"NOUNOU Strained Yogurt Dessert PowerBowl 1.8% with Blueberry, Raspberry, Chia and Pumpkin Seeds (2x175g)",ΝΟΥΝΟΥ,Με φρούτα,0.35 kg,kg,7.086,,epidorpio-straggistoy-giaoyrtioy-powerbowl-18-me-myrtilo-batomoyro-chia-kai-kolokythosporo-noynoy-2x175g,https://www.e-fresh.gr/en/epidorpio-straggistoy-giaoyrtioy-powerbowl-18-me-myrtilo-batomoyro-chia-kai-kolokythosporo-noynoy-2x175g
-4100150139,Greek Coffee Meraklis (194g),Segafredo,Ελληνικός,0.194 kg,kg,23.969,,kafes-ellhnikos-meraklhs-194g,https://www.e-fresh.gr/en/kafes-ellhnikos-meraklhs-194g
-4100150140,Kronberg Filter Coffee (250g),Segafredo,Κλασσικός Φίλτρου Καφές,0.194 kg,kg,32.474,,kafes-filtroy-kronberg-250g,https://www.e-fresh.gr/en/kafes-filtroy-kronberg-250g
+4100150139,Greek Coffee Meraklis (194g),Segafredo,Ελληνικός,0.194 kg,kg,19.175,,kafes-ellhnikos-meraklhs-194g,https://www.e-fresh.gr/en/kafes-ellhnikos-meraklhs-194g
+4100150140,Kronberg Filter Coffee (250g),Segafredo,Κλασσικός Φίλτρου Καφές,0.194 kg,kg,25.979,,kafes-filtroy-kronberg-250g,https://www.e-fresh.gr/en/kafes-filtroy-kronberg-250g
 4100150141,Olympos Protein Caramel Pudding (200g),OLYMPOS,Με φρούτα,0.2 kg,kg,9.9,,poytigka-karamela-protein-olympos-200g,https://www.e-fresh.gr/en/poytigka-karamela-protein-olympos-200g
 4100150144,"Lemon Pudding, Olympos Protein Biscuit (200g)",OLYMPOS,Με φρούτα,0.2 kg,kg,9.9,,poytigka-lemoni-mpiskoto-protein-olympos-200g,https://www.e-fresh.gr/en/poytigka-lemoni-mpiskoto-protein-olympos-200g
 4100150145,Protein Olympos Hazelnut Pudding (200g),OLYMPOS,Με φρούτα,0.2 kg,kg,9.9,,poytigka-foyntoyki-protein-olympos-200g,https://www.e-fresh.gr/en/poytigka-foyntoyki-protein-olympos-200g
@@ -5815,8 +5821,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100150575,"Cereals, Nesquik, Nestle (500g)",Nesquik,Παιδικά,0.5 kg,kg,9.06,,dhmhtriaka-nesquik-nestle-500g,https://www.e-fresh.gr/en/dhmhtriaka-nesquik-nestle-500g
 4100150582,Hot Sauce Original Cholula (150ml),Cholula,Για κρέας,0.15 lt,l,34.6,,saltsa-kayterh-original-cholula-150ml-1,https://www.e-fresh.gr/en/saltsa-kayterh-original-cholula-150ml-1
 4100150583,Cholula Chili and Garlic Hot Sauce (150ml),Cholula,Για κρέας,0.15 lt,l,34.6,,saltsa-kayterh-me-tsili-kai-skordo-cholula-150ml-1,https://www.e-fresh.gr/en/saltsa-kayterh-me-tsili-kai-skordo-cholula-150ml-1
-4100150585,"Biscotti with Almond and Olive Oil, To Manna (110g)",Το Μάννα,Γλυκά,0.11 kg,kg,23.636,,biscotti-me-amygdalo-kai-elaiolado-to-manna-110g,
-4100150586,"Biscotti with Chocolate Chips, To Manna (110g)",Το Μάννα,Γλυκά,0.11 kg,kg,22.636,,biscotti-me-kommatia-sokolatas-to-manna-160g-1,
+4100150585,"Biscotti with Almond and Olive Oil, To Manna (110g)",Το Μάννα,Γλυκά,0.11 kg,kg,23.636,,biscotti-me-amygdalo-kai-elaiolado-to-manna-110g,https://www.e-fresh.gr/en/biscotti-me-amygdalo-kai-elaiolado-to-manna-110g
+4100150586,"Biscotti with Chocolate Chips, To Manna (110g)",Το Μάννα,Γλυκά,0.11 kg,kg,22.636,,biscotti-me-kommatia-sokolatas-to-manna-160g-1,https://www.e-fresh.gr/en/biscotti-me-kommatia-sokolatas-to-manna-160g-1
 4100150587,"Pasta for Kids, Bluey, Melissa Pasta kids (400 g)",Melissa,Παιδικά,0.4 kg,kg,3.35,,zymarika-gia-paidia-bluey-melissa-pasta-kids-400-g,https://www.e-fresh.gr/en/zymarika-gia-paidia-bluey-melissa-pasta-kids-400-g
 4100150588,"Pasta for Kids, Paw Patrol, Melissa Pasta kids (400 g)",Melissa,Παιδικά,0.4 kg,kg,3.05,,zymarika-gia-paidia-paw-patrol-melissa-pasta-kids-400-g,https://www.e-fresh.gr/en/zymarika-gia-paidia-paw-patrol-melissa-pasta-kids-400-g
 4100150589,"Pasta for Kids, Peppa Pig, Melissa Pasta kids (400 g)",Melissa,Παιδικά,0.4 kg,kg,3.35,,zymarika-gia-paidia-peppa-pig-melissa-pasta-kids-400-g,https://www.e-fresh.gr/en/zymarika-gia-paidia-peppa-pig-melissa-pasta-kids-400-g
@@ -5837,7 +5843,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100150618,"Cinnamon Roll with Vanilla Cream Filling, Panini (100g)",Panini,Κρουασάν,0.1 kg,kg,10.9,,rolo-kanelas-me-gemish-krema-banilia-panini-100g,https://www.e-fresh.gr/en/rolo-kanelas-me-gemish-krema-banilia-panini-100g
 4100150619,"Croissant Dolce with Hazelnut Praline Filling, Panini (150g)",Dolce,Κρουασάν,0.15 kg,kg,8.533,,kroyasan-me-gemish-pralina-foyntoyki-panini-dolce-150g,
 4100150621,"Croissant 2-in-1 (Croissant-Brioche) Dolce with Cocoa Cream Filling, Panini (104g)",Dolce,Κρουασάν,0.104 kg,kg,9.519,,kroyasan-2-se-1-kroyasan-tsoyreki-me-gemish-krema-kakao-panini-dolce-104g,https://www.e-fresh.gr/en/kroyasan-2-se-1-kroyasan-tsoyreki-me-gemish-krema-kakao-panini-dolce-104g
-4100150624,"Organic Onions Special for Greek Stew (minimum weight 1,450 Kg)",Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.45 kg,kg,1.648,,kremmydia-eidika-gia-stifado-ellhnika-elaxisto-baros-1450-kg,
+4100150624,"Organic Onions Special for Greek Stew (minimum weight 1,450 Kg)",Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.45 kg,kg,1.648,,kremmydia-eidika-gia-stifado-ellhnika-elaxisto-baros-1450-kg,https://www.e-fresh.gr/en/kremmydia-eidika-gia-stifado-ellhnika-elaxisto-baros-1450-kg
 4100150626,"Croissant Dolce with White Cream Cookie Filling, Panini (104g)",Dolce,Κρουασάν,0.104 kg,kg,9.519,,kroyasan-me-gemish-leykh-krema-mpiskoto-panini-dolce-104g,
 4100150627,"Croissant Dolce with Buono Praline and Hazelnut Praline Filling, Panini (150g)",Dolce,Κρουασάν,0.15 kg,kg,8.533,,kroyasan-me-gemish-pralina-buono-kai-pralina-foyntoyki-panini-dolce-150g,
 4100150628,"Soft Cookie with Vanilla Flavor and Black Chocolate Chips, Panini (80g)",Panini,Κρουασάν,0.08 kg,kg,12.375,,malako-mpiskoto-me-geysh-banilia-kai-kommatia-mayrhs-sokolatas-panini-80g,https://www.e-fresh.gr/en/malako-mpiskoto-me-geysh-banilia-kai-kommatia-mayrhs-sokolatas-panini-80g
@@ -5905,6 +5911,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100150750,Polito Rice Flour Mevghal (175g),Μεβγάλ,Ρυζόγαλο,1.75 kg,kg,0.571,,politiko-ryzogalo-mebgal-175g,https://www.e-fresh.gr/en/politiko-ryzogalo-mebgal-175g
 4100150751,Coffee filters size 4 Jacqmotte (40 pcs),Jacqmotte,Καφές Φίλτρου,40 pcs,piece,0.026,,,
 4100150752,"Organic Onions Special for Greek Stew (minimum weight 1,6Kg)",Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.6 kg,kg,1.65,,kremmydia-biologika-eidika-gia-stifado-ellhnika-elaxisto-baros-16kg,https://www.e-fresh.gr/en/kremmydia-biologika-eidika-gia-stifado-ellhnika-elaxisto-baros-16kg
+4100150754,Organic Greek Endives (minimum weight 300g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.3 kg,kg,3.4,,biologika-antidia-ellhnika-elaxisto-baros-300g,https://www.e-fresh.gr/en/biologika-antidia-ellhnika-elaxisto-baros-300g
 4100150755,Organic Greek Endives (minimum weight 450g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.45 kg,kg,3.489,,biologika-antidia-ellhnika-elaxisto-baros-450g,
 4100150756,"Crunchy Cereal with Banana and Chocolate, Sante (350g)",Sante,Δημητριακά,0.35 kg,kg,10.657,,dhmhtriaka-crunchy-me-mpanana-kai-sokolata-sante-350g,https://www.e-fresh.gr/en/dhmhtriaka-crunchy-me-mpanana-kai-sokolata-sante-350g
 4100150757,"Crunchy Cereal with Fruits, Sante (350g)",Sante,Δημητριακά,0.35 kg,kg,10.657,,dhmhtriaka-crunchy-me-froyta-sante-350g,https://www.e-fresh.gr/en/dhmhtriaka-crunchy-me-froyta-sante-350g
@@ -5941,6 +5948,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100150805,Advent Calendar Where's Wally Marks & Spencer (24 psc/80g),Marks & Spencer,Σοκολατάκια,0.08 kg,kg,63.375,,hmerologio-antistrofhs-metrhshs-gia-ta-xristoygenna-me-24-sokolatakia-galaktos-marks-spencer-80g,https://www.e-fresh.gr/en/hmerologio-antistrofhs-metrhshs-gia-ta-xristoygenna-me-24-sokolatakia-galaktos-marks-spencer-80g
 4100150807,Back Bacon Smoked Mutevelis (140gr),Μουτεβελής,Μπέικον,0.14 kg,kg,27.0,,back-bacon-kapnisto-moytebelhs-140gr,https://www.e-fresh.gr/en/back-bacon-kapnisto-moytebelhs-140gr
 4100150808,"Espresso Capsules pumpkin spice, L'OR (10pcs)",L'OR,Κάψουλες,10 pcs,piece,0.499,,kapsoyles-espresso-pumpkin-spice-lor-10tem,https://www.e-fresh.gr/en/kapsoyles-espresso-pumpkin-spice-lor-10tem
+4100150811,"Organic Onions Special for Greek Stew (minimum weight 1,350 Kg)",Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.35 kg,kg,1.652,,kremmydia-biologika-eidika-gia-stifado-ellhnika-elaxisto-baros-1350-kg,https://www.e-fresh.gr/en/kremmydia-biologika-eidika-gia-stifado-ellhnika-elaxisto-baros-1350-kg
 4100150812,"Tea, Yellow Label Lipton (25 sachets x 1.5 g)",Lipton,Μαύρο,0.038 kg,kg,62.368,,tsai-yellow-label-lipton-25-fak-x-15-g,https://www.e-fresh.gr/en/tsai-yellow-label-lipton-25-fak-x-15-g
 4100150814,"Organic Onions Special for Greek Stew (minimum weight 1,750 Kg)",Bio Plus,"Πατάτες, Κρεμμύδια, Σκόρδα",1.75 kg,kg,1.651,,kremmydia-biologika-eidika-gia-stifado-ellhnika-elaxisto-baros-1750-kg,
 4100150816,"Farina Family Pack, Red, Jotis (3x500g)",Γιώτης,Φαρίνα,1.5 kg,kg,1.387,,farina-kokkinh-oikogeneiakh-syskeyasia-giwths-3x500g,https://www.e-fresh.gr/en/farina-kokkinh-oikogeneiakh-syskeyasia-giwths-3x500g
@@ -5973,7 +5981,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100150912,"Crackers with Sesame and Sea Salt, Wasa (235g)",Wasa,Κράκερς,0.235 kg,kg,13.404,,krakers-me-soysami-kai-thalssino-alati-wasa-235g,https://www.e-fresh.gr/en/krakers-me-soysami-kai-thalssino-alati-wasa-235g
 4100150913,"Delicate Protein Crisp, Wasa (200g)",Wasa,Φρυγανιές,0.2 kg,kg,16,,fryganies-prwteinhs-wasa-200g,https://www.e-fresh.gr/en/fryganies-prwteinhs-wasa-200g
 4100150914,"Tyrovouties light, La Vache Qui Rit (140 g)",La vache qui rit,Κρεμώδη & Αλειφόμενα,0.14 kg,kg,20.5,,tyroboyties-light-la-vache-qui-rit-140-g,https://www.e-fresh.gr/en/tyroboyties-light-la-vache-qui-rit-140-g
-4100150915,Yogurt Strained Total without lactose 2% fat Fage (1 kg),Total,Στραγγιστό,1 kg,kg,5.65,,giaoyrti-straggisto-total-xwris-laktozh-2-lipara-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-xwris-laktozh-2-lipara-fage-1-kg
+4100150915,Yogurt Strained Total without lactose 2% fat Fage (1 kg),Total,Στραγγιστό,1 kg,kg,4.65,,giaoyrti-straggisto-total-xwris-laktozh-2-lipara-fage-1-kg,https://www.e-fresh.gr/en/giaoyrti-straggisto-total-xwris-laktozh-2-lipara-fage-1-kg
 4100150916,Fruits Strained Yogurt Dessert Vanilla Fage (380 g),Fruyo,Με φρούτα,0.38 kg,kg,8.263,,epidorpio-straggistoy-giaoyrtioy-fruits-banilia-fage-380-g,https://www.e-fresh.gr/en/epidorpio-straggistoy-giaoyrtioy-fruits-banilia-fage-380-g
 4100150917,Fruits Strained Yogurt Dessert Strawberry Fage (380 g),Fruyo,Με φρούτα,0.38 kg,kg,8.263,,epidorpio-straggistoy-giaoyrtioy-fruits-fraoyla-fage-380-g,https://www.e-fresh.gr/en/epidorpio-straggistoy-giaoyrtioy-fruits-fraoyla-fage-380-g
 4100150918,Protein Biscuits Soft Kings (160g),Soft Kings,Cookies,0.16 kg,kg,17.812,,mpiskota-prwteinhs-soft-kings-160g,https://www.e-fresh.gr/en/mpiskota-prwteinhs-soft-kings-160g
@@ -6352,7 +6360,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100151727,"Pre-boiled Headless Shrimp 26/30, 7 Thalasses (340g)",7 Thalasses,Γαρίδες & Όστρακα,0.425 kg,kg,15.882,,garides-probrasmenes-akefales-2630-7-thalasses-340g,https://www.e-fresh.gr/en/garides-probrasmenes-akefales-2630-7-thalasses-340g
 4100151728,Seafood mix 7 Thalasses (400g),7 Thalasses,Έτοιμα Γεύματα Ψαριών & Θαλασσινών,0.4 kg,kg,11.25,,meigma-thalassinwn-7-thalasses-400g,https://www.e-fresh.gr/en/meigma-thalassinwn-7-thalasses-400g
 4100151729,"Yoghurt dessert Frutomaniacs with Banana, Mevgal (2x140g)",Μεβγάλ,Παιδικό,0.28 kg,kg,7.929,,epidorpio-giaoyrtioy-mpanana-frutomaniacs-mebgal-2x140g,https://www.e-fresh.gr/en/epidorpio-giaoyrtioy-mpanana-frutomaniacs-mebgal-2x140g
-4100151732,"Yoghurt dessert Frutomaniacs with Strawberry, Mevgal (2x140g)",Μεβγάλ,Παιδικό,0.28 kg,kg,7.929,,epidorpio-giaoyrtioy-fraoyla-frutomaniacs-mebgal-2x140g,https://www.e-fresh.gr/en/epidorpio-giaoyrtioy-fraoyla-frutomaniacs-mebgal-2x140g
+4100151732,"Yoghurt dessert Frutomaniacs with Strawberry, Mevgal (2x140g)",Μεβγάλ,Παιδικό,0.28 kg,kg,8.321,,epidorpio-giaoyrtioy-fraoyla-frutomaniacs-mebgal-2x140g,https://www.e-fresh.gr/en/epidorpio-giaoyrtioy-fraoyla-frutomaniacs-mebgal-2x140g
 4100151736,"FGrozen Asian Seabass (Barramundi) Fillet Skin on, Pescanova (450g)",Pescanova,Ψάρι φιλέτο,0.45 kg,kg,23.289,,perka-barramundi-fileto-me-derma-pescanova-450g,https://www.e-fresh.gr/en/perka-barramundi-fileto-me-derma-pescanova-450g
 4100151739,Tzatziki Ambrosia (250g),Αμβροσία,Σαλάτες & Αλοιφές,0.25 kg,kg,6.6,,tzatziki-ambrosia-250g,https://www.e-fresh.gr/en/tzatziki-ambrosia-250g
 4100151740,Russian Salad Ambrosia (250 g),Αμβροσία,Σαλάτες & Αλοιφές,0.25 kg,kg,6.6,,salata-rwsikh-ambrosia-250-g,https://www.e-fresh.gr/en/salata-rwsikh-ambrosia-250-g
@@ -6702,7 +6710,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100152294,Alterra Frozen Broccoli Florets (750g),Alterra,Φασολάκια,0.75 kg,kg,5.72,,mprokolo-anthos-katepsygmeno-alterra-750g,https://www.e-fresh.gr/en/mprokolo-anthos-katepsygmeno-alterra-750g
 4100152295,Alterra Frozen Artichokes a la Politaine (1 kg),Alterra,Αρακάς,1 kg,kg,6.72,,agkinares-ala-polita-katepsygmenes-alterra-1-kg,https://www.e-fresh.gr/en/agkinares-ala-polita-katepsygmenes-alterra-1-kg
 4100152296,Alterra Frozen Cooked Peas (1 kg),Alterra,Αρακάς,1 kg,kg,5.3,,arakas-mageireytos-katepsygmenos-alterra-1-kg,https://www.e-fresh.gr/en/arakas-mageireytos-katepsygmenos-alterra-1-kg
-4100152297,Chocolate filles with peanut butter with Reese's (39.5g),Reese's,Γάλακτος,0.042 kg,kg,2.381,,sokolata-galaktos-me-fystikoboytyro-reeses-395-g,https://www.e-fresh.gr/en/sokolata-galaktos-me-fystikoboytyro-reeses-395-g
+4100152297,Chocolate filles with peanut butter with Reese's (39.5g),Reese's,Γάλακτος,0.042 kg,kg,29.524,,sokolata-galaktos-me-fystikoboytyro-reeses-395-g,https://www.e-fresh.gr/en/sokolata-galaktos-me-fystikoboytyro-reeses-395-g
 4100152298,Alterra Frozen Spetsofai Giants (750 g),Alterra,Αρακάς,0.75 kg,kg,9.04,,gigantes-spetsofai-katepsygmenoi-alterra-750-g,https://www.e-fresh.gr/en/gigantes-spetsofai-katepsygmenoi-alterra-750-g
 4100152299,Alterra Frozen Kids’ Meals: Bolognese with Pasta (500g),Alterra,Αρακάς,0.5 kg,kg,13.54,,bolognese-me-zymarika-kids-meals-katepsygmenh-alterra-500g,https://www.e-fresh.gr/en/bolognese-me-zymarika-kids-meals-katepsygmenh-alterra-500g
 4100152300,Alterra Frozen Kids’ Meals: Chicken Meatballs with Vegetables and Fried Potatoes (500g),Alterra,Αρακάς,0.5 kg,kg,13.1,,keftedakia-kotopoylo-me-laxanika-kai-patates-thganhtes-kids-meals-katepsygmena-alterra-500g,https://www.e-fresh.gr/en/keftedakia-kotopoylo-me-laxanika-kai-patates-thganhtes-kids-meals-katepsygmena-alterra-500g
@@ -6721,7 +6729,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100152319,"Black Lumpfish Roe, Labeyrie (80g)",Labeyrie,Αυγά ψαριών,0.08 kg,kg,80.75,,ayga-psariwn-mayroy-kyklopteroy-labeyrie-80g,https://www.e-fresh.gr/en/ayga-psariwn-mayroy-kyklopteroy-labeyrie-80g
 4100152320,"Salmon Roe, Labeyrie (80g)",Labeyrie,Αυγά ψαριών,0.08 kg,kg,234.625,,gnhsia-ayga-solomoy-labeyrie-80g,https://www.e-fresh.gr/en/gnhsia-ayga-solomoy-labeyrie-80g
 4100152321,Gourmet Organic Atlantic Smoked Salmon Labeyrie (75g),Labeyrie,Ψάρια καπνιστά,0.075 kg,kg,129.333,,biologikos-kapnistos-solomos-atlantikoy-gourmet-organic-labeyrie-75g,https://www.e-fresh.gr/en/biologikos-kapnistos-solomos-atlantikoy-gourmet-organic-labeyrie-75g
-4100152322,Organic Greek Fuji Apples (minimum weight 750g),Bio Plus,Μήλα,0.75 kg,kg,5.493,,mhla-fuji-biologika-ellhnika-elaxisto-baros-750g,
+4100152322,Organic Greek Fuji Apples (minimum weight 750g),Bio Plus,Μήλα,0.75 kg,kg,5.493,,mhla-fuji-biologika-ellhnika-elaxisto-baros-750g,https://www.e-fresh.gr/en/mhla-fuji-biologika-ellhnika-elaxisto-baros-750g
 4100152326,La Bottega della Torta Lemon Flavoured Cake (400g),La Bottega della Torta,Κέικ,0.4 kg,kg,8.9,,keik-me-geysh-lemoni-la-bottega-della-torta-400g,https://www.e-fresh.gr/en/keik-me-geysh-lemoni-la-bottega-della-torta-400g
 4100152327,La Bottega della Torta Chocolate Flavoured Cake (400g),La Bottega della Torta,Κέικ,0.4 kg,kg,8.9,,keik-me-geysh-sokolatas-la-bottega-della-torta-400g,https://www.e-fresh.gr/en/keik-me-geysh-sokolatas-la-bottega-della-torta-400g
 4100152328,Asolo Dolce Paste de Tegam (200g),Asolo Dolce,Σφολιατίνες,0.2 kg,kg,7.35,,sfoliatines-asolo-dolce-200g,https://www.e-fresh.gr/en/sfoliatines-asolo-dolce-200g
@@ -6746,7 +6754,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100152347,Chips With BBQ Χωρίς Γλουτένη Crunchy Waves Jumbo (90 g),Jumbo,Πατατάκια,0.09 kg,kg,12.222,,tsips-me-bbq-xwris-gloytenh-crunchy-waves-jumbo-90-g,https://www.e-fresh.gr/en/tsips-me-bbq-xwris-gloytenh-crunchy-waves-jumbo-90-g
 4100152349,Aoste natural-flavoured bite sized salami (120 g),Aoste,Premium Αλλαντικά,0.12 kg,kg,38.417,,salamia-se-mpoykies-me-geysh-fysikh-aoste-120-g,https://www.e-fresh.gr/en/salamia-se-mpoykies-me-geysh-fysikh-aoste-120-g
 4100152350,Bortolotti Parmesan Reggiano-flavoured salami (160 g),Bortolotti,Premium Αλλαντικά,0.16 kg,kg,31.5,,salami-me-geysh-parmezana-reggiano-bortolotti-160-g,https://www.e-fresh.gr/en/salami-me-geysh-parmezana-reggiano-bortolotti-160-g
-4100152352,Organic Greek Fuji Apples (minimum weight 800g),Bio Plus,Μήλα,0.8 kg,kg,5.5,,mhla-fuji-biologika-ellhnika-elaxisto-baros-800g,
+4100152352,Organic Greek Fuji Apples (minimum weight 800g),Bio Plus,Μήλα,0.8 kg,kg,5.5,,mhla-fuji-biologika-ellhnika-elaxisto-baros-800g,https://www.e-fresh.gr/en/mhla-fuji-biologika-ellhnika-elaxisto-baros-800g
 4100152353,"Chestnut Cream, Gourmet Selection (325g)",Gourmet Selection,Καρύδια & Κάστανα,0.325 kg,kg,14.123,,krema-kastanoy-gourmet-selection-325g,
 4100152354,Organic Greek Fuji Apples (minimum weight 850g),Bio Plus,Μήλα,0.85 kg,kg,5.494,,mhla-fuji-biologika-ellhnika-elaxisto-baros-850g,
 4100152355,Organic Greek Strawberry Grapes (750g),Bio Plus,Σταφύλια,0.75 kg,kg,5.493,,,
@@ -6862,6 +6870,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4100152522,Mevgal Traditional Sheep's Milk Yogurt (200g),Μεβγάλ,Πρόβειο,0.2 kg,kg,8.35,,giaoyrti-probeio-paradosiako-mebgal-200g,https://www.e-fresh.gr/en/giaoyrti-probeio-paradosiako-mebgal-200g
 4100152525,Organic Greek Wild Greens (minimum weight 300g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.3 kg,kg,2.6,,xorta-goylia-biologika-ellhnika-elaxisto-baros-300g,https://www.e-fresh.gr/en/xorta-goylia-biologika-ellhnika-elaxisto-baros-300g
 4100152526,Organic Greek Beets with Leaves (minimum weight 250g),Bio Plus,"Χόρτα, Παντζάρια, Σπανάκι",0.25 kg,kg,3,,pantzaria-bolboi-biologika-ellhnika-elaxisto-baros-250g,https://www.e-fresh.gr/en/pantzaria-bolboi-biologika-ellhnika-elaxisto-baros-250g
+4100152531,"Organic Greek Plum tomatoes, Lobello type (min. weight 200g)",Βιοαγρός,"Αγγούρια, Τομάτες",0.2 kg,kg,7.5,,tomatinia-belanidi-biologika-ellhnika-elaxisto-baros-200g-2,https://www.e-fresh.gr/en/tomatinia-belanidi-biologika-ellhnika-elaxisto-baros-200g-2
 4100152545,Organic Greek Cucumber (1 pc.),Βιοαγρός,"Αγγούρια, Τομάτες",1 pcs,piece,2.05,,aggoyri-biologiko-ellhniko-1-tem-3,https://www.e-fresh.gr/en/aggoyri-biologiko-ellhniko-1-tem-3
 4110000328,"Venus Spa Breeze Replacement Blades, Gillette, 2 packs -4 (2Χ4 pcs)",Gillette,Ξυραφάκια,8 pcs,piece,3.172,,antallaktika-xyrafakia-venus-spa-breeze-gillette-2-sysk-4-2x4tem,https://www.e-fresh.gr/en/antallaktika-xyrafakia-venus-spa-breeze-gillette-2-sysk-4-2x4tem
 4110000329,"Venus Replacement Blades, Gillette, 2 packs -4 (2Χ4 pcs)",Gillette,Ξυραφάκια,8 pcs,piece,2.623,,antallaktika-xyrafakia-venus-gillette-2sysk-42x4tem,https://www.e-fresh.gr/en/antallaktika-xyrafakia-venus-gillette-2sysk-42x4tem
@@ -6992,6 +7001,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4110010637,Combo Essex Multi Laundry Detergent (75cups) & Kampos Rol Concentrated Fabric Softener (900ml),Essex,Απορρυπαντικά Πλυντηρίου σε Υγρό,2 pcs,piece,4.66,,combo-aporrypantiko-plynthrioy-royxwn-essex-multi-75-mez-sympyknwmeno-malaktiko-royxwn-kampos-rol-900ml,https://www.e-fresh.gr/en/combo-aporrypantiko-plynthrioy-royxwn-essex-multi-75-mez-sympyknwmeno-malaktiko-royxwn-kampos-rol-900ml
 4110010638,Combo Planet Baby Baby Detergent (3pcs),Planet Baby,Υγρά Βρεφικά Απορρυπαντικά,3 pcs,piece,4.353,,combo-brefikwn-aporrypantikwn-planet-baby-3tem,https://www.e-fresh.gr/en/combo-brefikwn-aporrypantikwn-planet-baby-3tem
 4110010639,Combo Planet Dishwashing Detergent (3pcs),Planet,Υγρό,3 pcs,piece,3.22,,combo-aporrypantikwn-piatwn-planet-3tem,https://www.e-fresh.gr/en/combo-aporrypantikwn-piatwn-planet-3tem
+4110010641,"Pasta Sauce, Basil and Mozzarella, Barilla (190g) 2pcs -1€",Barilla,Για ζυμαρικά,0.38 kg,kg,16.737,,saltsa-pesto-basilikos-kai-motsarela-barilla-190g-ta-2tem-1,https://www.e-fresh.gr/en/saltsa-pesto-basilikos-kai-motsarela-barilla-190g-ta-2tem-1
 4110010644,"Bean snack with sweet paprika, Palse (3x28g) 2+1 free",Palse,Κουκιά,0.084 kg,kg,23.571,,snak-apo-koykia-me-glykia-paprika-palse-3x28g-21-dwro,https://www.e-fresh.gr/en/snak-apo-koykia-me-glykia-paprika-palse-3x28g-21-dwro
 4110010645,"Snack of peas with salt and pepper, Palse (3x28gr) 2+1 free",Palse,Superfoods,0.084 kg,kg,23.571,,snak-apo-araka-me-alati-kai-piperi-palse-3x28gr-21-dwro,
 4110010646,"Snacks made of peas, beans & corn spicy remix Palse (3x28g) 2+1 free",Palse,Superfoods,0.084 kg,kg,23.571,,snak-apo-araka-koykia-kalampoki-spicy-remix-palse-3x28g-21-dwro,https://www.e-fresh.gr/en/snak-apo-araka-koykia-kalampoki-spicy-remix-palse-3x28g-21-dwro
@@ -7059,7 +7069,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200000519,"Fruit drink, Energy 7 Blue, Ivi (1 lt)",Ήβη,Εκτός ψυγείου,1 lt,l,2.73,,xymos-energy-7-blue-hbh-1-lt,
 4200000534,"Mineral Water, Contrex (6x500 ml)",Contrex,Μεταλλικά & Επιτραπέζια Νερά,3 lt,l,1.32,,nero-fysiko-metalliko-contrex-6x500-ml,https://www.e-fresh.gr/en/nero-fysiko-metalliko-contrex-6x500-ml
 4200000535,"Mineral Water, Contrex (6x1 lt)",Contrex,Μεταλλικά & Επιτραπέζια Νερά,6 lt,l,0.99,,nero-fysiko-metalliko-contrex-6x1-lt,https://www.e-fresh.gr/en/nero-fysiko-metalliko-contrex-6x1-lt
-4200000536,"Mineral Water, Panna (750 ml)",Panna,Μεταλλικά & Επιτραπέζια Νερά,0.75 lt,l,2.333,,nero-fysiko-metalliko-panna-750-ml,
+4200000536,"Mineral Water, Panna (750 ml)",Panna,Μεταλλικά & Επιτραπέζια Νερά,0.75 lt,l,2.333,,nero-fysiko-metalliko-panna-750-ml,https://www.e-fresh.gr/en/nero-fysiko-metalliko-panna-750-ml
 4200000537,"Mineral Water, Carbonated, San Pellegrino (750 ml)",San Pellegrino,Χωρίς γεύση,0.75 lt,l,2.08,,nero-fysiko-metalliko-anthrakoyxo-san-pellegrino-750-ml,https://www.e-fresh.gr/en/nero-fysiko-metalliko-anthrakoyxo-san-pellegrino-750-ml
 4200000538,"Mineral Water, Carbonated, San Pellegrino (6x250 ml)",San Pellegrino,Χωρίς γεύση,1.5 lt,l,4.4,,nero-fysiko-metalliko-anthrakoyxo-san-pellegrino-6x250-ml,
 4200000540,Water Natural Mineral Carbonated San Pellegrino (500 ml),San Pellegrino,Χωρίς γεύση,0.5 lt,l,1.9,,nero-fysiko-metalliko-anthrakoyxo-san-pellegrino-500-ml-1,https://www.e-fresh.gr/en/nero-fysiko-metalliko-anthrakoyxo-san-pellegrino-500-ml-1
@@ -7103,7 +7113,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200000912,"Ouzo, Babatzim (700 ml)",Μπαμπατζίμ,Ούζο,0.7 lt,l,15.857,,oyzo-mpampatzim-700-ml,https://www.e-fresh.gr/en/oyzo-mpampatzim-700-ml
 4200000914,Ouzo anise Babatzim (200 ml),Μπαμπατζίμ,"Τσίπουρο, Τσικουδιά & Άλλα Αποστάγματα",0.2 lt,l,22,,tsipoyro-me-glykaniso-mpampatzim-200-ml,https://www.e-fresh.gr/en/tsipoyro-me-glykaniso-mpampatzim-200-ml
 4200000917,"Tsipouro without Aniseed, Babatzim (200 ml)",Μπαμπατζίμ,"Τσίπουρο, Τσικουδιά & Άλλα Αποστάγματα",0.2 lt,l,22,,tsipoyro-xwris-glykaniso-mpampatzim-200-ml,https://www.e-fresh.gr/en/tsipoyro-xwris-glykaniso-mpampatzim-200-ml
-4200000918,"Tsipouro without Aniseed, Babatzim (700 ml)",Μπαμπατζίμ,"Τσίπουρο, Τσικουδιά & Άλλα Αποστάγματα",0.7 lt,l,21.143,,tsipoyro-xwris-glykaniso-mpampatzim-700-ml,
+4200000918,"Tsipouro without Aniseed, Babatzim (700 ml)",Μπαμπατζίμ,"Τσίπουρο, Τσικουδιά & Άλλα Αποστάγματα",0.7 lt,l,21.143,,tsipoyro-xwris-glykaniso-mpampatzim-700-ml,https://www.e-fresh.gr/en/tsipoyro-xwris-glykaniso-mpampatzim-700-ml
 4200000959,"Ap?ritif, Bianco Martini (1 lt)",Martini,Απεριτίφ & Χωνευτικά,1 lt,l,11.85,,aperitif-bianco-martini-1-lt,https://www.e-fresh.gr/en/aperitif-bianco-martini-1-lt
 4200000960,"Ap?ritif, Martini Rosso Vermouth (1 lt)",Martini,Απεριτίφ & Χωνευτικά,1 lt,l,11.9,,aperitif-martini-rosso-vermouth-1-lt,https://www.e-fresh.gr/en/aperitif-martini-rosso-vermouth-1-lt
 4200000964,White Wine Sparkling Prosecco Martini (750 ml),Martini,Αφρώδεις Οίνοι,0.75 lt,l,12.653,,oinos-leykos-afrwdhs-prosecco-martini-750-ml,https://www.e-fresh.gr/en/oinos-leykos-afrwdhs-prosecco-martini-750-ml
@@ -7407,7 +7417,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200002783,"Beer can, Mamos (4x500 ml)",Mamos,Μπύρες Pils,2 lt,l,3.3,,mpyra-koyti-mamos-4x500-ml,https://www.e-fresh.gr/en/mpyra-koyti-mamos-4x500-ml
 4200002784,"Beer cans, 6 pcs 4+2 extra Fischer (6x330 ml)",Mamos,Μπύρες Pils,0.5 lt,l,3.28,,mpyra-koyti-mamos-500-ml,https://www.e-fresh.gr/en/mpyra-koyti-mamos-500-ml
 4200002786,"Orangeade, can, Fanta (6x330 ml)",Fanta,Με ζάχαρη,0.33 lt,l,2.485,,portokalada-xwris-anthrakiko-koyti-fanta-330-ml-1,https://www.e-fresh.gr/en/portokalada-xwris-anthrakiko-koyti-fanta-330-ml-1
-4200002788,"Pink grapefruit soda, Three Cents (200 ml)",Three Cents,Με ζάχαρη,0.2 lt,l,7.3,,anapsyktiko-pink-grapefruit-soda-three-cents-200-ml,
+4200002788,"Pink grapefruit soda, Three Cents (200 ml)",Three Cents,Με ζάχαρη,0.2 lt,l,7.3,,anapsyktiko-pink-grapefruit-soda-three-cents-200-ml,https://www.e-fresh.gr/en/anapsyktiko-pink-grapefruit-soda-three-cents-200-ml
 4200002799,Kombucha 'Ginger/ Lemon' (400ml),Captain Kombucha,Με ζάχαρη,0.4 lt,l,6.875,,biologiko-anthrakoyxo-poto-me-geysh-ginger-lemoni-captain-kombucha-400-ml,https://www.e-fresh.gr/en/biologiko-anthrakoyxo-poto-me-geysh-ginger-lemoni-captain-kombucha-400-ml
 4200002800,Kombucha 'Coconut Summer Beach' (400ml),Captain Kombucha,Με ζάχαρη,0.4 lt,l,6.875,,biologiko-anthrakoyxo-poto-me-geysh-karyda-captain-combucha-400-ml,https://www.e-fresh.gr/en/biologiko-anthrakoyxo-poto-me-geysh-karyda-captain-combucha-400-ml
 4200002801,Kombucha 'California Raspberry' (400ml),Captain Kombucha,Με ζάχαρη,0.4 lt,l,6.875,,biologiko-anthrakoyxo-poto-me-geysh-smeoyro-captain-kombucha-400ml,https://www.e-fresh.gr/en/biologiko-anthrakoyxo-poto-me-geysh-smeoyro-captain-kombucha-400ml
@@ -7423,6 +7433,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200003134,"Liqueur, Baileys (700 ml)",Belsazar,Fine Drinking,0.75 lt,l,19.6,,bermoyt-belsazar-white-750-ml,https://www.e-fresh.gr/en/bermoyt-belsazar-white-750-ml
 4200003135,"Liqueur, Baileys (700 ml)",Belsazar,Απεριτίφ & Χωνευτικά,0.75 lt,l,15.44,,bermoyt-belsazar-rose-750-ml,
 4200003224,"Carbonated water, 4 pcs, Mastiqua (4x330 ml)",Mastiqua,Με γεύση φρούτων,1.32 lt,l,3.409,,nero-anthrakoyxo-4-tem-mastiqua-4x330-ml-31-dwro,
+4200003228,"White Wine, Akres, Domaine Skouras (750 ml)",Κτήμα Σκούρας,Λευκά Κρασιά,1.5 lt,l,17.667,,oinos-leykos-armyra-kthma-skoyras-2x750-ml,https://www.e-fresh.gr/en/oinos-leykos-armyra-kthma-skoyras-2x750-ml
 4200003301,"Gin, Hendrick's (700 ml)",Hendrick's,Fine Drinking,0.7 lt,l,57,,tzin-hendricks-700-ml,https://www.e-fresh.gr/en/tzin-hendricks-700-ml
 4200003339,"Coca-Cola, can (6x150 ml)",Coca Cola,Με ζάχαρη,0.9 lt,l,5.467,,coca-cola-koyti-6x150-ml,https://www.e-fresh.gr/en/coca-cola-koyti-6x150-ml
 4200003341,"Coca-Cola zero, can, (6x150 ml)",Coca Cola,Με ζάχαρη,0.9 lt,l,5.444,,coca-cola-zero-koyti-6x150-ml,https://www.e-fresh.gr/en/coca-cola-zero-koyti-6x150-ml
@@ -7593,6 +7604,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200015664,CoolVit Active Vitamin Water (500ml),COOLVIT,Βιταμινούχα Νερά,0.5 lt,l,3.8,,coolvit-vitamin-water-active-500ml,https://www.e-fresh.gr/en/coolvit-vitamin-water-active-500ml
 4200015665,CoolVit Sport Vitamin Water (500ml),COOLVIT,Βιταμινούχα Νερά,0.5 lt,l,3.8,,coolvit-vitamin-water-sport-500ml,https://www.e-fresh.gr/en/coolvit-vitamin-water-sport-500ml
 4200015668,"Carbonated Mineral Water with mastiha flavour, Souroti (6x330 ml)",Σουρωτή,Με γεύση φρούτων,0.33 lt,l,13.273,,nero-fysiko-metalliko-anthrakoyxo-me-arwma-mastixa-soyrwth-6x330ml,https://www.e-fresh.gr/en/nero-fysiko-metalliko-anthrakoyxo-me-arwma-mastixa-soyrwth-6x330ml
+4200015669,Οίνος Λευκός Κατώγι Αβέρωφ 2021 (2x750 ml),Κατώγι Αβέρωφ,Λευκά Κρασιά,1.5 lt,l,13,,oinos-leykos-katwgi-aberwf-2x750-ml,https://www.e-fresh.gr/en/oinos-leykos-katwgi-aberwf-2x750-ml
 4200015670,Red Wine Katogi Averof (2x750 ml),Κατώγι Αβέρωφ,Κόκκινα Κρασιά,1.5 lt,l,14,,oinos-erythros-katwgi-aberwf-2x750-ml,https://www.e-fresh.gr/en/oinos-erythros-katwgi-aberwf-2x750-ml
 4200015767,Dry Red Wine Ramnista Estate Sun Yanni 2020 (750 ml),Κτήμα Κυρ Γιάννη,Κόκκινα Κρασιά,0.75 lt,l,26.4,,oinos-erythros-xhros-ramnista-kthma-kyr-giannh-2017-750-ml,https://www.e-fresh.gr/en/oinos-erythros-xhros-ramnista-kthma-kyr-giannh-2017-750-ml
 4200015892,Septem LAVA Imp.Red India Pale Ale (330ml),Septem,Μπύρες Ale,0.75 lt,l,3.853,,septem-lava-impred-india-pale-ale-330ml-1,https://www.e-fresh.gr/en/septem-lava-impred-india-pale-ale-330ml-1
@@ -7847,7 +7859,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200016946,Red Wine Chateau Julia Agiorgitiko Costa Lazaridi 2023 (750 ml),Κτήμα Κ.Λαζαρίδη,Κόκκινα Κρασιά,0.75 lt,l,28.667,,oinos-erythros-chateau-julia-agiwrghtiko-costa-lazaridi-2023-750-ml,https://www.e-fresh.gr/en/oinos-erythros-chateau-julia-agiwrghtiko-costa-lazaridi-2023-750-ml
 4200016949,"Carbonated Orangeade, Epsa (1.5 lt)",Έψα,Με ζάχαρη,1.5 lt,l,1.2,,portokalada-me-anthrakiko-epsa-15-lt,https://www.e-fresh.gr/en/portokalada-me-anthrakiko-epsa-15-lt
 4200016950,"Non Carbonated Orangeade,Epsa (1.5 lt)",Έψα,Με ζάχαρη,1.5 lt,l,1.2,,portokalada-xwris-anthrakiko-epsa-15-lt,https://www.e-fresh.gr/en/portokalada-xwris-anthrakiko-epsa-15-lt
-4200016955,Hibiscus Lemonade Epsa (6x300ml),Έψα,Χωρίς ζάχαρη,1.98 lt,l,2.303,,lemonada-ibiskos-epsa-6x300,
+4200016955,Hibiscus Lemonade Epsa (6x300ml),Έψα,Χωρίς ζάχαρη,1.98 lt,l,2.303,,lemonada-ibiskos-epsa-6x300,https://www.e-fresh.gr/en/lemonada-ibiskos-epsa-6x300
 4200016956,White wine Range Sauvignon Blanc Montes Reserva 2024 (750 ml),Montes Reserva,Λευκά Κρασιά,0.75 lt,l,20.133,,,
 4200016957,"Mineral Water, Korpi (12x500ml )",Κορπή,Μεταλλικά & Επιτραπέζια Νερά,6 lt,l,0.58,,nero-fysiko-metalliko-korph-12x500ml,https://www.e-fresh.gr/en/nero-fysiko-metalliko-korph-12x500ml
 4200016958,"Natural Mineral Water, Theoni (1,5 Lt)",Theoni,Μεταλλικά & Επιτραπέζια Νερά,1.5 lt,l,0.22,,nero-fysiko-metalliko-theonh-15-lt,https://www.e-fresh.gr/en/nero-fysiko-metalliko-theonh-15-lt
@@ -8030,7 +8042,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200017202,Beer can Ιsland (6x330 ml) 4+2 Gift,Νήσος,Μπύρες Pils,1.98 lt,l,2.586,,mpyra-koyti-nhsos-6x330-ml-42-dwro,
 4200017203,"Dryopi Rose Wine, Tselepos Estate 2025 (750 ml)",Κτήμα Τσελεπού,Ροζέ Κρασιά,0.75 lt,l,12.8,,oinos-roze-dryoph-kthma-tselepoy-2025-750-ml,https://www.e-fresh.gr/en/oinos-roze-dryoph-kthma-tselepoy-2025-750-ml
 4200017204,White Wine Vina Esmeralda 2025 (750ml),Vina Esmeralda,Λευκά Κρασιά,0.75 lt,l,12.467,,oinos-leykos-vina-esmeralda-2025-750ml,https://www.e-fresh.gr/en/oinos-leykos-vina-esmeralda-2025-750ml
-4200017205,Red Wine Rigas Mug Nico Lazaridi 2025 (750 ml),Nico Lazaridi,Κόκκινα Κρασιά,0.75 lt,l,9.933,,oinos-erythros-rhgas-koypa-nico-lazaridi-2025-750-ml,
+4200017205,Red Wine Rigas Mug Nico Lazaridi 2025 (750 ml),Nico Lazaridi,Κόκκινα Κρασιά,0.75 lt,l,9.933,,oinos-erythros-rhgas-koypa-nico-lazaridi-2025-750-ml,https://www.e-fresh.gr/en/oinos-erythros-rhgas-koypa-nico-lazaridi-2025-750-ml
 4200017207,Roze Wine Gris De Nuit Vineyards Tselepou 2025 (750ml),Κτήμα Τσελεπού,Ροζέ Κρασιά,0.75 lt,l,18.16,,oinos-roze-gris-de-nuit-kthma-tselepoy-2024-750-ml-1,https://www.e-fresh.gr/en/oinos-roze-gris-de-nuit-kthma-tselepoy-2024-750-ml-1
 4200017209,Roze Wine Low Alcohol Semeli (750ml),Σεμέλη,Ροζέ Κρασιά,0.75 lt,l,14.933,,oinos-roze-low-alcohol-semelh-2025-750-ml,https://www.e-fresh.gr/en/oinos-roze-low-alcohol-semelh-2025-750-ml
 4200017210,Rose Wine Demi Sec Boutari 2025 (750ml),Μπουτάρη,Ροζέ Κρασιά,0.75 lt,l,11.667,,oinos-roze-demi-sec-mpoytarh-2025-750-ml,https://www.e-fresh.gr/en/oinos-roze-demi-sec-mpoytarh-2025-750-ml
@@ -8045,7 +8057,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4200017223,Lipton Iced Green Tea Strawberry (500ml),Lipton,Εκτός ψυγείου,0.5 lt,l,3.2,,kryo-prasino-tsai-fraoyla-lipton-500ml,https://www.e-fresh.gr/en/kryo-prasino-tsai-fraoyla-lipton-500ml
 4200017224,Lipton Raspberry Iced Tea (500ml),Lipton,Εκτός ψυγείου,0.5 lt,l,3.6,,kryo-tsai-rasberry-lipton-500ml,https://www.e-fresh.gr/en/kryo-tsai-rasberry-lipton-500ml
 4200017225,Lipton Lemon Iced Tea (500ml),Lipton,Εκτός ψυγείου,0.5 lt,l,3.16,,kryo-tsai-lemoni-lipton-500ml,
-4200017226,Markou Vineyards Savatiano White Wine 2025 (750 ml),Markou Winery,Λευκά Κρασιά,0.75 lt,l,11.2,,oinos-leykos-sabbatiano-ampelwnes-markoy-2024-750-ml-1,
+4200017226,Markou Vineyards Savatiano White Wine 2025 (750 ml),Markou Winery,Λευκά Κρασιά,0.75 lt,l,11.2,,oinos-leykos-sabbatiano-ampelwnes-markoy-2024-750-ml-1,https://www.e-fresh.gr/en/oinos-leykos-sabbatiano-ampelwnes-markoy-2024-750-ml-1
 4200017227,White Wine Alfega estate Xatzimichali 2025 (750 ml),Κτήμα Χατζημιχάλη,Λευκά Κρασιά,0.75 lt,l,15.973,,oinos-leykos-alfega-kthma-xatzhmixalh-2025-750-ml,https://www.e-fresh.gr/en/oinos-leykos-alfega-kthma-xatzhmixalh-2025-750-ml
 4200017228,Katogi Averoff Red Wine 2023 (750 ml),Κατώγι Αβέρωφ,Κόκκινα Κρασιά,0.75 lt,l,13.267,,oinos-erythros-katwgi-aberwf-2023-750-ml,https://www.e-fresh.gr/en/oinos-erythros-katwgi-aberwf-2023-750-ml
 4200017229,Red Wine Merlot Chateau Julia 2024 (750 ml),Κτήμα Κ.Λαζαρίδη,Κόκκινα Κρασιά,0.75 lt,l,29,,oinos-erythros-merlot-chateau-julia-2024-750-ml-1,https://www.e-fresh.gr/en/oinos-erythros-merlot-chateau-julia-2024-750-ml-1
@@ -8976,10 +8988,10 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4300008279,Alternative Chamomile Cream Soap with pure Karavaki Marseille soap (900ml),Καραβάκι,Υγρό κρεμοσάπουνο,0.9 lt,l,2.767,,antallaktiko-kremosapoyno-xamomhli-me-agno-sapoyni-massalias-karavaki-900ml,https://www.e-fresh.gr/en/antallaktiko-kremosapoyno-xamomhli-me-agno-sapoyni-massalias-karavaki-900ml
 4300008280,Replacement Cream Soap Classic with pure Karavaki Marseille soap (900ml),Καραβάκι,Υγρό κρεμοσάπουνο,0.9 lt,l,2.767,,antallaktiko-kremosapoyno-classic-me-agno-sapoyni-massalias-karavaki-900ml,https://www.e-fresh.gr/en/antallaktiko-kremosapoyno-classic-me-agno-sapoyni-massalias-karavaki-900ml
 4300008283,Karavaki Pump Nourishing & Moisturizing Shampoo (600ml),Καραβάκι,Σαμπουάν,0.6 lt,l,7.05,,sampoyan-threpsh-enydatwsh-antlia-karavaki-600ml,
-4300008284,Karavaki Shine & Vitality Pump Shampoo (600ml),Καραβάκι,Σαμπουάν,0.6 lt,l,7.417,,sampoyan-lampsh-zwntania-antlia-karavaki-600ml,
+4300008284,Karavaki Shine & Vitality Pump Shampoo (600ml),Καραβάκι,Σαμπουάν,0.6 lt,l,7.417,,sampoyan-lampsh-zwntania-antlia-karavaki-600ml,https://www.e-fresh.gr/en/sampoyan-lampsh-zwntania-antlia-karavaki-600ml
 4300008285,Karavaki Oil Control & Detox Pump Shampoo (600ml),Καραβάκι,Σαμπουάν,0.6 lt,l,7.417,,sampoyan-rythmish-liparothtas-detox-antlia-karavaki-600ml,https://www.e-fresh.gr/en/sampoyan-rythmish-liparothtas-detox-antlia-karavaki-600ml
 4300008286,Natura antiseptic (80ml),Natura,Αντισηπτικά & Υγρά μαντηλάκια,0.08 lt,l,13.75,,antishptiko-natura-80ml,https://www.e-fresh.gr/en/antishptiko-natura-80ml
-4300008287,Antiseptic Spray Natura (100ml),Natura,Αντισηπτικά & Υγρά μαντηλάκια,0.1 lt,l,12.1,,antishptiko-spray-natura-100ml,
+4300008287,Antiseptic Spray Natura (100ml),Natura,Αντισηπτικά & Υγρά μαντηλάκια,0.1 lt,l,12.1,,antishptiko-spray-natura-100ml,https://www.e-fresh.gr/en/antishptiko-spray-natura-100ml
 4300008288,Natura Pump Antiseptic (400ml),Natura,Αντισηπτικά & Υγρά μαντηλάκια,0.4 lt,l,8.975,,antishptiko-antlia-natura-400ml,https://www.e-fresh.gr/en/antishptiko-antlia-natura-400ml
 4300008291,Pads for Blisters 3 Different Sizes Scholl 5PCS,Scholl,Φροντίδα ποδιών,5 pcs,piece,1.38,,epithemata-gia-foyskales-3-diaforetika-megethh-scholl-5tmx,https://www.e-fresh.gr/en/epithemata-gia-foyskales-3-diaforetika-megethh-scholl-5tmx
 4300008292,"Elastic Incontinence Underwear, Medium No2, Monthy Pack, Sensitive Pants Sani (56pcs)",Sani,Εσώρουχα Ακράτειας,56 pcs,piece,0.578,,elastiko-eswroyxo-akrateias-medium-no2-monthy-pack-sensitive-pants-sani-56tem,https://www.e-fresh.gr/en/elastiko-eswroyxo-akrateias-medium-no2-monthy-pack-sensitive-pants-sani-56tem
@@ -9040,7 +9052,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4300008442,"Disposable Razors, Blue 3 Comfort, Gillette (3 pcs)",Gillette,Ανδρικά Ξυραφάκια,3 pcs,piece,1.557,,xyrafakia-mias-xrhshs-blue-3-comfort-gillette-3-tem,https://www.e-fresh.gr/en/xyrafakia-mias-xrhshs-blue-3-comfort-gillette-3-tem
 4300008444,Organic Body Wash with White Peach and Nectarine (650ml),Le Petit Marseillais,Αφρόλουτρα & Αφροντούς,0.65 lt,l,4.215,,biologiko-afroloytro-leyko-rodakino-kai-nektarini-le-petit-marseillais-650ml,https://www.e-fresh.gr/en/biologiko-afroloytro-leyko-rodakino-kai-nektarini-le-petit-marseillais-650ml
 4300008451,Gillette Fusion5 Replacement Shaving Heads (1x4pcs),Gillette,Ξυριστικές μηχανές & ανταλλακτικά,1 pcs,piece,17.49,,antallaktikes-kefales-xyrismatos-fusion5-gillette-1x4tmx,https://www.e-fresh.gr/en/antallaktikes-kefales-xyrismatos-fusion5-gillette-1x4tmx
-4300008454,Shower Gel Pump Jasmine Flower and Bergamot Karavaki (750ml),Καραβάκι,Αφρόλουτρα & Αφροντούς,0.75 lt,l,5.8,,afroloytro-anthh-giasemioy-kai-pergamonto-antlia-karavaki-750ml,
+4300008454,Shower Gel Pump Jasmine Flower and Bergamot Karavaki (750ml),Καραβάκι,Αφρόλουτρα & Αφροντούς,0.75 lt,l,5.8,,afroloytro-anthh-giasemioy-kai-pergamonto-antlia-karavaki-750ml,https://www.e-fresh.gr/en/afroloytro-anthh-giasemioy-kai-pergamonto-antlia-karavaki-750ml
 4300008463,Bubble bath Oil Infusion Johnson's (400ml),Johnson's,Αφρόλουτρα & Αφροντούς,0.4 lt,l,5,,afroloytro-oil-infusion-johnsons-400ml,https://www.e-fresh.gr/en/afroloytro-oil-infusion-johnsons-400ml
 4300008468,"Deodorant, Spray, Advanced Clean Comfort Dove Men+Care (150 ml)",Dove,Spray,0.15 lt,l,21.6,,aposmhtiko-spray-advanced-clean-comfort-dove-mencare-150-ml,https://www.e-fresh.gr/en/aposmhtiko-spray-advanced-clean-comfort-dove-mencare-150-ml
 4300008469,Deodorant Spray Advanced Invisible Dry Dove Men+ Care (150 ml),Dove,Spray,0.15 lt,l,21.6,,aposmhtiko-spray-advanced-invisible-dry-dove-men-care-150-ml,https://www.e-fresh.gr/en/aposmhtiko-spray-advanced-invisible-dry-dove-men-care-150-ml
@@ -9161,7 +9173,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4300008725,Deodorant Refillable Roll-On Vegan Amber & Sandalwood SaltoftheEarth (75ml),Salt of the Earth,Περιποίηση σώματος,0.075 lt,l,98.667,,aposmhtiko-epanagemizomeno-roll-on-kexrimpari-santaloxylo-saltoftheearth-75ml,https://www.e-fresh.gr/en/aposmhtiko-epanagemizomeno-roll-on-kexrimpari-santaloxylo-saltoftheearth-75ml
 4300008731,Cream Soap Moisturizing with Liquid White Soap Pump Arkadi (500ml),Αρκάδι,Υγρό κρεμοσάπουνο,0.5 lt,l,8.22,,kremosapoyno-enydatiko-me-ygro-leyko-sapoyni-antlia-arkadi-500ml,https://www.e-fresh.gr/en/kremosapoyno-enydatiko-me-ygro-leyko-sapoyni-antlia-arkadi-500ml
 4300008732,Cream Soap Moisturizer with Liquid White Soap Refill Arkadi (500ml),Αρκάδι,Υγρό κρεμοσάπουνο,0.5 lt,l,6.86,,kremosapoyno-enydatiko-me-ygro-leyko-sapoyni-antallaktiko-arkadi-500ml,https://www.e-fresh.gr/en/kremosapoyno-enydatiko-me-ygro-leyko-sapoyni-antallaktiko-arkadi-500ml
-4300008733,Refill Cream Soap in a Bottle with Goji Berry & Sandalwood Natura (900ml),Natura,Υγρό κρεμοσάπουνο,0.9 lt,l,3.656,,kremosapoyno-antallaktiko-se-mpoykali-me-goji-berry-santaloxylo-natura-900ml,
+4300008733,Refill Cream Soap in a Bottle with Goji Berry & Sandalwood Natura (900ml),Natura,Υγρό κρεμοσάπουνο,0.9 lt,l,3.656,,kremosapoyno-antallaktiko-se-mpoykali-me-goji-berry-santaloxylo-natura-900ml,https://www.e-fresh.gr/en/kremosapoyno-antallaktiko-se-mpoykali-me-goji-berry-santaloxylo-natura-900ml
 4300008735,Refill Cream Soap in a Bottle with Yuzu and Orange Blossom Natura (900ml),Natura,Υγρό κρεμοσάπουνο,0.9 lt,l,3.656,,kremosapoyno-antallaktiko-se-mpoykali-me-yuzu-kai-anthh-portokalias-natura-900ml,https://www.e-fresh.gr/en/kremosapoyno-antallaktiko-se-mpoykali-me-yuzu-kai-anthh-portokalias-natura-900ml
 4300008736,Always Ultra Long plus Pads size 2 (36τεμ),Always,Σερβιέτες,36 pcs,piece,0.222,,serbietes-ultra-long-plus-always-megethos-2-36tem,https://www.e-fresh.gr/en/serbietes-ultra-long-plus-always-megethos-2-36tem
 4300008737,Always Ultra Secure Night Pads size 4 (24τεμ),Always,Σερβιέτες,24 pcs,piece,0.333,,serbietes-ultra-secure-night-always-megethos-4-24tem,https://www.e-fresh.gr/en/serbietes-ultra-secure-night-always-megethos-4-24tem
@@ -9790,7 +9802,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4300009601,Shower Gel No 10 Axe (400ml),Axe,Ανδρικά Αφρόλουτρα & Αφροντούς,0.4 lt,l,6.275,,afroloytro-no-10-axe-400ml,https://www.e-fresh.gr/en/afroloytro-no-10-axe-400ml
 4300009602,Shower Gel Black Axe (900 ml),Axe,Ανδρικά Αφρόλουτρα & Αφροντούς,0.9 lt,l,5.544,,afroloytro-black-axe-900-ml,https://www.e-fresh.gr/en/afroloytro-black-axe-900-ml
 4300009603,L/S Pump Natura Αlmond Cream (480ml),Natura,Υγρό κρεμοσάπουνο,0.48 lt,l,4.104,,kremosapoyno-me-antlia-natura-almond-cream-480ml,https://www.e-fresh.gr/en/kremosapoyno-me-antlia-natura-almond-cream-480ml
-4300009604,Pump Natura Vanilla Caramel 480ml,Natura,Υγρό κρεμοσάπουνο,0.48 lt,l,4.562,,kremosapoyno-me-antlia-natura-vanilla-caramel-480ml,
+4300009604,Pump Natura Vanilla Caramel 480ml,Natura,Υγρό κρεμοσάπουνο,0.48 lt,l,4.562,,kremosapoyno-me-antlia-natura-vanilla-caramel-480ml,https://www.e-fresh.gr/en/kremosapoyno-me-antlia-natura-vanilla-caramel-480ml
 4300009605,Deodorant Spray Aqua Bergamot AXE (150ml),Axe,Spray,0.15 lt,l,50.533,,aposmhtiko-spray-aqua-bergamot-axe-150ml-2,https://www.e-fresh.gr/en/aposmhtiko-spray-aqua-bergamot-axe-150ml-2
 4300009606,Hand Cream with Olive Oil Nivea (75ml),Nivea,Κρέμες χεριών,0.75 lt,l,2.867,,krema-xeriwn-me-elaiolado-nivea-75ml,https://www.e-fresh.gr/en/krema-xeriwn-me-elaiolado-nivea-75ml
 4300009607,Elvive Collagen Lifter Shampoo 400ml,Elvive,Σαμπουάν,0.4 lt,l,11.525,,sampoyan-collagen-lifter-elvive-loreal-400ml,https://www.e-fresh.gr/en/sampoyan-collagen-lifter-elvive-loreal-400ml
@@ -9955,7 +9967,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4400000080,"Dishwasher Cleaner, Finish (250 ml)",Finish,Αλάτι & Καθαριστικά Πλυντηρίου Πιάτων,0.25 lt,l,23.96,,katharistiko-plynthrioy-piatwn-finish-250-ml,https://www.e-fresh.gr/en/katharistiko-plynthrioy-piatwn-finish-250-ml
 4400000081,"Dishwasher Cleaner, Lemon, Finish (250ml)",Finish,Αλάτι & Καθαριστικά Πλυντηρίου Πιάτων,0.25 lt,l,23.96,,katharistiko-plynthrioy-piatwn-lemoni-finish-250ml,https://www.e-fresh.gr/en/katharistiko-plynthrioy-piatwn-lemoni-finish-250ml
 4400000105,"Water softener, 2 in 1, Calgon (30 pcs)",Calgon,Αποσκληρυντικά Πλυντηρίου Ρούχων,30 pcs,piece,0.371,,aposklhryntiko-neroy-plynthrioy-royxwn-tampletes-calgon-30-tem,https://www.e-fresh.gr/en/aposklhryntiko-neroy-plynthrioy-royxwn-tampletes-calgon-30-tem
-4400000107,"Water softener, 2 in 1, Calgon (75 pcs)",Calgon,Αποσκληρυντικά Πλυντηρίου Ρούχων,75 pcs,piece,0.315,,aposklhryntiko-neroy-plynthrioy-royxwn-tampletes-calgon-75-tem,
+4400000107,"Water softener, 2 in 1, Calgon (75 pcs)",Calgon,Αποσκληρυντικά Πλυντηρίου Ρούχων,75 pcs,piece,0.315,,aposklhryntiko-neroy-plynthrioy-royxwn-tampletes-calgon-75-tem,https://www.e-fresh.gr/en/aposklhryntiko-neroy-plynthrioy-royxwn-tampletes-calgon-75-tem
 4400000108,"Water softener Gel, Calgon 2 σε 1 (1.5 lt)",Calgon,Αποσκληρυντικά Πλυντηρίου Ρούχων,1.5 lt,l,8.04,,aposklhryntiko-neroy-plynthrioy-royxwn-se-gel-2-se-1-calgon-15-lt,https://www.e-fresh.gr/en/aposklhryntiko-neroy-plynthrioy-royxwn-se-gel-2-se-1-calgon-15-lt
 4400000116,"Stain remover, Powder, Vanish (1 kg)",Vanish,Σκόνη,1 kg,kg,10.5,,enisxytikh-skonh-plyshs-vanish-1-kg,https://www.e-fresh.gr/en/enisxytikh-skonh-plyshs-vanish-1-kg
 4400000123,"Bathroom cleaning liquid, Cillit Bang (750 ml)",Cillit Bang,Καθαριστικά μπάνιου,0.75 lt,l,6.187,,ygro-katharistiko-cillit-bang-sklhrh-brwmia-toyaleta-750ml,https://www.e-fresh.gr/en/ygro-katharistiko-cillit-bang-sklhrh-brwmia-toyaleta-750ml
@@ -10160,6 +10172,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4400002772,Liquid dishwashing Planet Baby (425 ml),Planet Baby,Υγρά Βρεφικά Απορρυπαντικά,0.425 lt,l,4.118,,ygro-piatwn-planet-baby-425-ml,https://www.e-fresh.gr/en/ygro-piatwn-planet-baby-425-ml
 4400002778,"Multi Cleaning Liquid for Oily Surfaces with Marseille Soap, Overlay (650 ml)",Overlay,Καθαρισμός Πατώματος & Παρκέ,1 lt,l,2.98,,katharistiko-gia-marmara-plakakia-lebanta-overlay-1-lt,https://www.e-fresh.gr/en/katharistiko-gia-marmara-plakakia-lebanta-overlay-1-lt
 4400002791,"Wc Block Gel, Replacement, Polar Aqua, Afroso (60g)",Afroso,Στερεά μπλοκ,0.04 kg,kg,37,,block-toyaletas-stereo-lebanta-afroso-40-g,https://www.e-fresh.gr/en/block-toyaletas-stereo-lebanta-afroso-40-g
+4400002809,K2r Colour Catcher XXL(30 pcs),Private Brands,Αποσκληρυντικά Πλυντηρίου Ρούχων,18 pcs,piece,0.072,,xlwrio-diluted-maki-4lt-private-brands-1-tem,https://www.e-fresh.gr/en/xlwrio-diluted-maki-4lt-private-brands-1-tem
 4400002818,Gloves Large Kitchen (1tmch),Swaz,Γάντια,1 lt,l,0.53,,gantia-koyzinas-large-1tmx,https://www.e-fresh.gr/en/gantia-koyzinas-large-1tmx
 4400002822,"Broom for indoors, Mady Madona",Madona,"Σκούπες,Φαράσια,Κοντάρια",1 pcs,piece,3.17,,skoypa-eswterikwn-xwrwn-mady-madona-1-tmx,https://www.e-fresh.gr/en/skoypa-eswterikwn-xwrwn-mady-madona-1-tmx
 4400002851,Traditional Omino Bianco extra (40caps / 2000 ml),Omino Bianco,Απορρυπαντικά Πλυντηρίου σε Υγρό,40 μεζ,wash,0.158,,ygro-aporrypantiko-royxwn-sensitive-omino-bianco-40mez-2lt,https://www.e-fresh.gr/en/ygro-aporrypantiko-royxwn-sensitive-omino-bianco-40mez-2lt
@@ -10437,7 +10450,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4400004593,Liquid Laundry Detergent 2 in 1 Arkadi (50 caps),Αρκάδι,Υγρό,50 μεζ,wash,0.26,,arkadi-ygro-aporrypantiko-royxwn-2-se1-50-mez,https://www.e-fresh.gr/en/arkadi-ygro-aporrypantiko-royxwn-2-se1-50-mez
 4400004594,Liquid Laundry Detergent Classic Arkadi (52 caps),Αρκάδι,Υγρό,52 μεζ,wash,0.25,,arkadi-ygro-aporrypantiko-royxwn-klasiko-52-mez,https://www.e-fresh.gr/en/arkadi-ygro-aporrypantiko-royxwn-klasiko-52-mez
 4400004596,Musk Aromatics fabric softener (1000ml),Aromatics,Συμπυκνωμένο υγρό,1 lt,l,7.54,,malaktiko-royxwn-musk-aromatics-1000ml,https://www.e-fresh.gr/en/malaktiko-royxwn-musk-aromatics-1000ml
-4400004597,Fabric softener Cotton Fresh Aromatics (1000ml),Aromatics,Συμπυκνωμένο υγρό,1 lt,l,7.54,,malaktiko-royxwn-cotton-fresh-aromatics-1000ml,
+4400004597,Fabric softener Cotton Fresh Aromatics (1000ml),Aromatics,Συμπυκνωμένο υγρό,1 lt,l,7.54,,malaktiko-royxwn-cotton-fresh-aromatics-1000ml,https://www.e-fresh.gr/en/malaktiko-royxwn-cotton-fresh-aromatics-1000ml
 4400004598,Love Aromatics Fabric Softener (1000ml),Aromatics,Συμπυκνωμένο υγρό,1 lt,l,7.54,,malaktiko-royxwn-love-aromatics-1000ml,https://www.e-fresh.gr/en/malaktiko-royxwn-love-aromatics-1000ml
 4400004599,Fabric softener Ylang Ylang Aromatics (1000ml),Aromatics,Συμπυκνωμένο υγρό,1 lt,l,7.54,,malaktiko-royxwn-ylang-ylang-aromatics-1000ml,https://www.e-fresh.gr/en/malaktiko-royxwn-ylang-ylang-aromatics-1000ml
 4400004603,"Wire scourer, Silver, Madona (3 pcs)",Madona,Συρματάκια,3 pcs,piece,0.597,,syrma-metalliko-ashmi-madona-3-tem,https://www.e-fresh.gr/en/syrma-metalliko-ashmi-madona-3-tem
@@ -10557,6 +10570,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4400004776,Cillit Bang Liquid Cleaner Salts and Dirt (750ml),Cillit Bang,Καθαριστικά μπάνιου,0.75 lt,l,6.187,,ygro-katharistiko-alata-kai-brwmia-cillit-bang-750ml,https://www.e-fresh.gr/en/ygro-katharistiko-alata-kai-brwmia-cillit-bang-750ml
 4400004777,Vanish Carpet Stain Remover Foam (600 ml),Vanish,Καθαρισμός Επίπλων & Χαλιών,0.6 lt,l,21.65,,katharistikos-afros-lekedwn-gia-xalia-vanish-600-ml-1,https://www.e-fresh.gr/en/katharistikos-afros-lekedwn-gia-xalia-vanish-600-ml-1
 4400004782,Dettol Citrus Burst 24 Hour Multi-Cleaning Spray (460 ml),Dettol,Σπρέυ,0.46 lt,l,4.174,,polykatharistiko-spray-24-wres-citrus-burst-dettol-460-ml,https://www.e-fresh.gr/en/polykatharistiko-spray-24-wres-citrus-burst-dettol-460-ml
+4400004783,"Refill, Air freshener, Freshmatic Vanilla & Orchid Airwick (1 pc)",Airwick,Αρωματικά χώρου,0.5 lt,l,16.04,,antallaktiko-arwmatiko-xwroy-vanilla-orchid-freshmatic-airwick-2x250ml,https://www.e-fresh.gr/en/antallaktiko-arwmatiko-xwroy-vanilla-orchid-freshmatic-airwick-2x250ml
 4400004784,Dettol Ocean Fresh 24 Hour Multi-Cleaning Spray (460 ml),Dettol,Σπρέυ,0.46 lt,l,4.174,,polykatharistiko-spray-24-wres-ocean-fresh-dettol-460-ml,https://www.e-fresh.gr/en/polykatharistiko-spray-24-wres-ocean-fresh-dettol-460-ml
 4400004789,Bluefresh Cajoline Concentrated Fabric Softener (604 ml),Cajoline,Συμπυκνωμένο υγρό,0.604 lt,l,3.013,,sympyknwmeno-malaktiko-royxwn-bluefresh-cajoline-604-ml,https://www.e-fresh.gr/en/sympyknwmeno-malaktiko-royxwn-bluefresh-cajoline-604-ml
 4400004791,Wc Block Power 5 Lime Klinex (50g),Klinex,Στερεά μπλοκ,0.05 kg,kg,32.6,,klinex-wc-block-prasino-lemoni-50gx9t,https://www.e-fresh.gr/en/klinex-wc-block-prasino-lemoni-50gx9t
@@ -10598,6 +10612,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4400004843,Ultra Lemon Overlay Grease Remover Refill (650 ml),Overlay,Σπρέυ,0.65 lt,l,3.369,,lipokatharisths-ultra-lemoni-overlay-antallaktiko-650-ml,https://www.e-fresh.gr/en/lipokatharisths-ultra-lemoni-overlay-antallaktiko-650-ml
 4400004844,Proderm Fabric Softener (1.5lt),Proderm,Υγρά Βρεφικά Απορρυπαντικά,1.5 lt,l,3.667,,malaktiko-royxwn-proderm-15lt,
 4400004845,Essential Mist & Spare Vanilla and Brown Sugar Airwick (20 ml),Airwick,Αρωματικά χώρου,1 pcs,piece,8.2,,syskeyh-essential-mist-antallaktiko-vanilla-and-brown-sugar-airwick-20-ml-2,
+4400004846,"Refill, Air freshener, Freshmatic Magnolia & Cherry Airwick (250 ml)",Airwick,Αρωματικά χώρου,0.5 lt,l,16.04,,antallaktiko-arwmatiko-xwroy-magnolia-cherry-freshmatic-airwick-2x250-ml-1,https://www.e-fresh.gr/en/antallaktiko-arwmatiko-xwroy-magnolia-cherry-freshmatic-airwick-2x250-ml-1
 4400004847,Washing Machine Cleaner Lemon Dettol (250ml),Dettol,Υγρό,0.25 lt,l,19.16,,apolymantiko-katharistiko-plynthrioy-royxwn-arwma-lemoni-dettol-250ml-1,https://www.e-fresh.gr/en/apolymantiko-katharistiko-plynthrioy-royxwn-arwma-lemoni-dettol-250ml-1
 4400004848,"Electric Air freshener, Magnolia Cherry Blossom, Replacement, Airwick (250 ml)",Airwick,Αρωματικά χώρου,0.25 lt,l,21.4,,arwmatiko-xwroy-freshmatic-magnolia-cherry-blossom-antallaktiko-airwick-250-ml-1,https://www.e-fresh.gr/en/arwmatiko-xwroy-freshmatic-magnolia-cherry-blossom-antallaktiko-airwick-250-ml-1
 4400004849,"Spray Cleaner with Pump 3 in 1 Lavender & Sandalwood, Ajax (500ml)",Ajax,Σπρέυ,0.5 lt,l,5.18,,katharistiko-spray-3-se-1-lebanta-sandaloxylo-antlia-ajax-500ml,https://www.e-fresh.gr/en/katharistiko-spray-3-se-1-lebanta-sandaloxylo-antlia-ajax-500ml
@@ -10785,8 +10800,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4400005058,Super Concentrated Fabric Softener White Musk Oriental Senses Eureka (1190lt / 85oz),Εύρηκα,Υγρά Βρεφικά Απορρυπαντικά,85 μεζ,wash,0.076,,ypersympyknwmeno-malaktiko-royxwn-white-musk-oriental-senses-eyrhka-1190lt-85mez,https://www.e-fresh.gr/en/ypersympyknwmeno-malaktiko-royxwn-white-musk-oriental-senses-eyrhka-1190lt-85mez
 4400005059,Super Concentrated Fabric Softener Gold Orchid Oriental Senses Eureka (742ml / 53oz),Εύρηκα,Υγρά Βρεφικά Απορρυπαντικά,53 μεζ,wash,0.089,,ypersympyknwmeno-malaktiko-royxwn-gold-orchid-oriental-senses-eyrhka-742ml-53mez,https://www.e-fresh.gr/en/ypersympyknwmeno-malaktiko-royxwn-gold-orchid-oriental-senses-eyrhka-742ml-53mez
 4400005060,Super Concentrated Fabric Softener Bosphorus Breeze Oriental Senses Eureka (742ml / 53oz),Εύρηκα,Υγρά Βρεφικά Απορρυπαντικά,53 μεζ,wash,0.089,,ypersympyknwmeno-malaktiko-royxwn-bosphorus-breeze-oriental-senses-eyrhka-742ml-53mez,https://www.e-fresh.gr/en/ypersympyknwmeno-malaktiko-royxwn-bosphorus-breeze-oriental-senses-eyrhka-742ml-53mez
-4500000041,"Almiron Milk, Growing Up 2+ Nutricia (1 lt)",Nutricia,Γάλα,1 lt,l,2.18,,,
-4500000042,"Almiron Milk, Growing Up 1+ Nutricia (1 lt)",Nutricia,Γάλα,1 lt,l,2.13,,,
+4500000041,"Almiron Milk, Growing Up 2+ Nutricia (1 lt)",Nutricia,Γάλα,1 lt,l,2.18,,gala-almiron-growing-up-2-nutricia-1-lt,https://www.e-fresh.gr/en/gala-almiron-growing-up-2-nutricia-1-lt
+4500000042,"Almiron Milk, Growing Up 1+ Nutricia (1 lt)",Nutricia,Γάλα,1 lt,l,2.13,,gala-almiron-growing-up-1-nutricia-1-lt,https://www.e-fresh.gr/en/gala-almiron-growing-up-1-nutricia-1-lt
 4500000051,"Biscuits, Biskotti Nutricia (180 g)",Nutricia,Βρεφικά Σνακ,0.18 kg,kg,14.444,,mpiskota-biskotti-nutricia-180-g,https://www.e-fresh.gr/en/mpiskota-biskotti-nutricia-180-g
 4500000182,"Diapers, Babylino Newborn No 3 (4-9 kg) (56 pcs)",Babylino,Ανοιχτές,56 pcs,piece,0.206,,panes-babylino-no-3-4-9-kg-56-tem,https://www.e-fresh.gr/en/panes-babylino-no-3-4-9-kg-56-tem
 4500000184,"Diapers, Babylino No 4+ (10-15 kg) (46 pcs)",Babylino,Ανοιχτές,46 pcs,piece,0.25,,panes-babylino-no-4-9-20-kg-46-tem,https://www.e-fresh.gr/en/panes-babylino-no-4-9-20-kg-46-tem
@@ -10843,7 +10858,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4500001564,"Powdered milk , 2nd Age, Almiron 2 , Nutricia (800g)",Nutricia,Γάλα,0.8 kg,kg,25,,gala-2hs-brefikhs-hlikias-se-skonh-almiron-2-nutricia-800g,https://www.e-fresh.gr/en/gala-2hs-brefikhs-hlikias-se-skonh-almiron-2-nutricia-800g
 4500001565,"Powdered milk , 3rd Age , Almiron 3, Nutricia (800g)",Nutricia,Γάλα,0.8 kg,kg,26.463,,gala-3hs-brefikhs-hlikias-se-skonh-almiron-3-nutricia-800g-1,https://www.e-fresh.gr/en/gala-3hs-brefikhs-hlikias-se-skonh-almiron-3-nutricia-800g-1
 4500001566,"Powdered milk 2-3 years old, Almiron 4, Nutricia (800g)",Nutricia,Γάλα,0.8 kg,kg,26.375,,nhpiako-rofhma-galaktos-se-skonh-2-3-etwn-almiron-4-nutricia-800g,https://www.e-fresh.gr/en/nhpiako-rofhma-galaktos-se-skonh-2-3-etwn-almiron-4-nutricia-800g
-4500001567,"Powdered milk, 3 years old, Almiron 5, Nutricia (800g)",Nutricia,Γάλα,0.8 kg,kg,27.625,,nhpiako-rofhma-galaktos-se-skonh-3-etwn-almiron-5-nutricia-800g,
+4500001567,"Powdered milk, 3 years old, Almiron 5, Nutricia (800g)",Nutricia,Γάλα,0.8 kg,kg,27.625,,nhpiako-rofhma-galaktos-se-skonh-3-etwn-almiron-5-nutricia-800g,https://www.e-fresh.gr/en/nhpiako-rofhma-galaktos-se-skonh-3-etwn-almiron-5-nutricia-800g
 4500001568,"Baby cream, Fruit Cream, Nutricia (250 g)",Nutricia,Βρεφικές Κρέμες,0.25 kg,kg,14.96,,brefikh-krema-froytokrema-nutricia-250-g,https://www.e-fresh.gr/en/brefikh-krema-froytokrema-nutricia-250-g
 4500001569,"Baby cream, Vanilla and Rice flour, Nutricia (250 g)",Nutricia,Βρεφικές Κρέμες,0.25 kg,kg,14.96,,brefikh-krema-banilia-me-ryzaleyro-nutricia-250-g,https://www.e-fresh.gr/en/brefikh-krema-banilia-me-ryzaleyro-nutricia-250-g
 4500001576,"Baby Shampoo, Gold, Johnson's ( 300ml)",Johnson's,Χωρίς αντλία,0.3 lt,l,6.133,,sampoyan-gold-johnsons-300ml,https://www.e-fresh.gr/en/sampoyan-gold-johnsons-300ml
@@ -10877,7 +10892,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4500002225,"Organic Cream of 5 Cereals Without Milk, from the 5th Month Hipp (200g)",Hipp,Βρεφικές Κρέμες,0.2 kg,kg,23.4,,biologikh-krema-5-dhmhtriakwn-xwris-gala-apo-ton-5o-mhna-hipp-200g,https://www.e-fresh.gr/en/biologikh-krema-5-dhmhtriakwn-xwris-gala-apo-ton-5o-mhna-hipp-200g
 4500002259,"Baby cream, Vanilla and Rice flour, Nutricia (250 g)",Nutricia,Βρεφικές Κρέμες,0.25 kg,kg,14.96,,brefikh-krema-me-polydhmhtriaka-nutricia-250-g,https://www.e-fresh.gr/en/brefikh-krema-me-polydhmhtriaka-nutricia-250-g
 4500002260,"Baby cream, Vanilla and Rice flour, Nutricia (250 g)",Nutricia,Βρεφικές Κρέμες,0.25 kg,kg,14.96,,brefikh-krema-mpiskoto-nutricia-250-g,https://www.e-fresh.gr/en/brefikh-krema-mpiskoto-nutricia-250-g
-4500002261,"Baby cream, Vanilla and Rice flour, Nutricia (250 g)",Nutricia,Βρεφικές Κρέμες,0.25 kg,kg,9.4,,brefikh-krema-farin-lakte-nutricia-250-g,
+4500002261,"Baby cream, Vanilla and Rice flour, Nutricia (250 g)",Nutricia,Βρεφικές Κρέμες,0.25 kg,kg,9.4,,brefikh-krema-farin-lakte-nutricia-250-g,https://www.e-fresh.gr/en/brefikh-krema-farin-lakte-nutricia-250-g
 4500002264,Diapers Babylino Sensitive Mega Pack No6 (13-18Kg) (62pcs),Babylino,Ανοιχτές,62 pcs,piece,0.519,,brefikh-pana-no6-15-30-kg-mega-pack-sensitive-babylino-62tem,https://www.e-fresh.gr/en/brefikh-pana-no6-15-30-kg-mega-pack-sensitive-babylino-62tem
 4500002268,Cotton Pads Baby Calm n' Care Septona (50pcs),,Δίσκοι Βαμβακιού,1 pcs,piece,3,,diskoi-gia-apalo-katharismo-50tmx,https://www.e-fresh.gr/en/diskoi-gia-apalo-katharismo-50tmx
 4500002290,"Diapers, Pampers Premium Care, Size 2 (4-8 kg), (46pcs)",Pampers,Ανοιχτές,46 pcs,piece,0.272,,panes-premium-care-megethos-2-pampers-4-8-kg46tem,https://www.e-fresh.gr/en/panes-premium-care-megethos-2-pampers-4-8-kg46tem
@@ -11271,9 +11286,9 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4600001119,Cat Litter Le Chef (5 Kg),Le Chef,Άμμος,5 kg,kg,0.798,,ammos-ygieinhs-gia-gates-le-chef-5-kg,https://www.e-fresh.gr/en/ammos-ygieinhs-gia-gates-le-chef-5-kg
 4600001120,Cat Litter Green Apple Le Chef (5 Kg),Le Chef,Άμμος,5 kg,kg,0.97,,ammos-ygieinhs-gia-gates-me-arwma-prasino-mhlo-le-chef-5-kg,https://www.e-fresh.gr/en/ammos-ygieinhs-gia-gates-me-arwma-prasino-mhlo-le-chef-5-kg
 4600001121,"Dry Cat Food with Veal, Liver, Vegetables Adult All Stages Le Chef (2 Kg)",Le Chef,Ξηρά Τροφή,2 kg,kg,3.295,,xhra-trofh-gia-gates-me-mosxari-sykwti-laxanika-adult-all-stages-le-chef-15-kg,https://www.e-fresh.gr/en/xhra-trofh-gia-gates-me-mosxari-sykwti-laxanika-adult-all-stages-le-chef-15-kg
-4600001123,Cat food Veal with Carrots in Le Chef Sauce (100g),Le Chef,Υγρή Τροφή,0.1 kg,kg,6.4,,trofh-gia-gates-syndyasmos-ygrhs-kai-xhrhs-trofhs-mosxari-me-karota-se-saltsa-le-chef-100g,
+4600001123,Cat food Veal with Carrots in Le Chef Sauce (100g),Le Chef,Υγρή Τροφή,0.1 kg,kg,6.4,,trofh-gia-gates-syndyasmos-ygrhs-kai-xhrhs-trofhs-mosxari-me-karota-se-saltsa-le-chef-100g,https://www.e-fresh.gr/en/trofh-gia-gates-syndyasmos-ygrhs-kai-xhrhs-trofhs-mosxari-me-karota-se-saltsa-le-chef-100g
 4600001124,Cat food Chicken in Le Chef Sauce (100g),Le Chef,Υγρή Τροφή,0.1 kg,kg,6.4,,trofh-gia-gates-kotopoylo-se-saltsa-le-chef-100g,
-4600001125,Cat food Salmon and Tuna in Sauce in Le Chef Sauce (100g),Le Chef,Υγρή Τροφή,0.1 kg,kg,6.4,,trofh-gia-gates-mosxari-me-solwmo-kai-tono-se-saltsa-le-chef-100g,
+4600001125,Cat food Salmon and Tuna in Sauce in Le Chef Sauce (100g),Le Chef,Υγρή Τροφή,0.1 kg,kg,6.4,,trofh-gia-gates-mosxari-me-solwmo-kai-tono-se-saltsa-le-chef-100g,https://www.e-fresh.gr/en/trofh-gia-gates-mosxari-me-solwmo-kai-tono-se-saltsa-le-chef-100g
 4600001126,Le Chef Stuffed Dog Biscuits with Meat (400g),Le Chef,"Μπισκότα, λιχουδιές",0.4 kg,kg,6.3,,gemista-mpiskota-gia-skyloys-me-kreas-le-chef-400g,https://www.e-fresh.gr/en/gemista-mpiskota-gia-skyloys-me-kreas-le-chef-400g
 4600001127,Le Chef Vanilla Scented Crunchy Cookies for Small Dogs (400g),Le Chef,"Μπισκότα, λιχουδιές",0.4 kg,kg,6.625,,tragana-mpiskota-gia-mikroswmoys-skyloys-me-arwma-banilias-le-chef-400g,https://www.e-fresh.gr/en/tragana-mpiskota-gia-mikroswmoys-skyloys-me-arwma-banilias-le-chef-400g
 4600001128,Purina One Mini Delicate Salmon and Rice Dry Dog Food (800g),Purina One,Ξηρά Τροφή,0.8 kg,kg,7.137,,xhra-trofh-gia-skyloys-mini-delicate-solwmos-kai-ryzi-purina-one-800g,https://www.e-fresh.gr/en/xhra-trofh-gia-skyloys-mini-delicate-solwmos-kai-ryzi-purina-one-800g
@@ -12045,7 +12060,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4700006578,"Ordinary white Napkins 30x30 Softex Giga ,100 Plies",Softex,Χαρτοπετσέτες,100 pcs,piece,0.013,,xartopetsetes-leykes-giga-30x30-softex-100-tem,https://www.e-fresh.gr/en/xartopetsetes-leykes-giga-30x30-softex-100-tem
 4700006579,"Microfibre cloths, Magic Spongo, Madona (10 pcs)",Madona,Πανάκια για Ξεσκόνισμα,1 pcs,piece,4.9,,pania-mikroinwn-magic-spongo-madona-10-tem,https://www.e-fresh.gr/en/pania-mikroinwn-magic-spongo-madona-10-tem
 4700006580,Paper Plates Medium 20cm White (10pcs),Decorata,Καλαμάκια & είδη μιας χρήσης,10 pcs,piece,0.129,,xartina-piata-mesaia-20ek-leyka-10tem,https://www.e-fresh.gr/en/xartina-piata-mesaia-20ek-leyka-10tem
-4700006583,Electrical Appliance with Vanilla Airwick (19 ml),Airwick,Αρωματικά χώρου,0.19 lt,l,25.737,,hlektrikh-syskeyh-me-arwmatiko-xwroy-banilia-airwick-19-ml-1,
+4700006583,Electrical Appliance with Vanilla Airwick (19 ml),Airwick,Αρωματικά χώρου,0.19 lt,l,25.737,,hlektrikh-syskeyh-me-arwmatiko-xwroy-banilia-airwick-19-ml-1,https://www.e-fresh.gr/en/hlektrikh-syskeyh-me-arwmatiko-xwroy-banilia-airwick-19-ml-1
 4700006585,The Original Lunchbag Kids - Monkey The LunchBags (1 pc),Lunchbag,Τσάντες φαγητού,1 pcs,piece,35.9,,the-original-lunchbag-kids-monkey-the-lunchbags-1-tem,https://www.e-fresh.gr/en/the-original-lunchbag-kids-monkey-the-lunchbags-1-tem
 4700006586,The Original Lunchbag - Jaguar 2.0 The LunchBags (1 pc),Lunchbag,Τσάντες φαγητού,1 pcs,piece,25.9,,the-original-lunchbag-jaguar-20-the-lunchbags-1-tem,https://www.e-fresh.gr/en/the-original-lunchbag-jaguar-20-the-lunchbags-1-tem
 4700006587,"Corrector Roller, Pritt (1 pc)",Pritt,Γραφική Ύλη,1 pcs,piece,3.41,,diorthwtiko-roller-pritt-1-tem,https://www.e-fresh.gr/en/diorthwtiko-roller-pritt-1-tem
@@ -12074,6 +12089,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4700006620,"Replacement Cartridge, Liquid repellent, 60 nights, Aroxol (2 pcs)",Aroxol,Εντομοκτόνα,2 pcs,piece,3.985,,antallaktiko-ygro-apwthhtiko-60-nyxtes-aroxol-2tem,https://www.e-fresh.gr/en/antallaktiko-ygro-apwthhtiko-60-nyxtes-aroxol-2tem
 4700006621,"Liquid repellent with device, 60 nights, Aroxol",Aroxol,Εντομοκτόνα,1 pcs,piece,8.98,,ygro-apwthhtiko-set-me-syskeyh-60-nyxtes-aroxol,https://www.e-fresh.gr/en/ygro-apwthhtiko-set-me-syskeyh-60-nyxtes-aroxol
 4700006623,"Cockroach Insecticide, Aroxol (300ml)",Aroxol,Εντομοκτόνα,0.3 lt,l,15.333,,katsaridoktono-aroxol-300ml,https://www.e-fresh.gr/en/katsaridoktono-aroxol-300ml
+4700006625,Airwick Electric Appliance Refill - Vanilla (19 ml),Airwick,Αρωματικά χώρου,0.019 lt,l,220.526,,antallaktiko-hlektrikhs-syskeyhs-banilia-airwick-19-ml-1,https://www.e-fresh.gr/en/antallaktiko-hlektrikhs-syskeyhs-banilia-airwick-19-ml-1
 4700006630,"Insecticide for cockroaches and ants, Crawiling Baygon (400 ml)",Baygon,Εντομοκτόνα,0.4 lt,l,15.85,,entomoktono-gia-katsarides-kai-myrmhgkia-crawling-baygon-400-ml-2,https://www.e-fresh.gr/en/entomoktono-gia-katsarides-kai-myrmhgkia-crawling-baygon-400-ml-2
 4700006636,"Mosquito Repellent Tablets, Baygon (30 pcs)",Baygon,Εντομοκτόνα,30 pcs,piece,0.119,,plakidia-kata-twn-koynoypiwn-baygon-30-tem-1,https://www.e-fresh.gr/en/plakidia-kata-twn-koynoypiwn-baygon-30-tem-1
 4700006639,Pocket pen corrector Pritt (1 pcs),Pritt,Γραφική ύλη,1 pcs,piece,2.26,,diorthwtiko-stylo-pritt-1-tem,https://www.e-fresh.gr/en/diorthwtiko-stylo-pritt-1-tem
@@ -12121,7 +12137,7 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4700006708,Facial Endless Tissues (100 sheets),Endless,Χαρτομάντηλα,0.187 kg,kg,8.717,,xartomanthla-facial-endless-100-fylla,https://www.e-fresh.gr/en/xartomanthla-facial-endless-100-fylla
 4700006709,Napkins Plain Lime Green 3-ply 33x33cm Fasana (20pcs),Fasana,Χαρτοπετσέτες,20 pcs,piece,0.066,,xartopetsetes-monoxrwmes-laxani-3fylles-33x33cm-fasana-20tem,https://www.e-fresh.gr/en/xartopetsetes-monoxrwmes-laxani-3fylles-33x33cm-fasana-20tem
 4700006710,Napkins Plain Powder Pink 3-ply 33x33cm Fasana (20pcs),Fasana,Χαρτοπετσέτες,20 pcs,piece,0.066,,xartopetsetes-monoxrwmes-roz-3fylles-33x33cm-fasana-20tem,https://www.e-fresh.gr/en/xartopetsetes-monoxrwmes-roz-3fylles-33x33cm-fasana-20tem
-4700006711,Napkins Plain Orange 3-ply 33x33cm Fasana (20pcs),Fasana,Χαρτοπετσέτες,20 pcs,piece,0.066,,xartopetsetes-monoxrwmes-portokali-3fylles-33x33cm-fasana-20tem,
+4700006711,Napkins Plain Orange 3-ply 33x33cm Fasana (20pcs),Fasana,Χαρτοπετσέτες,20 pcs,piece,0.066,,xartopetsetes-monoxrwmes-portokali-3fylles-33x33cm-fasana-20tem,https://www.e-fresh.gr/en/xartopetsetes-monoxrwmes-portokali-3fylles-33x33cm-fasana-20tem
 4700006712,Musk Good Mood Endless 3-ply Toilet Paper (8 rolls*85g),Endless,Χαρτιά Υγείας,8 pcs,piece,0.425,,xarti-ygeias-3fyllo-musk-good-mood-endless-8-rola85g,https://www.e-fresh.gr/en/xarti-ygeias-3fyllo-musk-good-mood-endless-8-rola85g
 4700006713,Pritt Craft Glue (100gr),Pritt,Γραφική Ύλη,0.1 kg,kg,26.2,,kolla-xeirotexnias-pritt-100gr,https://www.e-fresh.gr/en/kolla-xeirotexnias-pritt-100gr
 4700006714,Wc Block Pine Klinex (2*50g),Klinex,Στερεά μπλοκ,2 pcs,piece,1.21,,wc-block-peyko-klinex-250g,https://www.e-fresh.gr/en/wc-block-peyko-klinex-250g
@@ -12154,6 +12170,8 @@ code,name,brand,category,size,unit,unit_price,ean,slug,url
 4700006775,Large Waste Bags 45L 52x75cm PK63 Rodo (10 pcs),Rodo,Σακούλες Απορριμμάτων Μικρές,20 pcs,piece,0.053,,sakoyles-aporrimmatwn-megales-45lt-52x75cm-rk63-rodo-10-tem,https://www.e-fresh.gr/en/sakoyles-aporrimmatwn-megales-45lt-52x75cm-rk63-rodo-10-tem
 4700006779,Toilet Paper 4ply Premium Endless (8 rolls *190g),Endless,Χαρτιά Υγείας,1.52 kg,kg,3.796,,xarti-ygeias-2fyllo-premium-endless-8-rola-190g,
 4700006780,Endless Premium 2-Ply Toilet Paper (10 rolls * 185g),Endless,Χαρτιά Υγείας,1.52 kg,kg,3.796,,xarti-ygeias-2fyllo-premium-endless-10rola-190g,https://www.e-fresh.gr/en/xarti-ygeias-2fyllo-premium-endless-10rola-190g
+4700006781,Duni 40x40 Dunisoft Luxury Black Paper Napkins Duni (12 pcs),Endless,Χαρτοπετσέτες,12 pcs,piece,0.008,,xartopetsetes-polyteleias-duni-mayres-40x40-dunisoft-12-tem,https://www.e-fresh.gr/en/xartopetsetes-polyteleias-duni-mayres-40x40-dunisoft-12-tem
+4700006783,"Luxury Napkins, Burgundy,Duni 40x40, Dunisoft (12 pcs)",Endless,Χαρτοπετσέτες,12 pcs,piece,0.008,,xartopetsetes-polyteleias-duni-mpornto-40x40-dunisoft-12-tem,https://www.e-fresh.gr/en/xartopetsetes-polyteleias-duni-mpornto-40x40-dunisoft-12-tem
 4800000086,"Latex Gloves with Powder, M Filoskin (100 pcs)",Filoskin,"Μάσκες, Γάντια & Σύριγγες",100 pcs,piece,0.06,,gantia-latex-me-poydra-m-filoskin-100-tmx,https://www.e-fresh.gr/en/gantia-latex-me-poydra-m-filoskin-100-tmx
 4800000087,"Latex Gloves with Powder, L Filoskin (100 pcs)",Filoskin,"Μάσκες, Γάντια & Σύριγγες",100 pcs,piece,0.06,,gantia-latex-me-poydra-l-filoskin-100-tmx,https://www.e-fresh.gr/en/gantia-latex-me-poydra-l-filoskin-100-tmx
 4800000092,"Earplugs, Soft sponge, Ohropax (1 pair)",Ohropax,Ωτοασπίδες,1 pcs,piece,0.99,,wtoaspides-malako-sfoyggari-ohropax-1-zeygari,https://www.e-fresh.gr/en/wtoaspides-malako-sfoyggari-ohropax-1-zeygari
