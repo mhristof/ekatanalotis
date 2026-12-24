@@ -767,13 +767,13 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 196537,3 WAY ΠΑΠΙ WC ΓΙΑ ΚΑΖΑΝΑΚΙ 50ΓΡ.,DUCK,50gr,galaxias,5000204617078,DUCK®  ΓΙΑ ΤΟ ΚΑΖΑΝΑΚΙ,,,0.27,ok
 196537,3 WAY ΠΑΠΙ WC ΓΙΑ ΚΑΖΑΝΑΚΙ 50ΓΡ.,DUCK,50gr,mymarket,509201,Duck Block Για Καζανάκι 3 σε 1 50gr,Duck,,0.31,ok
 196802,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΑΠΑΛΗ TOP DOWN 265ΓΡ,HELLMANN΄S,265γρ.,ab,7084732,Μουστάρδα Απαλή Top Down 265 ml,HELLMANN'S,265 γρ,0.84,ok
-196802,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΑΠΑΛΗ TOP DOWN 265ΓΡ,HELLMANN΄S,265γρ.,galaxias,8718114877792,HELLMANN'S ΜΟΥΣΤAΡΔΑ ΑΠΑΛΗ ΤΟΠΝΤ 12Χ265Γ,,,0.6,size
+196802,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΑΠΑΛΗ TOP DOWN 265ΓΡ,HELLMANN΄S,265γρ.,galaxias,8718114877792,HELLMANN'S ΜΟΥΣΤAΡΔΑ ΑΠΑΛΗ 265ΓΡ,,,0.65,ok
 196802,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΑΠΑΛΗ TOP DOWN 265ΓΡ,HELLMANN΄S,265γρ.,mymarket,207404,Hellmann's Μουστάρδα Απαλή 265gr,Hellmanns,,0.7,ok
 197067,HELLMANNS ΜΑΓΙΟΝΕΖΑ ΑΝΑΠΛΗΡΩΜΑ LIGHT 450ΓΡ,HELLMANN΄S,450γρ.,ab,7069521,Μαγιονέζα Light 450 gr,HELLMANN'S,450 γρ,0.64,ok
-197067,HELLMANNS ΜΑΓΙΟΝΕΖΑ ΑΝΑΠΛΗΡΩΜΑ LIGHT 450ΓΡ,HELLMANN΄S,450γρ.,galaxias,8722700498728,HELLMANN'S ΜΑΓΙΟΝΕΖΑ LIGHT 12X450ML,,,0.46,ok
+197067,HELLMANNS ΜΑΓΙΟΝΕΖΑ ΑΝΑΠΛΗΡΩΜΑ LIGHT 450ΓΡ,HELLMANN΄S,450γρ.,galaxias,8722700498728,Hellmann's Light Μαγιονέζα 450ml,,,0.39,ok
 197067,HELLMANNS ΜΑΓΙΟΝΕΖΑ ΑΝΑΠΛΗΡΩΜΑ LIGHT 450ΓΡ,HELLMANN΄S,450γρ.,mymarket,110270,Hellmann's Light Μαγιονέζα 450ml,Hellmanns,,0.43,ok
 197072,HELLMANNS ΜΑΓΙΟΝΕΖΑ REAL T.D. 430ML,HELLMANN΄S,430ml,ab,7127630,Μαγιονέζα Real Top Down 430 ml,HELLMANN'S,430 ml,0.65,ok
-197072,HELLMANNS ΜΑΓΙΟΝΕΖΑ REAL T.D. 430ML,HELLMANN΄S,430ml,galaxias,8722700491194,Hellmann's Real Μαγιονέζα Πλαστικό Squeezy 430ml,,,0.39,ok
+197072,HELLMANNS ΜΑΓΙΟΝΕΖΑ REAL T.D. 430ML,HELLMANN΄S,430ml,galaxias,8722700491194,Hellmann's Real Μαγιονέζα 430ml,,,0.56,ok
 197072,HELLMANNS ΜΑΓΙΟΝΕΖΑ REAL T.D. 430ML,HELLMANN΄S,430ml,mymarket,110273,Hellmann's Μαγιονέζα Top Down 430ml,Hellmanns,,0.55,ok
 197076,HELLMANNS ΜΑΓΙΟΝΕΖΑ 225ML,HELLMANN΄S,225ml,ab,7069993,Μαγιονέζα Real 225 ml,HELLMANN'S,225 ml,0.66,ok
 197076,HELLMANNS ΜΑΓΙΟΝΕΖΑ 225ML,HELLMANN΄S,225ml,galaxias,8718114717029,Hellmann's Real Μαγιονέζα 225ml,,,0.68,ok
@@ -785,7 +785,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 197079,HELLMANNS ΜΑΓΙΟΝΕΖΑ 650ML,HELLMANN΄S,650ml,galaxias,8718114717128,Hellmann's Real Μαγιονέζα 650ml,,,0.68,ok
 197079,HELLMANNS ΜΑΓΙΟΝΕΖΑ 650ML,HELLMANN΄S,650ml,mymarket,110107,Hellmann's Real Μαγιονέζα Real 650ml,Hellmanns,,0.59,ok
 197997,HELLMANNS ΜΑΓΙΟΝΕΖΑ LIGHT 225ML,HELLMANN΄S,225ml,ab,7069507,Μαγιονέζα Light 225 gr,HELLMANN'S,225 γρ,0.8,ok
-197997,HELLMANNS ΜΑΓΙΟΝΕΖΑ LIGHT 225ML,HELLMANN΄S,225ml,galaxias,8722700498704,HELLMANNS ΜΑΓΙΟΝΕΖΑ LIGHT 12X225ML,,,0.73,size
+197997,HELLMANNS ΜΑΓΙΟΝΕΖΑ LIGHT 225ML,HELLMANN΄S,225ml,galaxias,8722700498704,Hellmann's Light Μαγιονέζα 225ml,,,0.59,ok
 197997,HELLMANNS ΜΑΓΙΟΝΕΖΑ LIGHT 225ML,HELLMANN΄S,225ml,mymarket,110271,Hellmann's Light Μαγιονέζα 225ml,Hellmanns,,0.65,ok
 198232,ΛΙΜΑ ΝΥΧΙΩΝ 16CM Ν.602,ZAN SOT,16cm,galaxias,5201575203031,ΛΙΜΑ ΝΥΧΙΩΝ ΔΙΑΜΑΝΤΕ 16 cm.,,,0.34,ok
 198232,ΛΙΜΑ ΝΥΧΙΩΝ 16CM Ν.602,ZAN SOT,16cm,mymarket,654209,Λίμα Νυχιών 16cm 20303,,,0.46,ok
@@ -1498,7 +1498,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 260442,ADORO COTTAGE CHEESE 200ΓΡ,ADORO,200γρ.,ab,7835415,Τυρί Cottage 200g,ADORO,200 γρ,0.37,ok
 260442,ADORO COTTAGE CHEESE 200ΓΡ,ADORO,200γρ.,galaxias,5201415207199,ADORO COTTAGE CHEESE 200ΓΡ.,,,0.91,ok
 260546,HELLMANN΄S KETCHUP SQUEEZY 540ΓΡ,HELLMANN΄S,540gr,ab,7707311,Κέτσαπ Classic 540g,HELLMANN'S,540 γρ,0.3,ok
-260546,HELLMANN΄S KETCHUP SQUEEZY 540ΓΡ,HELLMANN΄S,540gr,galaxias,8720182622686,HELLMANN’S ΚΕΤΣΑΠ ΣΚΟΥΗΖΥ 12X540 ΓΡ,,,0.3,size
+260546,HELLMANN΄S KETCHUP SQUEEZY 540ΓΡ,HELLMANN΄S,540gr,galaxias,8720182622686,Hellmann's Ketchup Normal Squeezy,,,0.53,ok
 260546,HELLMANN΄S KETCHUP SQUEEZY 540ΓΡ,HELLMANN΄S,540gr,mymarket,227035,Hellmann's Κέτσαπ Classic 540gr,Hellmanns,,0.38,ok
 260569,NUTRI VALLEY PROTEIN BAR MILK CHOCOLATE 3*40ΓΡ,NUTRI VALLEY,3*40gr,mymarket,272232,Nutri Valley Protein Bar Milk Chocolate 3x40gr,Nutri Valley,,0.88,ok
 2607,FINSBURY GIN 700ML,FINSBURY,700ml,galaxias,4062400020404,FINSBURY 70 CL ΤΖΙΝ,,,0.25,ok
@@ -3123,7 +3123,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 608591,ENERGIZER ΑΛΚΑΛΙΚΕΣ ΜΠΑΤΑΡΙΕΣ ΑΑ 4 ΤΕΜ,ENERGIZER,4τεμ.,galaxias,7638900246599,Energizer Αλκαλικές Μπαταρίες ΑΑ 4 τεμ.,,,0.94,ok
 608591,ENERGIZER ΑΛΚΑΛΙΚΕΣ ΜΠΑΤΑΡΙΕΣ ΑΑ 4 ΤΕΜ,ENERGIZER,4τεμ.,mymarket,953455,Energizer Power Μπαταρία Αλκαλική ΑΑ 4τεμάχια,Energizer,,0.45,ok
 61076,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 500ΓΡ,HELLMANN΄S,500γρ.,ab,7084730,Μουστάρδα Απαλή 500 gr,HELLMANN'S,500 γρ,0.56,ok
-61076,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 500ΓΡ,HELLMANN΄S,500γρ.,galaxias,5201080113245,HELLMANN'S ΑΠΑΛΗ ΜΟΥΣΤΑΡΔΑ 12X500 ΓΡ,,,0.44,size
+61076,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 500ΓΡ,HELLMANN΄S,500γρ.,galaxias,5201080113245,HELLMANN'S ΑΠΑΛΗ ΜΟΥΣΤΑΡΔΑ 500 ΓΡ,,,0.47,ok
 61076,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 500ΓΡ,HELLMANN΄S,500γρ.,mymarket,207407,Hellmann's Μουστάρδα Απαλή 500gr,Hellmanns,,0.62,ok
 6112,ΟΥΖΟ ΠΛΩΜΑΡΙΟΥ 700ML.,ΟΥΖΟ ΠΛΩΜΑΡΙΟΥ,700ml,ab,7091271,Ούζο Πλωμαρίου 700ml,ΠΛΩΜΑΡΙ,700 ml,0.89,ok
 6112,ΟΥΖΟ ΠΛΩΜΑΡΙΟΥ 700ML.,ΟΥΖΟ ΠΛΩΜΑΡΙΟΥ,700ml,galaxias,5202413007019,ΠΛΩΜΑΡΙ Ούζο 700ml,,,0.6,ok
@@ -3289,7 +3289,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 64504,ΑΝΑΤΟΛΗ ΜΙΞ ΓΙΑ ΚΟΤΟΠΟΥΛΟ ΜΕΤΑΛΛΙΚΟ 55ΓΡ,ΑΝΑΤΟΛΗ,55gr,galaxias,5201589012261,Μείγμα για Κοτόπουλο 55g,,,0.29,ok
 64504,ΑΝΑΤΟΛΗ ΜΙΞ ΓΙΑ ΚΟΤΟΠΟΥΛΟ ΜΕΤΑΛΛΙΚΟ 55ΓΡ,ΑΝΑΤΟΛΗ,55gr,mymarket,217214,ΑΝΑΤΟΛΗ Μιξ Για Κοτόπουλα Μεταλλικό 55gr,ΑΝΑΤΟΛΗ,,0.84,ok
 64605,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΠΙΚΑΝΤΙΚΗ 500ΓΡ,HELLMANN΄S,500γρ.,ab,7084731,Μουστάρδα Hot Πικάντικη 500 gr,HELLMANN'S,500 γρ,0.76,ok
-64605,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΠΙΚΑΝΤΙΚΗ 500ΓΡ,HELLMANN΄S,500γρ.,galaxias,5201080113269,HELLMANN'S ΠΙΚΑΝΤΙΚΗ ΜΟΥΣΤΑΡΔ 12Χ500ΓΡ,,,0.55,size
+64605,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΠΙΚΑΝΤΙΚΗ 500ΓΡ,HELLMANN΄S,500γρ.,galaxias,5201080113269,HELLMANN'S ΠΙΚΑΝΤΙΚΗ ΜΟΥΣΤΑΡΔΑ 500ΓΡ,,,0.63,ok
 64605,HELLMANNS ΜΟΥΣΤΑΡΔΑ ΠΙΚΑΝΤΙΚΗ 500ΓΡ,HELLMANN΄S,500γρ.,mymarket,207409,Hellmann's Μουστάρδα Πικάντικη 500gr,Hellmanns,,1.0,ok
 64641,ΚΑΡΑΜΕΛΕΣ MASTIC DROPS (ΧΩΡΙΣ ΖΑΧΑΡΗ)150ΓΡ,ΛΑΒΔΑΣ,150gr,ab,7064881,Καραμέλες Mastic Drops Sugar Free 150g 150g,ΛΑΒΔΑΣ,150 γρ,0.47,ok
 64641,ΚΑΡΑΜΕΛΕΣ MASTIC DROPS (ΧΩΡΙΣ ΖΑΧΑΡΗ)150ΓΡ,ΛΑΒΔΑΣ,150gr,galaxias,5201583042622,ΛΑΒΔΑΣ MASTIC DROPS ΧΩΡΙΣ ΖΑΧΑΡΗ 150ΓΡ.,,,0.74,ok
@@ -3637,7 +3637,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 700094,ZERO ΚΑΡΑΜΕΛΕΣ ΕΥΚΑΛΥΠΤΟΣ  0% 32ΓΡ,ZERO,32gr,galaxias,5201583086213,ZERO ΚΑΡΑΜΕΛΕΣ ΕΥΚΑΛΥΠΤΟΣ 0% ΖΑΧΑΡΗ 32ΓΡ.,,,0.65,ok
 700094,ZERO ΚΑΡΑΜΕΛΕΣ ΕΥΚΑΛΥΠΤΟΣ  0% 32ΓΡ,ZERO,32gr,mymarket,339038,Zero Καραμέλες Ευκάλυπτος 32gr,Zero,,0.83,ok
 700097,HELLMANNS MAX ΚΕΤΣΑΠΙΤΟ TOP DOWN 460ΓΡ,HELLMANN΄S,460γρ.,ab,7139468,Κέτσαπ Ketchupito Max 460gr,HELLMANN'S,460 γρ,0.37,ok
-700097,HELLMANNS MAX ΚΕΤΣΑΠΙΤΟ TOP DOWN 460ΓΡ,HELLMANN΄S,460γρ.,galaxias,8712100599446,Hellmann's Ketchupito 460g (430ml),,,0.26,ok
+700097,HELLMANNS MAX ΚΕΤΣΑΠΙΤΟ TOP DOWN 460ΓΡ,HELLMANN΄S,460γρ.,galaxias,8712100599446,Hellmann's MAX Κετσαπίτο,,,0.58,ok
 700097,HELLMANNS MAX ΚΕΤΣΑΠΙΤΟ TOP DOWN 460ΓΡ,HELLMANN΄S,460γρ.,mymarket,227954,Hellmann's Max Κετσαπίτο 460gr,Hellmanns,,0.69,ok
 70010,ΦΥΛΛΟ ΚΡΟΥΣΤΑΣ ΚΤΨ 450ΓΡ ΚΑΝΑΚΗ,ΚΑΝΑΚΙ,450gr,ab,7081711,Φύλλο Κατεψυγμένο Κρούστας 450gr,KANAKI,450 γρ,0.51,ok
 70010,ΦΥΛΛΟ ΚΡΟΥΣΤΑΣ ΚΤΨ 450ΓΡ ΚΑΝΑΚΗ,ΚΑΝΑΚΙ,450gr,galaxias,5201063315109,ΚΑΝΑΚΙ Φύλλο Κρούστας κατεψυγμένο 450g,,,0.49,ok
@@ -4003,7 +4003,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 705073,CATISFACTION ΣΝΑΚ ΓΑΤΑΣ ΜΕ ΚΟΤΟΠΟΥΛΟ 60ΓΡ,CATISFACTIONS,60gr,ab,7294851,Snack Γάτας Κοτόπουλο 60g,CATISFACTIONS,60 γρ,0.6,ok
 705073,CATISFACTION ΣΝΑΚ ΓΑΤΑΣ ΜΕ ΚΟΤΟΠΟΥΛΟ 60ΓΡ,CATISFACTIONS,60gr,galaxias,5998749117774,Catisfactions Λιχουδιές Γάτας με Κοτόπουλο 60g,,,0.58,ok
 705073,CATISFACTION ΣΝΑΚ ΓΑΤΑΣ ΜΕ ΚΟΤΟΠΟΥΛΟ 60ΓΡ,CATISFACTIONS,60gr,mymarket,290940,Catisfaction Ξηρά Τροφή Γάτας Κοτόπουλο 60gr,Catisfaction,,0.47,ok
-705087,VIVA ΚΑΡΟΤ-ΜΗΛΟ-ΠΟΡΤ 1L,VIVA,1L,galaxias,5203342500237,VIVA FRESH ΜΗΛ-ΠΟΡ-ΚΑΡ. ΦΧ.1LT.,,,0.14,ok
+705087,VIVA ΚΑΡΟΤ-ΜΗΛΟ-ΠΟΡΤ 1L,VIVA,1L,galaxias,5203342500237,VIVA ΜΗΛ-ΠΟΡ-ΚΑΡ. ΦΧ.1LT.,,,0.16,ok
 705094,ALFA ΚΕΦΑΤΑ ΛΟΥΚΑΝΙΚΟΠ ΚΟΥΡΟΥ 800ΓΡ,ALFA,800γρ.,ab,7468795,Λουκανικοπιτάκια Κατεψυγμένα Κλασικά Κουρού 800gr,ALFA,800 γρ,0.34,ok
 705094,ALFA ΚΕΦΑΤΑ ΛΟΥΚΑΝΙΚΟΠ ΚΟΥΡΟΥ 800ΓΡ,ALFA,800γρ.,galaxias,5202535062057,Alfa Λουκανικοπιτακια Κουρου 800γρ.,,,0.5,ok
 705094,ALFA ΚΕΦΑΤΑ ΛΟΥΚΑΝΙΚΟΠ ΚΟΥΡΟΥ 800ΓΡ,ALFA,800γρ.,mymarket,157726,Alfa Λουκανικοπιτάκια Κουρού Κατεψυγμένα 800gr,Alfa,,0.38,ok
@@ -4556,7 +4556,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 713049,ΑΜΠΕΛΗΣΙΟΥΣ OINOΣ ΕΡΥΘΡΟΣ ΞΗΡΟΣ 500ML,ΑΜΠΕΛΗΣΙΟΥΣ,500ml,galaxias,5202942000130,ΑΜΠΕΛΗΣΙΟΥΣ ΕΡΥΘΡΟΣ ΞΗΡΟΣ 500ML.,,,0.73,ok
 713050,ΑΜΠΕΛΗΣΙΟΥΣ ΟΙΝΟΣ ΗΜΙΓΛΥΚΟΣ ΕΡΥΘΡΟΣ 500ML,ΑΜΠΕΛΗΣΙΟΥΣ,500ml,galaxias,5202942000147,ΑΜΠΕΛΗΣΙΟΥΣ ΗΜΙΓΛΥΚΟΣ ΕΡΥΘΡΟΣ 500ML.,,,0.76,ok
 713051,ΑΜΠΕΛΗΣΙΟΥΣ ΟΙΝΟΣ ΡΟΖΕ ΗΜΙΓΛΥΚΟΣ 500ML,ΑΜΠΕΛΗΣΙΟΥΣ,500ml,galaxias,5202942000154,ΑΜΠΕΛΗΣΙΟΥΣ ΡΟΖΕ ΗΜΙΓΛΥΚΟ 500ML.,,,0.61,ok
-713091,VIVA ΧΥΜΟΣ ΜΗΛΟ 250ML,VIVA,250ml,galaxias,5203342510076,VIVA FRESH ΜΗΛΟ Φ.Χ. 250ML.,,,0.23,ok
+713091,VIVA ΧΥΜΟΣ ΜΗΛΟ 250ML,VIVA,250ml,galaxias,5203342510076,VIVA ΜΗΛΟ ΦΧ 250ML.,,,0.27,ok
 713200,SOMERSBY WATERMELON ΦΙΑΛΗ 330ML,SOMERSBY,330ml,ab,7434770,Μηλίτης Καρπούζι Φιάλη 330ml,SOMERSBY,330 ml,0.31,ok
 713200,SOMERSBY WATERMELON ΦΙΑΛΗ 330ML,SOMERSBY,330ml,galaxias,3800022701148,Somersby Μηλίτης με γεύση Καρπούζι Φιάλη 330ml,,,0.27,ok
 713200,SOMERSBY WATERMELON ΦΙΑΛΗ 330ML,SOMERSBY,330ml,mymarket,425300,Somersby Μηλίτης Watermelon 330ml,Somersby,,0.49,ok
@@ -4912,7 +4912,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 719195,LE COQ MOJITO RTD 330ML,LE COQ,330ml,galaxias,4740098090649,LE COQ COCKTAIL MOJITO 330ML,,,0.32,ok
 719195,LE COQ MOJITO RTD 330ML,LE COQ,330ml,mymarket,425022,Le Coq Coctail Mojito Classic 330ml,LE COQ,,0.32,ok
 719227,HELLMANNS ΣΑΛΤΣΑ BBQ ORIGINAL TOP DOWN 250ML,HELLMANN΄S,250ml,ab,7436756,Σάλτσα BBQ Original 250 ml,HELLMANN'S,250 ml,0.69,ok
-719227,HELLMANNS ΣΑΛΤΣΑ BBQ ORIGINAL TOP DOWN 250ML,HELLMANN΄S,250ml,galaxias,8712566394197,HELLMANN’S ΣΑΛΤΣΑ BARBEQUE ORIGINAL,,,0.43,ok
+719227,HELLMANNS ΣΑΛΤΣΑ BBQ ORIGINAL TOP DOWN 250ML,HELLMANN΄S,250ml,galaxias,8712566394197,Hellmann's BBQ Sauce,,,0.18,ok
 719227,HELLMANNS ΣΑΛΤΣΑ BBQ ORIGINAL TOP DOWN 250ML,HELLMANN΄S,250ml,mymarket,235114,Hellmann's Σάλτσα Barbecue Original 250ml,Hellmanns,,0.52,ok
 719230,LIPOSAN BLISTER ΒΑΝΙΛΙΑ-ΒΟΥΤΥΡΟ 4.8ΓΡ,LIPOSAN,"4,8γρ.",ab,7349071,Lip Balm Vanilla Buttercream με Βούτυρο Καριτέ 4.8g,LIPOSAN,5 γρ,0.27,ok
 719230,LIPOSAN BLISTER ΒΑΝΙΛΙΑ-ΒΟΥΤΥΡΟ 4.8ΓΡ,LIPOSAN,"4,8γρ.",galaxias,4005900986177,LIPOSAN Vanilla Butter Cream,,,0.2,ok
@@ -5908,7 +5908,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 734987,ΜΥΡΤΙΛΑ BLUEBERRIES 125ΓΡ ΕΙΣΑΓΩΓΗΣ ΚΛΙ,,125gr,mymarket,192355,Μύρτιλο Εισαγωγής 125gr,,,0.41,ok
 73587,VIVA ΦΡΟΥΤΟΠΟΤΟ ΛΕΜΟΝΙ 1L,VIVA,1L,galaxias,5203342500114,VIVA ΛΕΜΟΝΙ ΦΠ 1LT.,,,0.21,ok
 73655,VIVA  ΧΥΜΟΣ ΜΗΛΟ 1L,VIVA,1L,ab,7566965,Χυμός Μήλο 1lt,VIVA FRESH,1 λιτ,0.5,ok
-73655,VIVA  ΧΥΜΟΣ ΜΗΛΟ 1L,VIVA,1L,galaxias,5203342500022,VIVA FRESH ΜΗΛΟ ΦΧ.1LT.,,,0.14,ok
+73655,VIVA  ΧΥΜΟΣ ΜΗΛΟ 1L,VIVA,1L,galaxias,5203342500022,VIVA ΜΗΛΟ ΦΧ.1LT.,,,0.17,ok
 73655,VIVA  ΧΥΜΟΣ ΜΗΛΟ 1L,VIVA,1L,mymarket,412099,Viva Fresh Φυσικός Χυμός Μήλο 1lt,VIVA FRESH,,0.36,ok
 73705,COCA COLA ZERO SLK KOYTI 6*330ML (5+1)Δ,COCA COLA,6*330ml,ab,7097214,Αναψυκτικό Cola Zero Κουτί 6x330ml 5+1 Δώρο,COCA COLA,"1,98 λιτ",0.33,ok
 73705,COCA COLA ZERO SLK KOYTI 6*330ML (5+1)Δ,COCA COLA,6*330ml,mymarket,401623,Coca-Cola Zero 330ml 5 + 1 Δώρο,Coca Cola,,0.52,ok
@@ -6906,7 +6906,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 75771,ΦΑΓΕ ΓΚΟΥΝΤΑ ΦΕΤΕΣ 200ΓΡ,ΦΑΓΕ,200γρ.,galaxias,5201054005323,ΦΑΓΕ GOUDA ΦΕΤΕΣ 200ΓΡ,,,0.46,ok
 75771,ΦΑΓΕ ΓΚΟΥΝΤΑ ΦΕΤΕΣ 200ΓΡ,ΦΑΓΕ,200γρ.,mymarket,129296,ΦΑΓΕ Gouda Φέτες 200gr,ΦΑΓΕ,,0.54,ok
 757718,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 250ΓΡ,HELLMANN΄S,250γρ.,ab,7084725,Μουστάρδα Απαλή 250 gr,HELLMANN'S,250 γρ,0.56,ok
-757718,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 250ΓΡ,HELLMANN΄S,250γρ.,galaxias,5201080113238,HELLMANN'S ΑΠΑΛΗ ΜΟΥΣΤΑΡΔΑ 12X250 ΓΡ,,,0.44,size
+757718,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 250ΓΡ,HELLMANN΄S,250γρ.,galaxias,5201080113238,HELLMANN'S ΑΠΑΛΗ ΜΟΥΣΤΑΡΔΑ 250 ΓΡ,,,0.47,ok
 757718,HELLMANNS ΜΟΥΣΤΑΡΔΑ SOFT 250ΓΡ,HELLMANN΄S,250γρ.,mymarket,207406,Hellmann's Μουστάρδα Απαλή 250gr,Hellmanns,,0.62,ok
 757810,ALPRO ΕΠΙΔΟΡΠΙΟ ΣΟΓΙΑΣ ΜΑΥΡΗΣ ΣΟΚΟΛΑΤΑ 4*125ΓΡ,ALPRO,4*125gr,ab,7078907,Επιδόρπιο Σόγιας με Σοκολάτα 4x125g,ALPRO,500 γρ,0.61,ok
 757810,ALPRO ΕΠΙΔΟΡΠΙΟ ΣΟΓΙΑΣ ΜΑΥΡΗΣ ΣΟΚΟΛΑΤΑ 4*125ΓΡ,ALPRO,4*125gr,galaxias,5411188094159,ALPRO ΕΠΙΔΟΡΠΙΟ ΣΟΓΙΑΣ ΜΑΥΡΗ ΣΟΚΟΛΑΤΑ 4Χ125gr,,,0.76,ok
@@ -7866,7 +7866,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 81000087,NESCAFE AZERA ESPRESSO DECAF 95ΓΡ,NESCAFE,95γρ.,galaxias,8445290806512,NESCAFÉ® AZERA ESPRESSO DECAF  ΣΤΙΓΜΙΑΙΟΣ ΚΑΦΕΣ 95g,,,0.52,ok
 81000087,NESCAFE AZERA ESPRESSO DECAF 95ΓΡ,NESCAFE,95γρ.,mymarket,262198,Nescafe Azera Στιγμαίος Καφές Decaf για Freddo Espresso 95gr,Nescafe,,0.39,ok
 81000092,HELLMANN^S ΚΕΤΣΑΠ ΚΛΑΣΣΙΚΗ TOP DOWN 550ΓΡ,HELLMANN΄S,550gr,ab,7725485,Κέτσαπ Κλασική Top Down 550g,HELLMANN'S,550 γρ,0.83,ok
-81000092,HELLMANN^S ΚΕΤΣΑΠ ΚΛΑΣΣΙΚΗ TOP DOWN 550ΓΡ,HELLMANN΄S,550gr,galaxias,8720182758385,HELLMANN'S ΚΕΤΣΑΠ ΚΛΑΣΣΙΚΗ TD 12X550 ΓΡ,,,0.61,size
+81000092,HELLMANN^S ΚΕΤΣΑΠ ΚΛΑΣΣΙΚΗ TOP DOWN 550ΓΡ,HELLMANN΄S,550gr,galaxias,8720182758385,Hellmann's Ketchup Normal Squeezy,,,0.19,ok
 81000092,HELLMANN^S ΚΕΤΣΑΠ ΚΛΑΣΣΙΚΗ TOP DOWN 550ΓΡ,HELLMANN΄S,550gr,mymarket,227039,Hellmann's Κέτσαπ Top Down 550gr,Hellmanns,,0.68,ok
 81000098,ΜΕΛΙΣΣΑ ΖΥΜΑΡΙΚΑ ΛΑΖΑΝΙΑ 500ΓΡ,ΜΕΛΙΣΣΑ,500gr,ab,7776719,Λαζάνια  500g,ΜΕΛΙΣΣΑ,500 γρ,0.54,ok
 81000098,ΜΕΛΙΣΣΑ ΖΥΜΑΡΙΚΑ ΛΑΖΑΝΙΑ 500ΓΡ,ΜΕΛΙΣΣΑ,500gr,mymarket,233121,Melissa Λαζάνια 500gr,Melissa,,0.64,ok
@@ -8267,7 +8267,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 81006414,PANTENE ΣΑΜΠΟΥΑΝ ΜΟΡΙΑΚΗ ΑΝΑΔΟΜΗΣΗ 250ML,PANTENE,250ml,ab,7662787,Σαμπουάν Μοριακή Αναδόμηση 250ml,PANTENE,250 ml,0.94,ok
 81006414,PANTENE ΣΑΜΠΟΥΑΝ ΜΟΡΙΑΚΗ ΑΝΑΔΟΜΗΣΗ 250ML,PANTENE,250ml,mymarket,771399,Pantene Σαμπουάν Μοριακή Αναδόμηση 250ml,Pantene,,1.0,ok
 81006417,VIAKAL SPRAY EXPRESS ΝΤΟΥΖΙΕΡΑ 800ML,VIAKAL,800ml,ab,7666207,Καθαριστικό Express Ντουζιέρα Άνθη Άνοιξης 800ml,VIAKAL,800 ml,0.35,ok
-81006421,VIVA ΦΡΟΥΤΟΠΟΤΟ ΡΟΔ-ΜΗΛ-ΠΟΡΤ 250ML,VIVA,250ml,galaxias,5203342100024,VIVA FRESH ΡΟΔ-ΜΗΛ-ΠΟΡΤ.ΦΡΟΥΤ/ΤΟ 250ML.,,,0.45,ok
+81006421,VIVA ΦΡΟΥΤΟΠΟΤΟ ΡΟΔ-ΜΗΛ-ΠΟΡΤ 250ML,VIVA,250ml,galaxias,5203342100024,VIVA ΡΟΔ-ΜΗΛ-ΠΟΡΤ.ΦΠ 250ML.,,,0.37,ok
 81006424,AIM ΟΔ/ΜΑ 0-6 ΕΤΩΝ 75ML,AIM,75ml,ab,7656794,Οδοντόκρεμα Παιδική 0-6 Ετών 75ml,AIM,75 ml,0.31,ok
 81006424,AIM ΟΔ/ΜΑ 0-6 ΕΤΩΝ 75ML,AIM,75ml,mymarket,762067,Aim Οδοντόκρεμα Παιδική 0-6 Ετών 75ml,AIM,,0.37,ok
 81006427,AIM ΟΔ/ΜΑ 6-13 ΕΤΩΝ 75ML,AIM,75ml,ab,7656811,Οδοντόκρεμα Παιδική 6-13 Ετών 75ml,AIM,75 ml,0.33,ok
@@ -8357,7 +8357,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 81006825,"ΟΙΚ.ΧΡΙΣΤΟΔΟΥΛΟΥ ΧΥΜΟΣ 9 ΦΡΟΥΤΑ 7 ΒΙΤΑΜΙΝΕΣ 1,5L",ΟΙΚ. ΧΡΙΣΤΟΔΟΥΛΟΥ,1.5L,mymarket,115112,"Χριστοδούλου Φυσικός Χυμός 9 Φρούτων 1,5lt",Χριστοδούλου,,0.43,ok
 81006932,GORDON^S SPACE 250ML,GORDON΄S,250ml,ab,7672033,Gordon's Space Κουτί 250ml,GORDON'S,250 ml,0.62,ok
 81006937,VIVA ΧΥΜΟΣ ΑΝΑΝΑ ΝΕΚΤΑΡ 1L,VIVA,1L,ab,7673599,Χυμός Νέκταρ Ανανάς 1lt,VIVA FRESH,1 λιτ,0.33,ok
-81006937,VIVA ΧΥΜΟΣ ΑΝΑΝΑ ΝΕΚΤΑΡ 1L,VIVA,1L,galaxias,5203342101014,VIVA FRESH ΑΝΑΝΑΣ ΝΕΚΤΑΡ Φ.Χ.1LT.,,,0.22,ok
+81006937,VIVA ΧΥΜΟΣ ΑΝΑΝΑ ΝΕΚΤΑΡ 1L,VIVA,1L,galaxias,5203342101014,VIVA ΑΝΑΝΑΣ ΝΕΚΤΑΡ 1LT.,,,0.37,ok
 81006937,VIVA ΧΥΜΟΣ ΑΝΑΝΑ ΝΕΚΤΑΡ 1L,VIVA,1L,mymarket,412139,Viva Fresh Χυμός Ανανάς Νέκταρ 1lt,VIVA FRESH,,0.47,ok
 81007024,NUTRI VALLEY GRANOLA Χ.ΠΡΟΣ.ΖΑΧ.BAN.CHOC.375ΓΡ,NUTRI VALLEY,375gr,ab,7656900,Δημητριακά Granola Σοκολάτα Μπανάνα 0% Ζάχαρη 375g,NUTRI VALLEY,375 γρ,0.28,ok
 81007024,NUTRI VALLEY GRANOLA Χ.ΠΡΟΣ.ΖΑΧ.BAN.CHOC.375ΓΡ,NUTRI VALLEY,375gr,mymarket,272519,Nutri Valley Δημητριακά Granola Χωρίς Ζάχαρη 375gr,Nutri Valley,,0.41,ok
@@ -8838,7 +8838,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 81012013,ΒΙΚΟΣ COOL TEA GREEN    LEMON Z.SUGAR 4*330ML,ΒΙΚΟΣ,4*330ml,ab,7674492,Cool Tea Πράσινο Τσάι Λεμόνι Μηδέν Ζάχαρη 4x330ml,ΒΙΚΟΣ,"1,32 λιτ",0.25,ok
 81012020,ΒΙΚΟΣ COOL TEA LEMON     CAN 4*330ML,ΒΙΚΟΣ,4*330ml,ab,7674435,Cool Tea Λεμόνι 4x330ml,ΒΙΚΟΣ,"1,32 λιτ",0.58,ok
 81012026,SCHWEPPES TROPICAL       FUSION CAN 6*330ML,SCHWEPPES,6*330ml,ab,7750962,Αναψυκτικό Tropical Fusion 6x330ml,SCHWEPPES,"1,98 λιτ",0.45,ok
-81012030,NICO LAZARIDI ΚΡΑΣΙ ΒΑΛΕΣ ΚΟΥΠΑ ΡΟΖΕ 750ML,ΚΤΗΜΑ ΛΑΖΑΡΙΔΗ,750ml,ab,7744529,Οίνος Ροζέ Βαλές Κούπα Λαζαρίδη 750ml,ΚΤΗΜΑ Ν. ΛΑΖΑΡΙΔΗ,450 ml,0.41,ok
+81012030,NICO LAZARIDI ΚΡΑΣΙ ΒΑΛΕΣ ΚΟΥΠΑ ΡΟΖΕ 750ML,ΚΤΗΜΑ ΛΑΖΑΡΙΔΗ,750ml,ab,7744529,Οίνος Ροζέ Βαλές Κούπα Λαζαρίδη 750ml,ΚΤΗΜΑ Ν. ΛΑΖΑΡΙΔΗ,750 ml,0.41,ok
 81012032,NATURE VALLEY ΜΠΑΡΕΣ CRUNCH CHO.CHIPS 10*42ΓΡ,NATURE VALLEY,10*42gr,ab,7749445,Μπάρες Δημητριακών Crunchy Chocolate Chips 5x42g,NATURE VALLEY,210 γρ,0.39,size
 81012036,LINDT LINDOR ΣΟΚ.PISTACHIO 100ΓΡ,LINDT LINDOR,100gr,ab,7662378,Σοκολάτα Γάλακτος Lindor Φιστίκι 100g,LINDT,100 γρ,0.18,ok
 81012063,ΕΥΡΗΚΑ ΛΕΥΚΑΝΤΙΚΟ XL PACK 4*60ΓΡ,ΕΥΡΗΚΑ,4*60gr,ab,7750410,Υπερλευκαντικό Σκόνη Classic 4x60g,ΕΥΡΗΚΑ,240 γρ,0.27,ok
@@ -10420,7 +10420,7 @@ kritikos,kritikos_name,kritikos_brand,kritikos_size,store,code,name,brand,size,s
 873615,3ΑΛΦΑ ΡΙΖΟΤΟ CARNAROLI 500ΓΡ,3ΑΛΦΑ,500γρ.,mymarket,230021,3αλφα Risotto Carnaroli Ιταλίας 500gr,3αλφα,,0.49,ok
 873626,ΑΜΙΤΑ ΜΟΤΙΟΝ FAMILY PACK 2*1L,AMITA,2*1L,ab,7092266,Φυσικός Χυμός 9 Φρούτων 7 Βιταμίνες 2x1lt,AMITA,2 λιτ,0.07,ok
 873650,HELLMANNS ΣΑΛΤΣΑ BBQ ΜΕ ΜΕΛΙ 250ML,HELLMANN΄S,250ml,ab,7130973,Σάλτσα Μπάρμπεκιου Με Μέλι 250ml,HELLMANN'S,250 ml,0.59,ok
-873650,HELLMANNS ΣΑΛΤΣΑ BBQ ΜΕ ΜΕΛΙ 250ML,HELLMANN΄S,250ml,galaxias,8712100390548,Hellmann's Σάλτσα Barbeque Με Μέλι 250ml,,,0.62,ok
+873650,HELLMANNS ΣΑΛΤΣΑ BBQ ΜΕ ΜΕΛΙ 250ML,HELLMANN΄S,250ml,galaxias,8712100390548,Hellmann's Honey BBQ Sauce,,,0.23,ok
 873650,HELLMANNS ΣΑΛΤΣΑ BBQ ΜΕ ΜΕΛΙ 250ML,HELLMANN΄S,250ml,mymarket,208457,Hellmann's Σάλτσα Barbeque Μέλι 250ml,Hellmanns,,0.65,ok
 873654,ΜΕΛΙΣΣΑ ΖΥΜ. ΚΡΙΘΑΡΑΚΙ ΜΕΤΡΙΟ ΟΛΙΚΗΣ 500ΓΡ,ΜΕΛΙΣΣΑ,500γρ.,ab,7129520,Κριθαράκι Ολικής Άλεσης Μέτριο 500 gr,ΜΕΛΙΣΣΑ,500 γρ,0.47,ok
 873654,ΜΕΛΙΣΣΑ ΖΥΜ. ΚΡΙΘΑΡΑΚΙ ΜΕΤΡΙΟ ΟΛΙΚΗΣ 500ΓΡ,ΜΕΛΙΣΣΑ,500γρ.,galaxias,5201193111916,ΜΕΛΙΣΣΑ ΚΡΙΘΑΡΑΚΙ ΜΕΤΡΙΟ ΟΛΙΚΗΣ 500,,,0.72,ok
