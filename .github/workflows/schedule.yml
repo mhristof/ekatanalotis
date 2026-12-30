@@ -1,7 +1,9 @@
 name: Schedule
 
-# triggered daily at 12:12 by a cron on mikestuff (see README): github's
-# schedule ran hours late
+# daily, the stores that block github runner IPs (sklavenitis), on the
+# self-hosted runner. Triggered at 12:12 by a cron on mikestuff (see
+# README): github's schedule ran hours late. The other stores are in
+# hosted.yml, on github's own schedule.
 on:
   workflow_dispatch:
 
@@ -12,41 +14,6 @@ env:
   GIT_COMMITTER_EMAIL: ci@github.com
 
 jobs:
-  hosted:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
-          # smdata/ is ~3GB; only fetch blobs on demand and leave it out of
-          # the working tree. New files are added with `git add --sparse`.
-          filter: blob:none
-          sparse-checkout: |
-            .github
-            catalog
-            scripts
-          sparse-checkout-cone-mode: true
-
-      - name: Setup python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-          cache: pip
-
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Generate files
-        # sklavenitis blocks github runner IPs, see the self-hosted job
-        run: python -u ./sm.py --exclude sklavenitis
-
-      - name: commit csv files to main
-        # commit whatever stores succeeded, even when another one failed
-        if: success() || failure()
-        run: bash scripts/commit_push.sh "Update csv files" smdata/ catalog/
-
   self-hosted:
     runs-on: [self-hosted, Linux, X64]
 

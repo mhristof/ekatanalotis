@@ -1,10 +1,11 @@
 name: Publish
 
-# after the daily scrape: match new products, commit matches/ and publish
-# the extension's files (publish.py) on GitHub Pages
+# after each daily scrape (hosted.yml, schedule.yml): match new products,
+# commit matches/ and publish the extension's files (publish.py) on GitHub
+# Pages. It runs after each of them, so neither waits for the other
 on:
   workflow_run:
-    workflows: [Schedule]
+    workflows: [Schedule, Hosted stores]
     types: [completed]
   workflow_dispatch:
 

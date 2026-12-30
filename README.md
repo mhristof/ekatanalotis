@@ -1,6 +1,6 @@
 # ekatanalotis
 
-Daily supermarket prices, scraped by `.github/workflows/schedule.yml` and
+Daily supermarket prices, scraped by the workflows in `.github/workflows/` (see CI) and
 committed to `smdata/<store>-<YYYY-MM-DD>.csv` as `date,code,name,price`
 rows, sorted by code.
 
@@ -85,10 +85,13 @@ site search.
 
 ## CI
 
-- `schedule.yml` (daily): all stores on github runners, except sklavenitis
-  which runs on the self-hosted runner, as its site blocks github IPs.
-- `slow.yml` (hourly): xalkiadakis on the self-hosted runner.
-- `publish.yml` (after `schedule.yml`): searches the EANs of new kritikos
+- `hosted.yml` (daily, github's `schedule:`): all stores on github
+  runners, except the ones whose sites block github IPs.
+- `schedule.yml` (daily, dispatched by mikestuff): sklavenitis on the
+  self-hosted runner, as its site blocks github IPs.
+- `slow.yml` (hourly, dispatched by mikestuff): xalkiadakis on the
+  self-hosted runner.
+- `publish.yml` (after `hosted.yml` and after `schedule.yml`): searches the EANs of new kritikos
   products, re-runs the matching, commits `matches/` and `history/` and
   publishes
   `publish.py build`'s files on GitHub Pages
@@ -112,8 +115,10 @@ site search.
 Both scrape jobs commit `smdata/` and `catalog/` through
 `scripts/commit_push.sh`.
 
-The scrape workflows have no `schedule:` trigger, as github ran them hours
-late or not at all. A cron on `mikestuff` (user `mike`, `gh` logged in with
+`hosted.yml` runs on github's `schedule:`, which can be late but doesn't
+need mikestuff to be up. The self-hosted workflows have no `schedule:`
+trigger, as github ran them hours late or not at all, and they need the
+self-hosted runner anyway. A cron on `mikestuff` (user `mike`, `gh` logged in with
 a fine-grained token with Actions: read and write on this repo) dispatches
 them instead:
 
