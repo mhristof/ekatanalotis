@@ -409,7 +409,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 13404099,TUBORG Σόδα 6x330ml,TUBORG,Σόδα tonic,,l,1.55,,https://www.market-in.gr/el-gr/kava-nera-sodes-soda-tonic/tuborg-soda-6x330ml
 13404156,ΣΟΥΡΩΤΗ Νερό Φυσικό Μεταλλικό Ανθρακούχο 6x330 ml,ΣΟΥΡΩΤΗ,Ανθρακούχα νερά,,l,1.81,,https://www.market-in.gr/el-gr/kava-nera-sodes-anthrakouxa-nera/souroth-nero-fusiko-metalliko-anthrakouxo-6x330-ml
 13404175,COCA-COLA Αναψυκτικό Zero 330ml 5+1 Δώρο,COCA COLA,Αναψυκτικά Cola,,l,2.22,,
-13405009,COCA-COLA Αναψυκτικό 500ml,COCA COLA,Αναψυκτικά Cola,,l,1.98,,https://www.market-in.gr/el-gr/kava-anapsuktika-xumoi-md-anapsuktika-cola/coca-cola-anapsuktiko-500ml
+13405009,COCA-COLA Αναψυκτικό 500ml,COCA COLA,Αναψυκτικά Cola,,l,2.38,,https://www.market-in.gr/el-gr/kava-anapsuktika-xumoi-md-anapsuktika-cola/coca-cola-anapsuktiko-500ml
 13405114,COCA-COLA Αναψυκτικό Zero 500ml,COCA COLA,Αναψυκτικά Cola,,l,1.98,,https://www.market-in.gr/el-gr/kava-anapsuktika-xumoi-md-anapsuktika-cola/coca-cola-anapsuktiko-zero-500ml
 13501001,AMSTEL Μπύρα Lager Φιάλη 500ml,AMSTEL,Μπύρες φιάλες 500ml και πάνω,,l,3.28,,
 13501020,ΑΛΦΑ Μπύρα Lager Φιάλη 500 ML,ΆΛΦΑ,Μπύρες φιάλες 500ml και πάνω,,l,3.28,,
@@ -480,7 +480,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 14202065,Γκρέιπ Φρουτ Κόκκινο Α΄ Εισαγωγής,MANABIKH,Φρέσκα φρούτα,,kg,1.89,,
 14202082,Μαϊντανός Εγχώριος Α' το Τεμάχιο,MANABIKH,Φρέσκα λαχανικά,,kg,4.88,,https://www.market-in.gr/el-gr/manabikh-manabikh-freska-laxanika/maintanos-egxorios-a-temaxio
 14202108,Πατάτα Εγχώρια Α',MANABIKH,Φρέσκα λαχανικά,,kg,0.75,,https://www.market-in.gr/el-gr/manabikh-manabikh-freska-laxanika/patata-egxoria-a
-14202121,Τομάτες Εγχώριες Α΄,MANABIKH,Φρέσκα λαχανικά,,kg,2.99,,https://www.market-in.gr/el-gr/manabikh-manabikh-freska-laxanika/ntomates-egxories-a
+14202121,Τομάτες Εγχώριες Α΄,MANABIKH,Φρέσκα λαχανικά,,kg,3.19,,https://www.market-in.gr/el-gr/manabikh-manabikh-freska-laxanika/ntomates-egxories-a
 14202126,Μανιτάρια Πλευρώτους Εγχώρια Α' 500gr το Τεμάχιο,MANABIKH,Φρέσκα λαχανικά,,kg,5.5,,https://www.market-in.gr/el-gr/manabikh-manabikh-freska-laxanika/manitaria-pleurotous-a-egxoria-500gr-temaxio
 14202131,ΜΑΝΑΒΙΚΗ Σπανάκι Εγχώριο το Κιλό,MANABIKH,Φρέσκα λαχανικά,,kg,2.55,,
 14202156,Σκόρδα Ξερά Εισαγωγής Α΄ το Τεμάχιο,MANABIKH,Φρέσκα λαχανικά,,kg,6.82,,https://www.market-in.gr/el-gr/manabikh-manabikh-freska-laxanika/skorda-ksera-eisagoghs-a-to-temaxio
@@ -1775,8 +1775,8 @@ code,name,brand,category,size,unit,unit_price,ean,url
 89032460,ECONOMY Τονοσαλάτα Μεξικάνα 2x160gr,ECONOMY,Τόνος Τονοσαλάτες Σολωμός,,kg,12.38,,https://www.market-in.gr/el-gr/trofima-konserves-vaza-toursia-tonos-tonosalates-solomos/economy-tonosalata-meksikana-2x160-gr-
 89032463,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ Μουστοκούλουρα Τραγανά 300gr,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ,Βουτήματα Κουλούρια,,kg,6.63,,
 89032482,ECONOMY Χαμομήλι 30gr,ECONOMY,Χαμομήλι,,kg,53.0,,https://www.market-in.gr/el-gr/trofima-afepshmata-xamomhli/economy-xamomhli-30-gr-
-89032483,ECONOMY Αφέψημα Χαμομήλι 10φx1γρ,ECONOMY,Χαμομήλι,,piece,0.1,,https://www.market-in.gr/el-gr/trofima-afepshmata-xamomhli/economy-xamomhli-10-fak-
-89032484,"ECONOMY Τσάι Κλασικό 25φακ.x1,5gr",ECONOMY,Τσάι,,piece,0.07,,https://www.market-in.gr/el-gr/trofima-afepshmata-tsai/economy-tsai-keulanhs-25-fak-
+89032483,ECONOMY Αφέψημα Χαμομήλι 10φx1γρ,ECONOMY,Χαμομήλι,,piece,0.08,,https://www.market-in.gr/el-gr/trofima-afepshmata-xamomhli/economy-xamomhli-10-fak-
+89032484,"ECONOMY Τσάι Κλασικό 25φακ.x1,5gr",ECONOMY,Τσάι,,piece,0.06,,https://www.market-in.gr/el-gr/trofima-afepshmata-tsai/economy-tsai-keulanhs-25-fak-
 89032485,"ECONOMY Τσάι Κλασικό 10φακ.x1,5gr",ECONOMY,Τσάι,,piece,0.1,,https://www.market-in.gr/el-gr/trofima-afepshmata-tsai/economy-tsai-keulanhs-10-fak-
 89032486,ECONOMY Τσάι του Βουνού 50gr,ECONOMY,Τσάι,,kg,45.8,,https://www.market-in.gr/el-gr/trofima-afepshmata-tsai/economy-tsai-vounou-30-gr-
 89032487,ECONOMY Δυόσμος Τριμμένος 30gr,ECONOMY,Ρίγανη Δυόσμος,,kg,33.0,,https://www.market-in.gr/el-gr/trofima-alati-mpaxarika-riganh-duosmos/economy-duosmos-30-gr-
@@ -3593,7 +3593,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 89084495,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ Άσπρο το Κιλό,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ,Αναπληρώματα,,kg,5.99,,https://www.market-in.gr/el-gr/tyrokomika-allantika-fytika-anapliromata-anapliromata/mikres-farmes-tou-vounou-aspro-to-kilo
 89084496,AROMATICS Σαπούνι Magnolia 4X100γρ,AROMATICS,Σαπούνια μπάρες,,kg,7.2,,https://www.market-in.gr/el-gr/prosopikh-frontida-sapounia-afroloutra-sapounia-mpares/aromatics-sapouni-magnolia-4x100gr
 89084588,VIVA Fresh Φρουτοποτό Ροδάκινο-Μήλο-Πορτοκάλι 1lt,VIVA,Χυμοί μακράς διαρκείας διάφοροι,,l,1.02,,https://www.market-in.gr/el-gr/kava-anapsuktika-xumoi-md-xumoi-makras-diarkeias-diaforoi/viva-fresh-froutopoto-rodakino-milo-portokali-1lt
-89084590,VIVA Φρουτοποτό Ροδάκινο Μήλο Πορτοκάλι 250ml. 5+1Δώρο,VIVA,Χυμοί μακράς διαρκείας διάφοροι,,l,1.99,,https://www.market-in.gr/el-gr/kava-anapsuktika-xumoi-md-xumoi-makras-diarkeias-diaforoi/viva-froutopoto-rodakino-milo-portokali-250ml-5-1doro
+89084590,VIVA Φρουτοποτό Ροδάκινο Μήλο Πορτοκάλι 250ml  5+1Δώρο,VIVA,Χυμοί μακράς διαρκείας διάφοροι,,l,1.99,,https://www.market-in.gr/el-gr/kava-anapsuktika-xumoi-md-xumoi-makras-diarkeias-diaforoi/viva-froutopoto-rodakino-milo-portokali-250ml-5-1doro
 89084591,ΜΙΚΡΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ Γλυκάκια Τουλούμπα 85γρ,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ,Γλυκά ζαχαροπλαστείου συσκευασμένα,,kg,11.65,,https://www.market-in.gr/el-gr/trofima-gluka-suskeuasmena-gluka-zaxaroplasteiou-suskeuasmena/mikrres-farmes-tou-vounou-glykakia-touloumpa-85gr
 89084592,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ Ροξάκι 110γρ,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ,Γλυκά ζαχαροπλαστείου συσκευασμένα,,kg,9.0,,https://www.market-in.gr/el-gr/trofima-gluka-suskeuasmena-gluka-zaxaroplasteiou-suskeuasmena/mikres-farmes-tou-vounou-roksaki-110gr
 89084599,ΓΙΩΤΗΣ Classic Pastry Απομίμηση Σοκολάτας 125γρ,ΓΙΩΤΗΣ,Κουβερτούρες,,kg,11.76,,https://www.market-in.gr/el-gr/trofima-sokolatoeidh-kouvertoures/giotis-classic-pastry-apomimisi-sokolatas-125gr
@@ -3661,6 +3661,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 89088523,ΜΑΚΒΕΛ Πένες με Χαμηλό Γλυκαιμικό Δείκτη 400γρ,ΜΑΚΒΕΛ,Πάστες,,kg,2.7,,https://www.market-in.gr/el-gr/trofima-zumarika-pastes/makvel-penes-me-xamilo-glykaimiko-deikti-400gr
 89088524,GLOW & BEAUTY Καλτσάκι Ελαστικό Vanisse 15Den 2τεμ Μαύρο,GLOW _ BEAUTY,Γυναικεία,,,,,https://www.market-in.gr/el-gr/ola-gia-to-spiti-eidh-endushs-upodhshs-aksesouar-gunaikeia/glow-beauty-kaltsaki-elastiko-vanisse-15den-2tem-mauro
 89088542,GLOW & BEAUTY Καλσόν Ελαστικό Slip Van 40D Μαύρο Large,GLOW _ BEAUTY,Γυναικεία,,,,,
+89088543,GLOW & BEAUTY Καλσόν Ελαστικό Slip Van 40D Κάραμελ Large,GLOW _ BEAUTY,Γυναικεία,,,,,https://www.market-in.gr/el-gr/ola-gia-to-spiti-eidh-endushs-upodhshs-aksesouar-gunaikeia/glow-beauty-kalson-elastiko-slip-van-40d-karamel-large
 89088544,GLOW & BEAUTY Καλσόν Ελαστικό Slip Van 40D Μάυρο XLarge,GLOW _ BEAUTY,Γυναικεία,,,,,https://www.market-in.gr/el-gr/ola-gia-to-spiti-eidh-endushs-upodhshs-aksesouar-gunaikeia/glow-beauty-kalson-elastiko-slip-van-40d-mayro-xlarge
 89088548,GLOW & BEAUTY Καλσόν Microfibra Opaque 50Den Μαύρο XLarge,GLOW _ BEAUTY,Γυναικεία,,,,,
 89088549,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ Πατέ Λιαστής Τομάτας 200γρ,ΜΙΚΡΕΣ ΦΑΡΜΕΣ ΤΟΥ ΒΟΥΝΟΥ,Λοιπά τουρσιά συσκευασμένα,,kg,10.95,,https://www.market-in.gr/el-gr/trofima-konserves-vaza-toursia-loipa-toursia-suskeuasmena/mikres-farmes-tou-vounou-pate-liastis-tomatas-200gr
@@ -4885,7 +4886,7 @@ code,name,brand,category,size,unit,unit_price,ean,url
 89105719,ΜΕΒΓΑΛ rutomaniacs Επιδόρπιο Γιαουρτιού Μπανάνα με Σοκολατομπαλίτσες 2x140γρ,ΜΕΒΓΑΛ,Γιαούρτια παιδικά,,kg,8.32,,https://www.market-in.gr/el-gr/galaktokomika-proionta-psugeiou-giaourtia-kai-epidorpia-giaourtia-paidika/mevgal-rutomaniacs-epidorpio-giaourtiou-mpanana-me-sokolatompalitses-2x140gr
 89105720,ECONOMY Chlor Ultra Παχύρευστο Fresh 2lt,ECONOMY,Χλωρίνες συμπυκνωμένες,,l,1.0,,https://www.market-in.gr/el-gr/kathariothta-leukantika-rouxon-xlorines-xlorines-sumpuknomenes/economy-chlor-ultra-paxureysto-fresh-2lt
 89105721,ECONOMY Chlor Ultra Παχύρευστο με Άρωμα Λεμόνι  2lt,ECONOMY,Χλωρίνες συμπυκνωμένες,,l,1.0,,https://www.market-in.gr/el-gr/kathariothta-leukantika-rouxon-xlorines-xlorines-sumpuknomenes/economy-chlor-ultra-paxureysto-me-aroma-lemoni-2lt
-89105724,SOUPLINE Μαλακτικό Ρούχων Συμπυκνωμένο Mistral 55μεζ,SOUPLINE,Μαλακτικά συμπυκνωμένα,,wash,0.07,,
+89105724,SOUPLINE Μαλακτικό Ρούχων Συμπυκνωμένο Mistral 55μεζ,SOUPLINE,Μαλακτικά συμπυκνωμένα,,wash,0.07,,https://www.market-in.gr/el-gr/kathariothta-malaktika-rouxon-aposklhruntika-plu-malaktika-sumpuknomena/soupline-malaktiko-rouxon-sympyknomeno-mistral-55mez
 89105725,SOUPLINE Μαλακτικό Ρούχων Συμπυκνωμένο Λεβάντα 55μεζ,SOUPLINE,Μαλακτικά συμπυκνωμένα,,wash,0.07,,https://www.market-in.gr/el-gr/kathariothta-malaktika-rouxon-aposklhruntika-plu-malaktika-sumpuknomena/soupline-malaktiko-rouxon-sympyknomeno-levanta-55mez
 89105726,THE LOCALS Pornstar Μαρτίνι 5% 275ml,THE LOCALS,Απεριτίφ Βερμούτ Καμπάρι,,l,5.78,,https://www.market-in.gr/el-gr/kava-oinopneumatodh-pota-aperitif-vermout-kampari/the-locals-pornstar-martini-5-275ml
 89105727,THE LOCALS Madras 5% 275ml,THE LOCALS,Απεριτίφ Βερμούτ Καμπάρι,,l,5.78,,https://www.market-in.gr/el-gr/kava-oinopneumatodh-pota-aperitif-vermout-kampari/the-locals-madras-5-275ml
